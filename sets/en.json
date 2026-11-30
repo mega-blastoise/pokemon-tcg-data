@@ -3130,5 +3130,12 @@
       "symbol": "https://images.scrydex.com/pokemon/me6-symbol/symbol",
       "logo": "https://images.scrydex.com/pokemon/me6-logo/logo"
     }
+  },
+  {
+    "id": "mep",
+    "name": "Mega Evolution Black Star Promos",
+    "series": "Mega Evolution",
+    "total": 117,
+    "ptcgoCode": "MEP"
   }
 ]

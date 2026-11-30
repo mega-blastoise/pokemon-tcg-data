@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mep-52",
+    "name": "Grookey",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "70",
+    "types": ["Grass"],
+    "attacks": [
+      {
+        "name": "Branch Poke",
+        "cost": ["Grass", "Grass"],
+        "convertedEnergyCost": 2,
+        "damage": "40",
+        "text": ""
+      }
+    ],
+    "weaknesses": [{"type": "Fire", "value": "×2"}],
+    "resistances": [],
+    "retreatCost": ["Colorless"],
+    "convertedRetreatCost": 1,
+    "number": "052",
+    "artist": "Saboteri",
+    "rarity": "Promo",
+    "regulationMark": "J",
+    "images": {
+      "large": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_052_R_EN.png"
+    }
+  },
+  {
+    "id": "mep-86",
+    "name": "Slowpoke",
+    "supertype": "Pokémon",
+    "subtypes": ["Basic"],
+    "hp": "80",
+    "types": ["Psychic"],
+    "abilities": [
+      {
+        "name": "Dopey Face",
+        "text": "This Pokémon can't be Confused.",
+        "type": "Ability"
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Super Psy Bolt",
+        "cost": ["Psychic", "Psychic", "Colorless"],
+        "convertedEnergyCost": 3,
+        "damage": "50",
+        "text": ""
+      }
+    ],
+    "weaknesses": [{"type": "Darkness", "value": "×2"}],
+    "resistances": [{"type": "Fighting", "value": "-30"}],
+    "retreatCost": ["Colorless", "Colorless"],
+    "convertedRetreatCost": 2,
+    "number": "086",
+    "artist": "miki kudo",
+    "rarity": "Promo",
+    "nationalPokedexNumbers": [79],
+    "regulationMark": "J",
+    "images": {
+      "large": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpci/MEP/MEP_086_R_EN.png"
+    }
+  }
+]
