@@ -1,0 +1,549 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "The Pokémon Company Art Team",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tail Whap",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Lightning Shot",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Pikachu that can generate powerful electricity have cheek sacs that are extra soft and super stretchy.",
+    "hp": 60,
+    "id": "fut20-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0648268b0270b457032432fe668c099f94e821d3d8242887f58774751c33726c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3e852abc91f0e3eed4104671e1e25d7add53e29ec65c9c81f973dd2e1d43aebb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu on the Ball",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "fut20",
+    "sources": [
+      {
+        "id": "cards/en/fut20.json",
+        "kind": "baseline",
+        "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "The Pokémon Company Art Team",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Make the Assist",
+        "text": "Attach a basic Energy card from your hand to 1 of your Benched Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It has the ability to alter the composition of its body to suit its surrounding environment.",
+    "hp": 60,
+    "id": "fut20-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7cb426c7af8a84d9c0e5a432ed0158eab9d3384599a6937d7cf85fa8bdfddfbd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/862c77670c816faed569676a55cc6641f641f3b80d9721781ca019aff39ae54c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Eevee on the Ball",
+    "nationalPokedexNumbers": [
+      133
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "fut20",
+    "sources": [
+      {
+        "id": "cards/en/fut20.json",
+        "kind": "baseline",
+        "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "The Pokémon Company Art Team",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Tenacious Defense",
+        "text": "During your opponent's next turn, the Defending Pokémon can't retreat."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Razor Leaf",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When it uses its special stick to strike up a beat, the sound waves produced carry revitalizing energy to the plants and flowers in the area.",
+    "hp": 60,
+    "id": "fut20-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/918ef0e1879bccc98fc42bfaab68c4a50fee66ddb31f203e7c23424926d1e6b2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9da51176a9b16c12abdfb3581fead37374456a35ad527da897051d61ee83e8bb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Grookey on the Ball",
+    "nationalPokedexNumbers": [
+      810
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "fut20",
+    "sources": [
+      {
+        "id": "cards/en/fut20.json",
+        "kind": "baseline",
+        "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "The Pokémon Company Art Team",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20×",
+        "name": "Fiery Dribbling",
+        "text": "Flip a coin until you get tails. This attack does 20 damage for each heads."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Reckless Charge",
+        "text": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A warm-up of running around gets fire energy coursing through this Pokémon's body. Once that happens, it's ready to fight at full power.",
+    "hp": 60,
+    "id": "fut20-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8633537b162bd319d346dee986c3079aa85a8be1066ad4c1be68419886f9e906.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/39a2a217215e8c93b0343782f7f85fdc8223efbb3b12b709e551e7b791d190b6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Scorbunny on the Ball",
+    "nationalPokedexNumbers": [
+      813
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "fut20",
+    "sources": [
+      {
+        "id": "cards/en/fut20.json",
+        "kind": "baseline",
+        "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "The Pokémon Company Art Team",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Spectacular Save",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Rain Splash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When scared, this Pokémon cries. Its tears pack the chemical punch of 100 onions, and attackers won't be able to resist weeping.",
+    "hp": 60,
+    "id": "fut20-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7faf2c5dc3437f2f321d53259db49c96f0fc95c3be92ac6c54cbc2981b6b2972.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6b0abb8e24c827e652ea52eaaa9db23c2765beb1bfdb6a13bc910f33c7be7aa5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/fut20.json",
+          "kind": "baseline",
+          "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Sobble on the Ball",
+    "nationalPokedexNumbers": [
+      816
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "fut20",
+    "sources": [
+      {
+        "id": "cards/en/fut20.json",
+        "kind": "baseline",
+        "sha256": "00f7d4ecfd86171ee0279ceab0254d478b170b8a5f98c362fcd0e46b8a8c517c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3219 @@
+[
+  {
+    "abilities": [
+      {
+        "name": "Toughness Boost",
+        "text": "Your Single Strike Pokémon in play, except any Abomasnow, get +50 HP. You can't apply more than 1 Toughness Boost Ability at a time.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Mega Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Snover",
+    "evolvesTo": [],
+    "flavorText": "The Pokémon is known to bring blizzards. A shake of its massive body is enough to cause whiteout conditions.",
+    "hp": 140,
+    "id": "swsh10tg-TG01",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/87716cccc85e6a36fa31a5b6a833a64add13bd87e9171a48b885e427fa75ecfa.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3f21bab3f4e80c0aa754b36a4d3e7e32e0ed94345bf60f0a797314b6318c2292.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Abomasnow",
+    "nationalPokedexNumbers": [
+      460
+    ],
+    "number": "TG01",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "Single Strike"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Apple Drop",
+        "text": "Once during your turn, you may put 2 damage counters on 1 of your opponent's Pokémon. If you placed any damage counters in this way, shuffle this Pokémon and all attached cards into your deck.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Misaki Hashimoto",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Acid Spray",
+        "text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Applin",
+    "evolvesTo": [],
+    "flavorText": "It ate a sour apple, and that induced its evolution. In its cheeks, it stores an acid capable of causing chemical burns.",
+    "hp": 80,
+    "id": "swsh10tg-TG02",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b784eae1d2e4d2a230d59a44a86f4944e7bd4cd9f6226125388100fac44ef7af.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bf5f97488ce4fd019c0c5046c51ee88a73a7aa398917e3cc66a8319074625ae2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Flapple",
+    "nationalPokedexNumbers": [
+      841
+    ],
+    "number": "TG02",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Deep Sea King",
+        "text": "When your Active Pokémon is Knocked Out by damage from an attack from your opponent's Pokémon, you may move any amount of Water Energy from that Pokémon to this Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Taira Akitsu",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "40×",
+        "name": "Aqua Burst",
+        "text": "This attack does 40 damage for each Water Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Seadra",
+    "evolvesTo": [],
+    "flavorText": "It stores energy by sleeping at underwater depths at which no other life forms can survive.",
+    "hp": 150,
+    "id": "swsh10tg-TG03",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e1138560ccf5a0fc5adcdbce9708797f4169d2d6e2d56901a9fea76263e3da1e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e8fe2fab676df06551755e3e5a85978005b57482c8c8353e4f2b54471eef49b1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kingdra",
+    "nationalPokedexNumbers": [
+      230
+    ],
+    "number": "TG03",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Ice Dance",
+        "text": "As often as you like during your turn, you may attach a Water Energy card from your hand to 1 of your Benched Water Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "aoki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Aurora Beam",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Snom",
+    "evolvesTo": [],
+    "flavorText": "It shows no mercy to any who desecrate fields and mountains. It will fly around on its icy wings, causing a blizzard to chase offenders away.",
+    "hp": 90,
+    "id": "swsh10tg-TG04",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c33d04a558a6e17e9484696d1a9637cdb6b8575b288e365b632f44706a40510d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1eee2c23ae8a08d01f95d3371a319a12f7e19526fb47358267b94f1bc1c27fab.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Frosmoth",
+    "nationalPokedexNumbers": [
+      873
+    ],
+    "number": "TG04",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Shining Arcana",
+        "text": "Once during your turn, you may look at the top 2 cards of your deck and attach any number of basic Energy cards you find there to your Pokémon in any way you like. Put the other cards into your hand.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Sanosuke Sakuma",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Brainwave",
+        "text": "This attack does 30 more damage for each Psychic Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Kirlia",
+    "evolvesTo": [],
+    "flavorText": "To protect its Trainer, it will expend all its psychic power to create a small black hole.",
+    "hp": 140,
+    "id": "swsh10tg-TG05",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/240ac8ff7fd2fbf909db68bfd1f29ab5cb79657ba2f6710d27c8b804ef36c27c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/82bb562db324460f04e67ea7850bc98f58971d9804337f268de0d57d68b7757f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Gardevoir",
+    "nationalPokedexNumbers": [
+      282
+    ],
+    "number": "TG05",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Hurried Gait",
+        "text": "Once during your turn, you may draw a card.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Extrasensory",
+        "text": "If you have the same number of cards in your hand as your opponent, this attack does 80 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Stantler",
+    "evolvesTo": [],
+    "flavorText": "The black orbs shine with an uncanny light when the Pokémon is erecting invisible barriers. The fur shed from its beard retains heat well and is a highly useful material for winter clothing.",
+    "hp": 140,
+    "id": "swsh10tg-TG06",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c431dd29916f183385682905aec1732864c511ea7a63f0a4f2bb49e58d235201.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e2b60a73544181c1cb3b52c1bb98e6fa0a4635ba7affa069afa3040a9d1d0033.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Wyrdeer",
+    "nationalPokedexNumbers": [
+      899
+    ],
+    "number": "TG06",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "F",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kinu Nishimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Rapid Strike Squad",
+        "text": "This attack does 20 damage for each of your Rapid Strike Pokémon in play."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "The six of them work together as one Pokémon. Teamwork is also their battle strategy, and they constantly change their formation as they fight.",
+    "hp": 110,
+    "id": "swsh10tg-TG07",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/770853f95bb843a37ea7e5f057d04ae765c5d17cbe822066926548d4c3e7418a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6774969d2764e290d3027bbcf38a183ecb6d4c119fc2b2bc3d99bdbd33dcbe61.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Falinks",
+    "nationalPokedexNumbers": [
+      870
+    ],
+    "number": "TG07",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "Rapid Strike"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Souichirou Gunjima",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Timber Cleave",
+        "text": "Flip 2 coins. If both of them are heads, your opponent's Active Pokémon is Knocked Out."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "120",
+        "name": "Berserker Tackle",
+        "text": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Scyther",
+    "evolvesTo": [],
+    "flavorText": "A violent creature that fells towering trees with its crude axes and shields itself with hard stone. If one should chance upon this Pokémon in the wilds, one's only recourse is to flee.",
+    "hp": 140,
+    "id": "swsh10tg-TG08",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b8bc6ad26924cdcc9f32aba6c5a40abbafe17adc191df15e2d86ca1fe8e469fd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5832e52b2241987dcc8d1c17220fa39362d1e54bf243fdfea43d3f04aba3f1ad.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kleavor",
+    "nationalPokedexNumbers": [
+      900
+    ],
+    "number": "TG08",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "F",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Hustle Bark",
+        "text": "If your opponent has any Pokémon VMAX in play, this Pokémon's attacks cost ColorlessColorlessColorless less.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "GOSSAN",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "160",
+        "name": "Wild Tackle",
+        "text": "This Pokémon also does 50 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Poochyena",
+    "evolvesTo": [],
+    "flavorText": "It chases down prey in a pack of around ten. They defeat foes with perfectly coordinated teamwork.",
+    "hp": 110,
+    "id": "swsh10tg-TG09",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/10bdddb4e91f70ebc4bdcfe98eb8f3da4c349c03ebdd39e90e422c478643ca5d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/19d08ad0e305dfe51b5641a9743187fa421b80560fc1ea846eadbe7075a2f9b5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mightyena",
+    "nationalPokedexNumbers": [
+      262
+    ],
+    "number": "TG09",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "F",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Untamed Shout",
+        "text": "When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may put 3 damage counters on 1 of your opponent's Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "GOSSAN",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Obstruct",
+        "text": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Basic Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Galarian Linoone",
+    "evolvesTo": [],
+    "flavorText": "It evolved after experiencing numerous fights. While crossing its arms, it lets out a shout that would make any opponent flinch.",
+    "hp": 160,
+    "id": "swsh10tg-TG10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a6302b0f173e17f81e15d5d07fab491bf2329ac261b43f17812a32480b563e74.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/41456f48f563a147285cad1dd7f0d1ec87cab0b831618e539df62baae3dbfbfb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Galarian Obstagoon",
+    "nationalPokedexNumbers": [
+      862
+    ],
+    "number": "TG10",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Metal Transfer",
+        "text": "As often as you like during your turn, you may move a Metal Energy from 1 of your Pokémon to another of your Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Hataya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Zen Headbutt",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Bronzor",
+    "evolvesTo": [],
+    "flavorText": "Many scientists suspect that this Pokémon originated outside the Galar region, based on the patterns on its body.",
+    "hp": 110,
+    "id": "swsh10tg-TG11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5a65d65ca07cfa676e0e22553eb696a13d5a67d11e076181a02076ee960f1ad1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c673fdef18cc9c0d69dbfbf4a665eece19dfe53f177394fbbc10d1d57071172e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bronzong",
+    "nationalPokedexNumbers": [
+      437
+    ],
+    "number": "TG11",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Stand Sentry",
+        "text": "Basic Energy attached to your Benched Pokémon can't be discarded by an effect of your opponent's Item or Supporter cards.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "HYOGONOSUKE",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Flap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Noctowl"
+    ],
+    "flavorText": "It always stands on one foot. It changes feet so fast, the movement can rarely be seen.",
+    "hp": 50,
+    "id": "swsh10tg-TG12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7f2c59a90e98867e131b64bad569e6a25abac6253691274c2fe8a2e475d0aa4e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/70d0fcc2466fa0177c19237b0878aa8d0beb71a91c2699d77a5f8c26194d3542.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Hoothoot",
+    "nationalPokedexNumbers": [
+      163
+    ],
+    "number": "TG12",
+    "rarity": "Trainer Gallery Rare Holo",
+    "regulationMark": "F",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Swift",
+        "text": "This attack's damage isn't affected by Weakness or Resistance, or by any effects on your opponent's Active Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "50×",
+        "name": "Energy Spiral",
+        "text": "This attack does 50 damage for each Energy attached to all of your opponent's Pokémon."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 190,
+    "id": "swsh10tg-TG13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ebae02a6b49a80b1af49e9534299c6faf0860b353d4c658ce93968540b07d7cf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5a0ec6d786d98dc30fe53de14598c000611fff6cc143972b88fd8690ba33db5c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Starmie V",
+    "nationalPokedexNumbers": [
+      121
+    ],
+    "number": "TG13",
+    "rarity": "Rare Holo V",
+    "regulationMark": "F",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "40",
+        "name": "Pierce",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "200",
+        "name": "Glacial Lance",
+        "text": "Discard 2 Energy from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 210,
+    "id": "swsh10tg-TG14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1fa47e7168561476a01eddbe1c31200b6c619f04f81b35ca9bed1cd0cd512515.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d1e6ed7a38204cee4637d59b37c0908c418313e9c9dea4ceace79ea363062564.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ice Rider Calyrex V",
+    "nationalPokedexNumbers": [
+      898
+    ],
+    "number": "TG14",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hitoshi Ariga",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Ride of the High King",
+        "text": "This attack does 30 more damage for each of your opponent's Benched Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "10+",
+        "name": "Max Lance",
+        "text": "You may discard up to 2 Energy from this Pokémon. If you do, this attack does 120 more damage for each card you discarded in this way."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Ice Rider Calyrex V",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 320,
+    "id": "swsh10tg-TG15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2f885342ac159b257f8e4491fe58055c0fba4c2fadada3ad24e41429b817b12f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/503ad188fe6ed909b5c9b4fe8671f8162f643afa38e071e64d9b9a48ffde8be5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ice Rider Calyrex VMAX",
+    "nationalPokedexNumbers": [
+      898
+    ],
+    "number": "TG15",
+    "rarity": "Rare Holo VMAX",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Reconstitute",
+        "text": "You must discard 2 cards from your hand in order to use this Ability. Once during your turn, you may draw a card.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "110",
+        "name": "Psyray",
+        "text": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 210,
+    "id": "swsh10tg-TG16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a0cabe9cce22c1a85bdfcf751ac1e6563c06f670815f9ffa1b5c570b42e13b07.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/32a1d3fc53eb9297e27479069c8f75b12f284860d84304736636347a4dda02b8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Galarian Articuno V",
+    "nationalPokedexNumbers": [
+      144
+    ],
+    "number": "TG16",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Oswaldo KATO",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Shadow Mist",
+        "text": "During your opponent's next turn, they can't play any Special Energy or Stadium cards from their hand."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Astral Barrage",
+        "text": "Choose 2 of your opponent's Pokémon and put 5 damage counters on each of them."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 210,
+    "id": "swsh10tg-TG17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fab07e16de63b00bccfffdf01b911ea40c94c29aee2b6aeb11ae4d55c9d8980c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/887052f8ca87fd321485b9125a966a35f598bc487a5db4a244e7065fb9cd5c81.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shadow Rider Calyrex V",
+    "nationalPokedexNumbers": [
+      898
+    ],
+    "number": "TG17",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Underworld Door",
+        "text": "Once during your turn, you may attach a Psychic Energy card from your hand to 1 of your Benched Psychic Pokémon. If you attached Energy to a Pokémon in this way, draw 2 cards.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "chibi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Max Geist",
+        "text": "This attack does 30 more damage for each Psychic Energy attached to all of your Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Shadow Rider Calyrex V",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 320,
+    "id": "swsh10tg-TG18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/99cf0b3246859d14543244acf49d1bc0ce1dc657eb5383046c5cf9af06748413.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bc798126be381a2fbb979e23e07bbeb720c31db38e07faf6b4c33b85b2f90056.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shadow Rider Calyrex VMAX",
+    "nationalPokedexNumbers": [
+      898
+    ],
+    "number": "TG18",
+    "rarity": "Rare Holo VMAX",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Fighting Instinct",
+        "text": "This Pokémon's attacks cost Colorless less for each of your opponent's Pokémon V in play.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "170",
+        "name": "Thunderous Kick",
+        "text": "Before doing damage, discard a Special Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 200,
+    "id": "swsh10tg-TG19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dbce01a10de2bcd6edaae5089c14bb4922d0bb6766bf7be0d380f949e5e9727d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ff834100aaa14f92ed3b7efc45025f60fa049754e5d6ae39b5ff077798ce5ccb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Galarian Zapdos V",
+    "nationalPokedexNumbers": [
+      145
+    ],
+    "number": "TG19",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Direflame Wings",
+        "text": "Once during your turn, you may attach a Darkness Energy card from your discard pile to this Pokémon. You can't use more than 1 Direflame Wings Ability each turn.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Jiro Sasumo",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "190",
+        "name": "Aura Burn",
+        "text": "This Pokémon also does 30 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 220,
+    "id": "swsh10tg-TG20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d87e511b3c9dbf3f6a7f9b5a075c5af88e8d265a8a04b21e5d6f076473d0f442.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4a2ab85f25a4a3f91c12355f70f523d8ff71b6ce371621beb132a0a12a4294d0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Galarian Moltres V",
+    "nationalPokedexNumbers": [
+      146
+    ],
+    "number": "TG20",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Intrepid Sword",
+        "text": "Once during your turn, you may look at the top 3 cards of your deck and attach any number of Metal Energy cards you find there to this Pokémon. Put the other cards into your hand. If you use this Ability, your turn ends.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "aoki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "damage": "230",
+        "name": "Brave Blade",
+        "text": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 220,
+    "id": "swsh10tg-TG21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/88314480a9acf39b265cd8336186c1282c96e5929cb94ba993a67f25d92847f4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1c54cdd2a1569d86343de3c9e72ebb814e995ce8536aed4e45bdc025f953e4d1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zacian V",
+    "nationalPokedexNumbers": [
+      888
+    ],
+    "number": "TG21",
+    "rarity": "Rare Holo V",
+    "regulationMark": "D",
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Dauntless Shield",
+        "text": "Prevent all damage done to this Pokémon by attacks from your opponent's Pokémon VMAX.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ryuta Fuse",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "130",
+        "name": "Assault Tackle",
+        "text": "Discard a Special Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 230,
+    "id": "swsh10tg-TG22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0a04536d8d11a3996eacf5d2b1766ecf2140522de928e29ae1ffe7469178503e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a66628d5c15d410bfc70139eb8aec2c0b5e90da7eeffd475e3ea33c99da54937.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zamazenta V",
+    "nationalPokedexNumbers": [
+      889
+    ],
+    "number": "TG22",
+    "rarity": "Rare Holo V",
+    "regulationMark": "D",
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Taira Akitsu",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Dragon Claw",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sonic Strike",
+        "text": "Discard 3 Energy from this Pokémon. This attack does 220 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 200,
+    "id": "swsh10tg-TG23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9b20b3157af6f35a06dcded2631c97ac540e0cf32f2c45fa0bcb59cc07ee0f3d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dd2dca1df737b72a9967e2b025dae92142563e03f4022b072be1668d39672453.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Garchomp V",
+    "nationalPokedexNumbers": [
+      445
+    ],
+    "number": "TG23",
+    "rarity": "Rare Holo V",
+    "regulationMark": "F",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Jiro Sasumo",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "swsh10tg-TG24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1ebc030afe97f5272b9fac0adb08458fc1fe0bef3836f513fc3c0a85dc9ee7b6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/891fec596b4f102c52c44ff09c514d66ec2c598ef4ec53b05c16fca3aecd3bc0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Allister",
+    "nationalPokedexNumbers": [],
+    "number": "TG24",
+    "rarity": "Rare Ultra",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Draw 3 cards. If you drew any cards in this way, discard up to 3 cards from your hand. (You must discard at least 1 card.)",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Souichirou Gunjima",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "swsh10tg-TG25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/18d68f7cf0eb0ca3412ff0a856ea00641883223f08132c1005cf5056156dbe0e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3ff2f26521cb3dd148397ad36eca6837b0fccbbedb4a0d52d3aecb1c9c476699.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bea",
+    "nationalPokedexNumbers": [],
+    "number": "TG25",
+    "rarity": "Rare Ultra",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard the top 5 cards of your deck, and attach any Energy cards you discarded in this way to your Benched Fighting Pokémon in any way you like.",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "nagimiso",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "swsh10tg-TG26",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7719fe241f3ebd4c6866d4107ff86297da5441a9809f203a21ec240412c49cc5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0d3a4a049b36129944c4b384c48c317340f003288c737253763a965cade6c454.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Melony",
+    "nationalPokedexNumbers": [],
+    "number": "TG26",
+    "rarity": "Rare Ultra",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach a Water Energy card from your discard pile to 1 of your Pokémon V. If you do, draw 3 cards.",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sanosuke Sakuma",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "swsh10tg-TG27",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0d13185f7c433fd20e428b7cd3e7a5c5717052134c536d0590a4f926e1a02ec9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ebb5cb1fb8342241325576dfb3fa7dc34ffc00030af8392743c1594bb4222390.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Milo",
+    "nationalPokedexNumbers": [],
+    "number": "TG27",
+    "rarity": "Rare Ultra",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard up to 2 cards from your hand, and draw 2 cards for each card you discarded in this way.",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "GOSSAN",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "swsh10tg-TG28",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/41fd1e2446d4620da3e832c416f2d661f735a1dbb979a17457fc19ef117f7647.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/26d4cbfd40268e862b49a3d6d4ec1e031390f9d2109caeb39fe4f4fd2508ffc9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Piers",
+    "nationalPokedexNumbers": [],
+    "number": "TG28",
+    "rarity": "Rare Ultra",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Search your deck for an Energy card and a Darkness Pokémon, reveal them, and put them into your hand. Then, shuffle your deck.",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Ride of the High King",
+        "text": "This attack does 30 more damage for each of your opponent's Benched Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "10+",
+        "name": "Max Lance",
+        "text": "You may discard up to 2 Energy from this Pokémon. If you do, this attack does 120 more damage for each card you discarded in this way."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Ice Rider Calyrex V",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 320,
+    "id": "swsh10tg-TG29",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/24dd3e8959ccdb76e60e6a137761a353758e94c62a3f27ff552b775df349153c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a813ce25edf962fb26dd9738f8299966303bf1779c6ff23e6d54b4c5527a9d81.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ice Rider Calyrex VMAX",
+    "nationalPokedexNumbers": [
+      898
+    ],
+    "number": "TG29",
+    "rarity": "Rare Secret",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Underworld Door",
+        "text": "Once during your turn, you may attach a Psychic Energy card from your hand to 1 of your Benched Psychic Pokémon. If you attached Energy to a Pokémon in this way, draw 2 cards.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Max Geist",
+        "text": "This attack does 30 more damage for each Psychic Energy attached to all of your Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Shadow Rider Calyrex V",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 320,
+    "id": "swsh10tg-TG30",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dc4325dfa95ff6b36d8a59af9edf937479abed0b911c131520308ddc418b06c5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/04033ae231c3958c3c71a01f45a5d80ab0cf64af1c3fda9c0e93ca2fca78f847.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/swsh10tg.json",
+          "kind": "baseline",
+          "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shadow Rider Calyrex VMAX",
+    "nationalPokedexNumbers": [
+      898
+    ],
+    "number": "TG30",
+    "rarity": "Rare Secret",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "swsh10tg",
+    "sources": [
+      {
+        "id": "cards/en/swsh10tg.json",
+        "kind": "baseline",
+        "sha256": "4336c5b909c30bac49b00b59f1830b21e02ef0adb2f26490420a2d1b74a548ca",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  }
+]

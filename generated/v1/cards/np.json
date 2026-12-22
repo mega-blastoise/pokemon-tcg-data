@@ -1,0 +1,4180 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hiromichi Sugiyama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "60",
+        "name": "Major Flood",
+        "text": "Discard a Water Energy card attached to Kyogre ex. Does 10 damage to each Benched Pokémon (both yours and your opponent's). (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "np-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b60f18629408083b244b8948edea5176c7173c28210386d392e47a6017be1725.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/de70464e3e2f94bce93470cb1a7b96a5f504cace599518135a2f71d28acc59e4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kyogre ex",
+    "nationalPokedexNumbers": [
+      382
+    ],
+    "number": "1",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Marshtomp"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/213796c2884777cf3ea2c0055c60d4ff4348aaa0abac4f7da3425b5b6e5e1710.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1f7c611cab5949c8c94ee9affc993ec8adbb63c0c1b08e9ce92a5a69a7b0d6e7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mudkip",
+    "nationalPokedexNumbers": [
+      258
+    ],
+    "number": "10",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Bubble",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Slash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Mudkip",
+    "evolvesTo": [
+      "Swampert"
+    ],
+    "flavorText": null,
+    "hp": 70,
+    "id": "np-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cbcf18207c72b4442fa7dfcdf4e0f601c5b41b03a848ef38506664a39f0f45c8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/074bd6fbfd9a19c4c3cd05b7c65c664a4dc4bb39247208f321c1af786cb73ac0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Marshtomp",
+    "nationalPokedexNumbers": [
+      259
+    ],
+    "number": "11",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Agility",
+        "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Pikachu during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Thundershock",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fc197f187cf1243c54d7d9d9a941c13c27e0c1248c66d725426888b4a65351cf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/015a55d712792716981a27d36b2801bf4456d6a9fb4955b729baf47b1f9abe43.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "12",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Plunder",
+        "text": "Before doing damage, discard all Trainer cards attached to the Defending Pokémon (before they affect the damage.)."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Scratch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Persian"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9a821b2ac0bf609c1d34b4a86d3994c78a318daf62e471e4bae5c532e3b848dd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/633fd39d8f4cfe177e16e4bba65146218e67a9cac82122cc1811c80d178d83d9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Meowth",
+    "nationalPokedexNumbers": [
+      52
+    ],
+    "number": "13",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Super Psy",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Water"
+        ],
+        "damage": "20",
+        "name": "Searing Flame",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Burned."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "np-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2302a1f620ce0cedb504e02780ee45ff768a4a4e9f9b9f974aa144dcc5ef2e4c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4e9c614653fed5f6156fde34f3e9ed64bc0dc9c0cec6fa0d552b70e586ea58cc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Latias",
+    "nationalPokedexNumbers": [
+      380
+    ],
+    "number": "14",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Super Psy",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Psychic",
+          "Lightning"
+        ],
+        "damage": "30",
+        "name": "Freeze Dry",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 80,
+    "id": "np-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1950dd9a8d7edb96be16f2db44ca1ed12c5adc95a9218057ae1c99293a5d92c8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/895f71138118a704e34a5f6895e858141f7dc01a4bd4c9f228ad830eec068c8c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Latios",
+    "nationalPokedexNumbers": [
+      381
+    ],
+    "number": "15",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Sporadic Sponging",
+        "text": "Flip a coin. If heads, remove 1 damage counter from Treecko."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Grovyle"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "np-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e9f1d58f0106bb6f5607dd0efa4541ed5e4fc470d196f79e20c77fea2603516b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/14b22e04eba322a226c0a80c4d6d19b3b411641219e3086f58e4d1498c9f1294.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Treecko",
+    "nationalPokedexNumbers": [
+      252
+    ],
+    "number": "16",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Ember",
+        "text": "Discard a Fire Energy card attached to Torchic."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Combusken"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e1bd44be3b3813b8306f3339d343a54dcf9588964a5be6f0087720466fb318e2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1b8186107ab5a29aaf7cc7c879f438313d1af5783c6b9021db96beb70d8ca28f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Torchic",
+    "nationalPokedexNumbers": [
+      255
+    ],
+    "number": "17",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Surf",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Whirlpool",
+        "text": "Flip a coin. If heads, discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Marshtomp"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7f7f838064fe42541135d72658e67a57ca3983e3336e46fa090d4172541b7bc4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/be14356bc8c60abaa958a5ff0a1a26003bfcd2f37a50e4111c1039ffdc865671.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mudkip",
+    "nationalPokedexNumbers": [
+      258
+    ],
+    "number": "18",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Supersonic",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Loudred"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/caa68c46ef40fbd6d0798d0924fd82b219d2db1610d5a2cef26baecadff74c6c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d1234daa31b38c58434cff04ac977c9e6f00bb127d02fe15dd429b7ebef43be4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Whismur",
+    "nationalPokedexNumbers": [
+      293
+    ],
+    "number": "19",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kazuo Yazawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "80",
+        "name": "Major Earthquake",
+        "text": "Discard a Fighting Energy card attached to Groudon ex. Does 10 damage to your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "np-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/33295703f5deb8a9d8b898650b86f03c8f21c12c14cfdfa920fe05382b9d5aa6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/38ac0ff65c0a44a02e83145ca22c33cc60928ca8be7d5cf8f16b1d1cbe97668e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Groudon ex",
+    "nationalPokedexNumbers": [
+      383
+    ],
+    "number": "2",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Rain Dish",
+        "text": "At any time between turns, remove 1 damage counter from Ludicolo.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Lombre",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 90,
+    "id": "np-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7f14ffd6c9f9acf9456859242a895762e068a1d2cea160e006c1617d20451052.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eaf9b60fe868f603670e40f79c6e340bf74d5f370d5a33f9b062ba5d4d91ff70.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ludicolo",
+    "nationalPokedexNumbers": [
+      272
+    ],
+    "number": "20",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "The Third Eye",
+        "text": "Discard an Energy card attached to Jirachi and draw 3 cards."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10×",
+        "name": "Psywave",
+        "text": "Does 10 damage times the amount of Energy attached to the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5b18e36d8dcf4127803c3e093ed5ca3c72c2b5fc2b95db485d1528cf2c079bf4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/19c2f231400ae8c4b354931cc81da207159f378834f6166992b5e30963083b00.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jirachi",
+    "nationalPokedexNumbers": [
+      385
+    ],
+    "number": "21",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Magnetic Call",
+        "text": "Once during your turn (before your attack), you may flip a coin. If heads, search your deck for a Metal Basic Pokémon and put it onto your Bench. Shuffle your deck afterward. This power can't be used if Beldum is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Metal Charge",
+        "text": "Put 1 damage counter on Beldum."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Metang"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bfbe1036d4a6783780e45f47b430dda86454f3e1169f10e9c168f7658fa06c9a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9dfc0b4a3bf2dba1b9bf86d0fdc2fb715d15a482142d90d1966251408d212015.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Beldum",
+    "nationalPokedexNumbers": [
+      374
+    ],
+    "number": "22",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Metal Load",
+        "text": "Search your discard pile for a Metal Energy card and attach it to Metang."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Metal Claw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Beldum",
+    "evolvesTo": [
+      "Metagross"
+    ],
+    "flavorText": null,
+    "hp": 80,
+    "id": "np-23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f36212a8b55e550d1e10ae0f4e4521147ac922c136832f6af8f619477c73fa9e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9d7d2a5b860260889b62a1dd9368165d86df4aed2febafea101de640b37ae952.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Metang",
+    "nationalPokedexNumbers": [
+      375
+    ],
+    "number": "23",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Resonate",
+        "text": "Your opponent switches each Defending Pokémon with his or her Benched Pokémon. If your opponent has only 1 Benched Pokémon, you choose the Defending Pokémon to switch."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Healing Sound",
+        "text": "Remove 3 damage counters from each of your Active Pokémon. Each Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "np-24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8342fe2e3e60078b44b9c3c7da1aced00c639c4db22e9908f7a35889c78a4521.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d32cee1e6219a63f3694d09e99389b6ee8ccb8c88bea86147221b5a7c94b5b26.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chimecho",
+    "nationalPokedexNumbers": [
+      358
+    ],
+    "number": "24",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Sand Pit",
+        "text": "The Defending Pokémon can't retreat until the end of your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Grass",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Dragonbreath",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Vibrava",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "np-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c9b56c457ece8eb89dc75e7c2d30746fa1c4d282d04a71749dada7c5c8673825.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/664c84bb7fdcf2104006a37c81469fae27d811e4b1c53d4b354e5f42c39f6719.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Flygon",
+    "nationalPokedexNumbers": [
+      330
+    ],
+    "number": "25",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "np-26",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f9fcf64196127deebfde859dc7c17cfcefa3cc524b4638dfcb00fee2de081e0a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eae2c401d6b94475d6aecc72a6f27e4244c961d8b587326a2a84fce9e690c236.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tropical Wind",
+    "nationalPokedexNumbers": [],
+    "number": "26",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, remove 2 damage counters from each Active Pokémon (remove 1 damage counter if a Pokémon has only 1). If tails, each Active Pokémon is now Asleep."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "np-27",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2e440e96138263fca0d1a1d2636f8188e4d9469aa9846201e752d18cf5c9ee65.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e84279d6928b52f51e1e99767f07851a39ebd2fbeb7e8a166176f8b111e88cad.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tropical Tidal Wave",
+    "nationalPokedexNumbers": [],
+    "number": "27",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, discard all Trainer cards your opponent has in play. If tails, discard all Trainer (excluding Supporter cards) you have in play."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "np-28",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a43f12e1cc16ec2744aca9cb81dc55284615853a521e0441b11e2a2194ae7c21.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a0069c1c0c9555ce3a0612642aad218fa904c03c31c781c7ed7393eac1859fc7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Championship Arena",
+    "nationalPokedexNumbers": [],
+    "number": "28",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card.",
+      "At the end of each player's turn, if that player has 8 or more cards in his or her hand, that player discards a number of cards until that player has 7 cards left in his or her hand."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hajime Kusajima",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Leaf Slice",
+        "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-29",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3b7b41dce92808829da9a8f67db638ca73e2eb705e870b9836dc4c3084ba31de.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0c3d351317e35a1d44db7bcedde172306771ba81fa0364e97a1ebf0543808501.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Celebi",
+    "nationalPokedexNumbers": [
+      251
+    ],
+    "number": "29",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tail Slap",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Razor Leaf",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Grovyle"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "np-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/069dbe7f9c057bd03e06017af857d156414564ffa1cf21d474dcb2915dd116a8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5ce81cfd193e673da8c577376f3d80a45ebe8e2aea7b32a8a5cb7e662cfd1636.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Treecko",
+    "nationalPokedexNumbers": [
+      252
+    ],
+    "number": "3",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Pure Body",
+        "text": "Whenever you attach a Water Energy card from your hand to Suicune, discard an Energy card attached to Suicune. (You can't attach a Water Energy card from your hand if Suicune has no Energy cards attached.)",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "name": "Hypno Wave",
+        "text": "Flip a coin. If heads, this attack does 30 damage plus 20 more damage. If tails, this attack does 30 damage and the Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "np-30",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8da2c0bdbd13f6281d137f7e5263085869af5540b4c34e0609d0f0f9188a332b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/aeb473acf5a9ff159b82932bf1ff0395497065ab5c8ea5f301df9628103c82aa.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Suicune",
+    "nationalPokedexNumbers": [
+      245
+    ],
+    "number": "30",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Synchronized Lift",
+        "text": "As long as you have Articuno ex and Zapdos ex in play, the Retreat Cost for Moltres ex is 0.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ken Ikuji",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Flame Gift",
+        "text": "You may move a Fire Energy card attached to Moltres ex to 1 of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Scorching Wing",
+        "text": "Discard all Fire Energy attached to Moltres ex."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "np-31",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e04d389308e78602ec377299e65402817ff6fc78491f871867b95daf2949fe3a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bbdbeab407403aac202f6a869a1cb30bd1695a4ea5e1dd1fad10c99f7d879a22.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Moltres ex",
+    "nationalPokedexNumbers": [
+      146
+    ],
+    "number": "31",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Synchronized Lift",
+        "text": "As long as you have Zapdos ex and Moltres ex in play, the Retreat Cost for Articuno ex is 0.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Nakaoka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Ice Gift",
+        "text": "You may move a Water Energy attached to Articuno ex to 1 of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Freezing Wing",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "np-32",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/132de194f4f29772a6bb876c51a0a88291bd7c4ecba5e1e7c931a0e8f4aee5ce.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/45b30aec6a89105bbdead3ce22f8e6e65c2b0877c0d0b3a9cd9c03893a02e29e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Articuno ex",
+    "nationalPokedexNumbers": [
+      144
+    ],
+    "number": "32",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Synchronized Lift",
+        "text": "As long as you have Articuno ex and Moltres ex in play, the Retreat Cost for Zapdos ex is 0.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "K. Hoshiba",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Thunder Gift",
+        "text": "You may move a Lightning Energy card attached to Zapdos ex to 1 of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Lightning Wing",
+        "text": "Does 10 damage to 1 of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "np-33",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/989d7aef89f3e6a5fb33f8e3fd0cf8543c01126d3144999a87435f75c15ffb17.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6e85ea4a1908a38a80677f17f0bf627efe6bf6d653b91bd0473fb802c0f9c13e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zapdos ex",
+    "nationalPokedexNumbers": [
+      145
+    ],
+    "number": "33",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Burning Aura",
+        "text": "As long as Typhlosion is your Active Pokémon, put 1 damage counter on each Active Pokémon (both yours and your opponent's) between turns.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Hajime Kusajima",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Flickering Flames",
+        "text": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Rage",
+        "text": "Does 50 damage plus 10 more damage for each damage counter on Typhlosion."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Quilava",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 110,
+    "id": "np-34",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/491447713956d436aaaaaf48230171405a88b0c7e2a8274e8e6df059fb634e98.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8816abd8c007e686ca2bdd930b41d78d93bee092b974d7d9d8b4396437c0073c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Typhlosion",
+    "nationalPokedexNumbers": [
+      157
+    ],
+    "number": "34",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Thunder Wave",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Iron Tail",
+        "text": "Flip a coin until you get tails. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "np-35",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4eea38ff27ff84bbdffe564cdb82076392ef1f41b86c42fba75ff5ffbbe061a8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/490cf21e7526fc9cf3c1d8b747c1f737e5fa435ec45cc8901aa05101274f7434.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu δ",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "35",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "np-36",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/af7eefef1cba3926b1c1310816faa99dc6dae605c62ffa9a1cb94f94345cf9a3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b3c2e9575fe597ef12c7db9d0981cefd621e9cc1f0b4d711274181a573c00395.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tropical Tidal Wave",
+    "nationalPokedexNumbers": [],
+    "number": "36",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, discard all Trainer cards your opponent has in play. If tails, discard all Trainer cards (excluding Supporter cards) you have in play."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Frenzy",
+        "text": "As long as your opponent has Groudon, Groudon ex, Rayquaza, or Rayquaza ex in play. Kyogre ex's attacks do 40 more damage to the Defending Pokémon (before applying Weakness and Resistance).",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Aqua Supply",
+        "text": "You may attach a basic Energy card from your hand to 1 of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Tsunami",
+        "text": "Does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "np-37",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/167204f2c30c0935d11c8ea2e124994b705c3905766239ff60d1953743683176.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/32aec0bd37e7159626d20061927f4d7337939607f90c1fa274b267ac14316d9c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kyogre ex",
+    "nationalPokedexNumbers": [
+      382
+    ],
+    "number": "37",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Frenzy",
+        "text": "As long as your opponent has Kyogre, Kyogre ex, Rayquaza, or Rayquaza ex in play, Groudon ex's attacks do 40 more damage to the Defending Pokémon (before applying Weakness and Resistance).",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Mix-Up",
+        "text": "Flip a coin. If heads, your opponent discards the top card from his or her deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Earthquake",
+        "text": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "np-38",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d15321efcedbc3705a4f9e75bc99975d84433429d212d064bcc0e8b186692eac.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ebe1616738a485803b2fd89a7b3ab5323dd57f0dea6be2ba0febe7f9bcc8973e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Groudon ex",
+    "nationalPokedexNumbers": [
+      383
+    ],
+    "number": "38",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Frenzy",
+        "text": "As long as your opponent has Kyogre, Kyogre ex, Groudon, or Groudon ex in play, Rayquaza ex's attacks do 40 damage to the Defending Pokémon (before applying Weakness and Resistance).",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Dragon Bind",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Twister",
+        "text": "Flip 2 coins. If both are tails, this attack does nothing. For each heads, discard an Energy attached to the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "np-39",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/be60799831971fe01618de6d79f5cd635328a8d343d8169a06f40986557b1e96.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1ab6cee761b6b018f1c412b1d5bc7151207f8cd27efd682b34137916825ef34f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rayquaza ex",
+    "nationalPokedexNumbers": [
+      384
+    ],
+    "number": "39",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Midori Harada",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Poison Breath",
+        "text": "The Defending Pokémon is now Poisoned."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Swift",
+        "text": "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Treecko",
+    "evolvesTo": [
+      "Sceptile"
+    ],
+    "flavorText": null,
+    "hp": 70,
+    "id": "np-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f0b90772a6db0f1a334f466cb942ab3efbb18c3e8a3f8e4aef70667948921805.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/014d0e6965c406710eb114ec853f831b25a5e93d1d7e0f4e39931e4546ff7192.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Grovyle",
+    "nationalPokedexNumbers": [
+      253
+    ],
+    "number": "4",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Psywave",
+        "text": "Does 10 damage times the amount of Energy attached to the Defending Pokémon."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Devolution Beam",
+        "text": "Flip a coin. If heads, choose 1 of either player's Evolved Pokémon, remove the highest stage Evolution card from that Pokémon, and put it into that player's hand."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-40",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2185ff4da52f1f97794407294cb36524ef4612154bf3fe8b3feefacf292c1e3f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b041fa7805ad296c65ea45e63d42b011780c6f01701a6c833ce36f0cba09d19b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "40",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Marshtomp"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "np-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/52fc72a40c8c4af18abc9cff3d945a4b02bd5c3d5bbe962710927ee476cd3cfa.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9d268163bbbf1cd496fc1a4d61ab7973559f0a81e95606581ce78177b3150da8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mudkip",
+    "nationalPokedexNumbers": [
+      258
+    ],
+    "number": "5",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Peck",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Fireworks",
+        "text": "Flip a coin. If tails, discard a Fire Energy card attached to Torchic."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Combusken"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "np-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/56f42a353b2f5f62aecbb2fcc7156dadc23d8c9d17c0f820a9ee618ec8d36377.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bfd36f933166f2737f48f6f9e28af4f78c8e85d7d4a91c2ac748cac841556937.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Torchic",
+    "nationalPokedexNumbers": [
+      255
+    ],
+    "number": "6",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tail Slap",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Razor Leaf",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Grovyle"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "np-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/90a2d65de6e0fad92f742da15c676a973a2350f1f6c1599a5200f34f3d5608c4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/330ed2d9aec0b21afa1a30cc097f20d880da2947af604a0cc4d10d08b7c92810.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Treecko",
+    "nationalPokedexNumbers": [
+      252
+    ],
+    "number": "7",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Peck",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Fireworks",
+        "text": "Flip a coin. If tails, discard a Fire Energy card attached to Torchic."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Combusken"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "np-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6bd4edaa901c04030bd97f734917059ae4f4cacb247dd87f6ddd8ae6f1b9bf1e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2d74788f1510f065ecbdbce4ebfb212eb485466d3307511afd46833e4a8a81b9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Torchic",
+    "nationalPokedexNumbers": [
+      255
+    ],
+    "number": "8",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Flare",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "name": "Double Kick",
+        "text": "Flip 2 coins. This attack does 40 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Torchic",
+    "evolvesTo": [
+      "Blaziken"
+    ],
+    "flavorText": null,
+    "hp": 70,
+    "id": "np-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/51d5196591703135b45f635a786be21556d98c31d6b25827db46356bced08c64.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8277a7593a7e860360c5ce60ba0f2c17e117e0b66c0600fed2b9c49032478590.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/np.json",
+          "kind": "baseline",
+          "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Combusken",
+    "nationalPokedexNumbers": [
+      256
+    ],
+    "number": "9",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "np",
+    "sources": [
+      {
+        "id": "cards/en/np.json",
+        "kind": "baseline",
+        "sha256": "ecbc50976cb33034fa5698f82aa07ae1857d674d0867f7aac29cdf053d87e0a0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  }
+]

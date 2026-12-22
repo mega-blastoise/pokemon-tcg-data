@@ -1,0 +1,2754 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sacred Fire",
+        "text": "This attack does 50 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Fire Blast",
+        "text": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It will reveal itself before a pure-hearted Trainer by shining its bright, rainbow-colored wings.",
+    "hp": 130,
+    "id": "cel25-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ac86c9375590b21fe8e0f48bf28f6ef7c759d66fa7799e76d46a49cece115eeb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f051f12d1a0cbf54c4cd76d049cfcfd5d49d55df8d78303ec358dcc806ceccdb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ho-Oh",
+    "nationalPokedexNumbers": [
+      250
+    ],
+    "number": "1",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Aya Kusube",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Field Crush",
+        "text": "If your opponent has a Stadium in play, discard it."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "name": "White Thunder",
+        "text": "If Reshiram is on your Bench, this attack does 80 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Concealing itself in lightning clouds, it flies throughout the Unova region. It creates electricity in its tail.",
+    "hp": 130,
+    "id": "cel25-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a2a9aa14114b2dddb2084e7da90f9e060415999f56176343b5125dc4c56ee6d5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/94fedbb674afa1ac1b365e02b5659fba3214897ae12fa2d2da782cea7c129ea0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zekrom",
+    "nationalPokedexNumbers": [
+      644
+    ],
+    "number": "10",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Mysterious Tail",
+        "text": "Once during your turn, if this Pokémon is in the Active Spot, you may look at the top 6 cards of your deck, reveal an Item card you find there, and put it into your hand. Shuffle the other cards back into your deck.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Yuu Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Psyshot",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Its DNA is said to contain the genetic codes of all Pokémon, so it can use all kinds of techniques.",
+    "hp": 60,
+    "id": "cel25-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/88982c17796511951524254447f1588254b230f5092b4faf21f2709435456b66.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/59361a79252c3bda060f8006a64d3bfddd3e607cffd47378004cf0d5ab013cc9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "11",
+    "rarity": "Rare Holo",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "AKIRA EGAWA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Breath of Life",
+        "text": "Search your deck for up to 3 basic Energy cards of different types and attach them to your Pokémon in any way you like. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Aurora Horns",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When the horns on its head shine in seven colors, it is said to be sharing everlasting life.",
+    "hp": 120,
+    "id": "cel25-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ec73f26bd2dbdf5bab3d8b5a4c24b7ed549f62acf8265685fb6318e096019a13.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1099fd7bb5af8543cd848e02fbf35178ea241ffebfc8d2cc65ca31a6e3ada313.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Xerneas",
+    "nationalPokedexNumbers": [
+      716
+    ],
+    "number": "12",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Star Protection",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Cosmoem"
+    ],
+    "flavorText": "Whether or not it's a Pokémon from this world is a mystery. When it's in a jam, it warps away to a safe place to hide.",
+    "hp": 60,
+    "id": "cel25-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a94bb58027b2964bcb603d5f851eea876a4261146b123772f0346cd250a3ba71.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fb4620d3e8e3cd19060f2852b7fd1a2f424f0629cedd28b4d89dc261929e6ecf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cosmog",
+    "nationalPokedexNumbers": [
+      789
+    ],
+    "number": "13",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Star Protection",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all damage done to this Pokémon by attacks."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Cosmog",
+    "evolvesTo": [
+      "Solgaleo",
+      "Lunala"
+    ],
+    "flavorText": "As it absorbs light, Cosmoem continues to grow. Its golden shell is surprisingly solid.",
+    "hp": 90,
+    "id": "cel25-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a59f545c49ad7f5714ed14f0a9c1e27a9095640c013368597d38b122b1761473.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/19d1d59c9ab928dab935811225845fd810b365da42a70e7603e5a9b5a4900a40.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cosmoem",
+    "nationalPokedexNumbers": [
+      790
+    ],
+    "number": "14",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Lunar Pain",
+        "text": "Double the number of damage counters on each of your opponent's Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "130",
+        "name": "Psychic Shot",
+        "text": "This attack also does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Cosmoem",
+    "evolvesTo": [],
+    "flavorText": "It sometimes summons unknown powers and life-forms here to this world from holes that lead to other worlds.",
+    "hp": 160,
+    "id": "cel25-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/afe6f31f909b38920e7d3520cbe1a3bc94044966b8c7de914ab678b876363cd7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f006cbcaf256d66ddde98098bdcf87d38db90f71a1609b93b0b4038dbb1c680b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lunala",
+    "nationalPokedexNumbers": [
+      792
+    ],
+    "number": "15",
+    "rarity": "Rare Holo",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Roar of the Sword",
+        "text": "Once during your turn, you may search your deck for a Psychic Energy card and attach it to 1 of your Pokémon. Then, shuffle your deck. If you use this Ability, your turn ends.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Storm Slash",
+        "text": "This attack does 30 more damage for each Psychic Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 220,
+    "id": "cel25-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/525bdb6f73eb64a48aefd1fbf0ff24096e790b0d9836b386f3852e913d43382e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a4e0e142733777abcc63d784c8573482ef6d8f184b86e63a85654d34abd67197.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zacian V",
+    "nationalPokedexNumbers": [
+      888
+    ],
+    "number": "16",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryuta Fuse",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "80×",
+        "name": "Magma Volcano",
+        "text": "Discard the top 5 cards of your deck. This attack does 80 damage for each Energy card you discarded in this way."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Massive Rend",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "This legendary Pokémon is said to represent the land. It went to sleep after dueling Kyogre.",
+    "hp": 130,
+    "id": "cel25-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b94791f656319f6ddc04cc4d17844813a453db1f978586ac5fa066200642a3c4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4309263160fc2572b7cc49726027bbbc455f35c33fe2013f3e6bf185967e2110.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Groudon",
+    "nationalPokedexNumbers": [
+      383
+    ],
+    "number": "17",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Growl of the Shield",
+        "text": "All of your Fighting Pokémon take 20 less damage from attacks from your opponent's Pokémon VMAX (after applying Weakness and Resistance). You can't apply more than 1 Growl of the Shield Ability at a time.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "150",
+        "name": "Heavy Impact",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 220,
+    "id": "cel25-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9595372383c7dc918c243d30dcc7d3d0b98da4c0d975ab7914a1daf0b9173b58.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1b3218e60796aeefc71edaca0e1617d7eceabab8393f68af13752b4d575cecdf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zamazenta V",
+    "nationalPokedexNumbers": [
+      889
+    ],
+    "number": "18",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "AKIRA EGAWA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Cry of Destruction",
+        "text": "Discard up to 3 Special Energy from your opponent's Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Dark Feather",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When its life comes to an end, it absorbs the life energy of every living thing and turns into a cocoon once more.",
+    "hp": 120,
+    "id": "cel25-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7aae2b855585fe3fe445341d959decf59f8a8ed6922cd73d5e1dc3921267ef6b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7711b14523499df9ffdbb3c8f5082dca15b1ce9151b72305d4fcff4befc08556.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Yveltal",
+    "nationalPokedexNumbers": [
+      717
+    ],
+    "number": "19",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Aya Kusube",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Scorching Wind",
+        "text": "This attack does 20 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "name": "Black Flame",
+        "text": "If Zekrom is on your Bench, this attack does 80 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When Reshiram's tail flares, the heat energy moves the atmosphere and changes the world's weather.",
+    "hp": 130,
+    "id": "cel25-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8ca8256ee0459f0638e4d56fb908ab3bb3d88a346f6b25e1f31feafd64fdea4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/92ebfa0b503e87fd29a72f00bec8e2db36aa9a4056b1374b116c192ffbce573a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Reshiram",
+    "nationalPokedexNumbers": [
+      643
+    ],
+    "number": "2",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": "",
+        "name": "Temporal Backflow",
+        "text": "Put a card from your discard pile into your hand."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Metal Blast",
+        "text": "This attack does 20 more damage for each Metal Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It has the power to control time. It appears in Sinnoh-region myths as an ancient deity.",
+    "hp": 130,
+    "id": "cel25-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/47fab6979c2ae9d5876e860b6bd40f7413232e159dd24f420f39b809616d3fc8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/406dc719eb514ea246e19c96e52d056bdf51c5379bad452213ebcfebe4383be2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dialga",
+    "nationalPokedexNumbers": [
+      483
+    ],
+    "number": "20",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Rush In",
+        "text": "Once during your turn, if this Pokémon is on your Bench, you may switch it with your Active Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Solar Geyser",
+        "text": "Attach up to 2 basic Energy cards from your discard pile to 1 of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Cosmoem",
+    "evolvesTo": [],
+    "flavorText": "In writings from the distant past, it's called by the name \"the beast that devours the sun.\"",
+    "hp": 170,
+    "id": "cel25-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b835f1fd3974b14e5b2b221b5c2306a942f81af7fada15b98de6fcb79a682833.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7d32a1218f0ab9b721a6784fa41c8f339dc8ec026450290a7e52a38b15dfd00e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Solgaleo",
+    "nationalPokedexNumbers": [
+      791
+    ],
+    "number": "21",
+    "rarity": "Rare Holo",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Aero Ball",
+        "text": "This attack does 20 damage for each Energy attached to both Active Pokémon."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "160",
+        "name": "Deep Crush",
+        "text": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It is said to be the guardian of the seas. It is rumored to have been seen on the night of a storm.",
+    "hp": 130,
+    "id": "cel25-22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2a12dd6ec64af693a98430151f6deabf1c2cee5727a2838611c711a9fd8b6f6a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8e121ba291a0c4c2a94026ce033319f357f8d06fd4151d060bcbb1bd65d9f89.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lugia",
+    "nationalPokedexNumbers": [
+      249
+    ],
+    "number": "22",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "KIYOTAKA OSHIYAMA",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "cel25-23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1de5351742c6f5b78fc024d16f61fea248cbf48e2c2fe1dcdd1300600c47dea5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7c8797c10e8cb0e2c4551538ed04a2393d55ba6663c526f099a532d62734f2d8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Professor's Research (Professor Oak)",
+    "nationalPokedexNumbers": [],
+    "number": "23",
+    "rarity": "Rare Holo",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard your hand and draw 7 cards.",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "cel25-24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9132d258f764348bb8be3ab15c7aac9e8a9fd7269b8a8395ab4be44904882102.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/894101f9b008e0ce10e4d0da96ae73f90716fb5baebf4e0300c8fa1ca262eb46.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Professor's Research (Professor Oak)",
+    "nationalPokedexNumbers": [],
+    "number": "24",
+    "rarity": "Rare Ultra",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard your hand and draw 7 cards.",
+      "You may play only 1 Supporter card during your turn."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Mysterious Tail",
+        "text": "Once during your turn, if this Pokémon is in the Active Spot, you may look at the top 6 cards of your deck, reveal an Item card you find there, and put it into your hand. Shuffle the other cards back into your deck.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Saki Hayashiro",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Psyshot",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Its DNA is said to contain the genetic codes of all Pokémon, so it can use all kinds of techniques.",
+    "hp": 60,
+    "id": "cel25-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a37ea80c99983b706bda400b12d3da06b8499e190028e2642264927d84b3b3ba.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d7b67dd3eb952252e1a87645c0bf0ffcf29dfc896a4b019cf4a2bf95a336229e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "25",
+    "rarity": "Rare Holo",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryuta Fuse",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Aqua Storm",
+        "text": "Discard the top 5 cards of your deck, and then choose 2 of your opponent's Benched Pokémon. This attack does 50 damage for each Energy card you discarded in this way to each of those Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Surf",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It is said to have widened the seas by causing downpours. It had been asleep in a marine trench.",
+    "hp": 130,
+    "id": "cel25-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/927142822befc616cfa7879e516b7e15315b42b5121d4fe11b66891439d9c024.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2629f3438fa83ae9678b310a4b270bb77347472569e54bceaa21a4d4c16c55da.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kyogre",
+    "nationalPokedexNumbers": [
+      382
+    ],
+    "number": "3",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Absolute Space",
+        "text": "As long as this Pokémon is in the Active Spot, your opponent can't play any Stadium cards from their hand.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "name": "Overdrive Smash",
+        "text": "During your next turn, this Pokémon's Overdrive Smash attack does 80 more damage (before applying Weakness and Resistance)."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It has the ability to distort space. It is described as a deity in Sinnoh-region mythology.",
+    "hp": 130,
+    "id": "cel25-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/be302f8f2c061904970defcb0392feb4991135ee3964623a3867db4d100f0816.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6580eefb1a010c1bc6667a6e088239d47beec69ef377f07f17ee79f4e534ddef.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Palkia",
+    "nationalPokedexNumbers": [
+      484
+    ],
+    "number": "4",
+    "rarity": "Rare",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Gnaw",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Thunder Jolt",
+        "text": "Flip a coin. If tails, this Pokémon also does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "It has small electric sacs on both its cheeks. If threatened, it looses electric charges from the sacs.",
+    "hp": 60,
+    "id": "cel25-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2193b7c4bf6eafba718cade04b65c7802f6a7714b7f02142d4f03a84d5705f01.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c3a4b6d3b43ad8812863fd7d18ba6196c8f9d1a84632abb698d50de77b81ea48.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "5",
+    "rarity": "Rare Holo",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "aky CG Works",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Thunder Shock",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Fly",
+        "text": "Flip a coin. If tails, this attack does nothing. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 190,
+    "id": "cel25-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1ede296c342550d755bb95338aa1046c818b11c0720479996513165b8dc369c7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0b552843251c676d55235081e419ccf5bc2bddfcc2296b856051c49d61a2a680.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Flying Pikachu V",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "6",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "aky CG Works",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "160",
+        "name": "Max Balloon",
+        "text": "During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Basic Pokémon."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Flying Pikachu V",
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 310,
+    "id": "cel25-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b0b414dc7c2cbc224249e11608d13cba783f3963b12f5c007f9f6ca55fc3f653.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c5c3b938fbacc174f6aed8b9f3cacb05be3e43c068b7ddd7848225c7f1f78c6f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Flying Pikachu VMAX",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "7",
+    "rarity": "Rare Holo VMAX",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [
+      "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "aky CG Works",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "150",
+        "name": "Surf",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 200,
+    "id": "cel25-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/efcd2c1b2c1a9e2c2cff7572a81dd8c9dcf2b21c7d42f852d4b556665e03ad4f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f49594d56cc3efeb8a6548eae36359e1447fa9b88a889db744b989fb617cc31f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Surfing Pikachu V",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "8",
+    "rarity": "Rare Holo V",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "V rule: When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "aky CG Works",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "160",
+        "name": "Max Surfer",
+        "text": "This attack also does 30 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Surfing Pikachu V",
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 310,
+    "id": "cel25-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8007f8c424c5c57fc15849b8185f021d3c32aeeb0b1857e80aa88734eccb1907.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f07c8fe4d930e03c85f020ebefd47307db79c4761e4e61b1e2d62a124cb73a46.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25.json",
+          "kind": "baseline",
+          "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Surfing Pikachu VMAX",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "9",
+    "rarity": "Rare Holo VMAX",
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "VMAX rule: When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "cel25",
+    "sources": [
+      {
+        "id": "cards/en/cel25.json",
+        "kind": "baseline",
+        "sha256": "4aaee973fc98a7b8ee9b0f030d9f4e569d7c6219b260d409bfb175ff1429b4ba",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  }
+]

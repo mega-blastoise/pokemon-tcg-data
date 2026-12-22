@@ -1,0 +1,2584 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Takashi Yamaguchi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Combustion",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sacred Fire",
+        "text": "Flip a coin. If heads, choose 1 of your opponent's Pokémon. This attack does 80 damage to that Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A legend says that its body glows in seven colors. A rainbow is said to form behind when it flies.",
+    "hp": 80,
+    "id": "hsp-HGSS01",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2efab30bb1e350c30792476852a27f41219d3db08dd78694de9429fabefa583c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4189d25453bb2a67d9d02120d0c42b5e0d8303ed44dd17d53487fe25906311f9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ho-Oh",
+    "nationalPokedexNumbers": [
+      250
+    ],
+    "number": "HGSS01",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Takashi Yamaguchi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "20",
+        "name": "Wave Splash",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Aeroblast",
+        "text": "Flip 2 coins. This attack does 50 damage plus 20 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It is said that it quietly spends its time deep at the bottom of the sea because its powers are too strong.",
+    "hp": 90,
+    "id": "hsp-HGSS02",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ff7a754e7044df073fd53f021cc08aa45ca578e0d368f55d0da79a1fe0a2eafc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2f1673e6a59dc40d0b61002a2950b943d33f6fe82d492d2bc2fcfdf74adde001.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lugia",
+    "nationalPokedexNumbers": [
+      249
+    ],
+    "number": "HGSS02",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kanako Eo",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Recharge",
+        "text": "Flip a coin. If heads, search your deck for a Lightning Energy card and attach it to Pikachu. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Thunderbolt",
+        "text": "Discard all Energy attached to Pikachu."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "It occasionally uses an electric shock to recharge a fellow Pikachu that is in a weakened state.",
+    "hp": 70,
+    "id": "hsp-HGSS03",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2e8bd9e0fe63fdaa32efece87b11404510b41c9a8c45b1ceed1d14de54d29522.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cd4aff7464c71eeb9c00eb82ec543067301a3f3ed52b10cadfd16d8f2a437a89.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "HGSS03",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "+10"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Tenacious Bind",
+        "text": "As long as Wobbuffet is your Active Pokémon, your opponent's Active Pokémon's Retreat Cost is ColorlessColorless more.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "match",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Trip Over",
+        "text": "Flip a coin. If heads, this attack does 20 damage plus 30 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "To keep its pitch-black tail hidden, it lives quietly in the darkness. It is never first to attack.",
+    "hp": 90,
+    "id": "hsp-HGSS04",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/754832c7e59b742a635d1dcbae33a27ff07fce0799cb9b98a6a88a044bf015bf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7b4232125a11a613dc07937ffe2dcefed3ece0501814afb49acdec70dd28e68a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Wobbuffet",
+    "nationalPokedexNumbers": [
+      202
+    ],
+    "number": "HGSS04",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Insomnia",
+        "text": "Hoothoot can't be Asleep.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Peck",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Noctowl"
+    ],
+    "flavorText": "It has a perfect sense of time. Whatever happens, it keeps rhythm by precisely tilting its head in time.",
+    "hp": 50,
+    "id": "hsp-HGSS05",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/72e6f8be6b26876a0224257608af68a439689eb29e1014e0916461d57e0d3579.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ad6f744ba6923bc942863387e0485099f15ee392e65468d3d5215d6a005feb3c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Hoothoot",
+    "nationalPokedexNumbers": [
+      163
+    ],
+    "number": "HGSS05",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Night Scope",
+        "text": "Once during your turn (before your attack), you may look at your opponent's hand. This power can't be used if Noctowl is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Hypnoblast",
+        "text": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Hoothoot",
+    "evolvesTo": [],
+    "flavorText": "When it needs to think, it rotates its head 180 degrees to sharpen its intellectual power.",
+    "hp": 90,
+    "id": "hsp-HGSS06",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ffabb807c1854f567cfc45f63b18585bcd4abdb65a7a352239b7619d550c664e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0d14bcfb4d4a578b034f121663432aaef1ae2ba79f96d0ad1ca95501bdbceffc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Noctowl",
+    "nationalPokedexNumbers": [
+      164
+    ],
+    "number": "HGSS06",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Rain Dance",
+        "text": "As often as you like during your turn (before your attack), you may attach a Water Energy from your hand to 1 of your Water Pokémon. This power can't be used if Feraligatr is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kent Kanetsuna",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "60+",
+        "name": "Hydro Crunch",
+        "text": "Does 60 damage plus 10 more damage for each damage counter on the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Croconaw",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 140,
+    "id": "hsp-HGSS07",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c00f12dfa65fb210b2ecc303c2f1ae395031abb7fe9fb35c646f332d24162d77.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c9abd2feafb58660cc5d211b909f1df24f3d45917ab5d7cd7800aabe85343e86.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Feraligatr",
+    "nationalPokedexNumbers": [
+      160
+    ],
+    "number": "HGSS07",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2",
+      "Prime"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Leaf Trans",
+        "text": "As often as you like during your turn (before your attack), you may move a Grass Energy attached to 1 of your Pokémon to another of your Pokémon. This power can't be used if Meganium is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Noriko Hotta",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Solarbeam",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Bayleef",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 150,
+    "id": "hsp-HGSS08",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/efae24de33e5d30f729b852bff2e0cbb46c0d7262ed4e0b239720b6e7c93a666.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e6337154a112868536eccfadc11f465577a902a7ef30858f75a7151e0527b952.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Meganium",
+    "nationalPokedexNumbers": [
+      154
+    ],
+    "number": "HGSS08",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2",
+      "Prime"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Afterburner",
+        "text": "Once during your turn (before your attack), you may search your discard pile for a Fire Energy card and attach it to 1 of your Pokémon. If you do, put 1 damage counter on that Pokémon. This power can't be used if Typhlosion is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Wataru Kawahara",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Flare Destroy",
+        "text": "Discard an Energy card attached to Typhlosion and discard an Energy card attached to the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Quilava",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 140,
+    "id": "hsp-HGSS09",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1b76ee41c66348e45ea28bc643b5b1650350d3ac96897f9988b1f23cbf1cc386.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ffde3b3889854abad8184f033fcb1efcdd07d634fba6e7477ab4b81a231760a0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Typhlosion",
+    "nationalPokedexNumbers": [
+      157
+    ],
+    "number": "HGSS09",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2",
+      "Prime"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Wataru Kawahara",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Energy Assist",
+        "text": "Search your discard pile for a basic Energy card and attach it to 1 of your Benched Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Infinite Wind",
+        "text": "If Latios is on your Bench, remove 2 damage counters from each of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It communicates using telepathy. Its body is covered in down that refracts light to make it invisible.",
+    "hp": 80,
+    "id": "hsp-HGSS10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d437c2c38e2c7140c57907dda97e3dadacd1d1eb2871941b38627aefb6708a78.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fdf3ae1a66c836f7b149742cb5335146568e387c2e421a1658b449b7f048f40c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Latias",
+    "nationalPokedexNumbers": [
+      380
+    ],
+    "number": "HGSS10",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Luster Float",
+        "text": "If you have Latias in play, the Retreat Cost for Latios is 0.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Wataru Kawahara",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Infinite Wing",
+        "text": "Discard 2 Energy attached to Latios."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It understands human speech and is highly intelligent. It is a tender Pokémon that dislikes fighting.",
+    "hp": 90,
+    "id": "hsp-HGSS11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/efa0b2f0e003339570af67bfd8f4e6cd78fa7cb54288b5366c4a1606c9f8410a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/158bd3c64e37c743cb462070e4fa4ab3c61b929da6015024f6a12917151313fe.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Latios",
+    "nationalPokedexNumbers": [
+      381
+    ],
+    "number": "HGSS11",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Sweet Sleeping Face",
+        "text": "As long as Cleffa is Asleep, prevent all damage done to Cleffa by attacks.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 0,
+        "cost": [],
+        "damage": "",
+        "name": "Eeeeeeek",
+        "text": "Shuffle your hand into your deck, then draw 6 cards. Cleffa is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Clefairy"
+    ],
+    "flavorText": "Because of its unusual, star-like silhouette, people believe that it came here on a meteor.",
+    "hp": 30,
+    "id": "hsp-HGSS12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/01ea8beccb2465ca0f729ed605070554fdf2927a4961b14adc8d56cc85e7f316.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ab9e045855045733530ef5534a3983ba9d400342c15661e5c841cffd2bf68ad2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cleffa",
+    "nationalPokedexNumbers": [
+      173
+    ],
+    "number": "HGSS12",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Sweet Sleeping Face",
+        "text": "As long as Smoochum is Asleep, prevent all damage done to Smoochum by attacks.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Midori Harada",
+    "attacks": [
+      {
+        "convertedEnergyCost": 0,
+        "cost": [],
+        "damage": "",
+        "name": "Energy Antics",
+        "text": "Move an Energy card attached to 1 of your opponent's Pokémon to another of your opponent's Pokémon. Smoochum is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Jynx"
+    ],
+    "flavorText": "Its lips are the most sensitive part of its body. It always uses its lips first to examine things.",
+    "hp": 30,
+    "id": "hsp-HGSS13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/26fec057cbc738f599d7863fbb2a1b8f5a48ae42badc15f8fd8ddb630228ff3e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/71dca9fbdb331e9f1ff40388e1f6cde369ecd1fb9815ed2105ae83f042ba949f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Smoochum",
+    "nationalPokedexNumbers": [
+      238
+    ],
+    "number": "HGSS13",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Ferry",
+        "text": "Search your discard pile for a Supporter card, show it to your opponent, and put it into your hand."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Surf",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It ferries people across the sea on its back. It may sing an enchanting cry if it is in a good mood.",
+    "hp": 90,
+    "id": "hsp-HGSS14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3324b85470b9d8e9bee445a756bd340325de37e51a74a21bdb064c33b8d25d91.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8d642ea885e9f467e6fd86928493d5b4e229cbfe9a9bcaff3516f41b4b90708.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lapras",
+    "nationalPokedexNumbers": [
+      131
+    ],
+    "number": "HGSS14",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Fermenting Liquid",
+        "text": "Whenever you attach an Energy card from your hand to Shuckle, draw a card.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "match",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Shell Stunner",
+        "text": "Flip a coin. If heads, prevent all damage done to Shuckle by attacks during your opponent's next turn."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+    "hp": 60,
+    "id": "hsp-HGSS15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/565da55c335e96cd77042313956bc67665f179f35180a600adc6621b535c94b6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/72e3f1832bd8f5f2d85eeccff0aba9c3fe38b163b318fdd426078ccdcd9d2752.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shuckle",
+    "nationalPokedexNumbers": [
+      213
+    ],
+    "number": "HGSS15",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Collect",
+        "text": "Draw 2 cards."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Thunder Jolt",
+        "text": "Flip a coin. If tails, Plusle does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It absorbs electricity from telephone poles. It shorts out its body to create crackling noises.",
+    "hp": 60,
+    "id": "hsp-HGSS16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/53c0cf0e604837dee54dfb694361c7a40a1428bf47dcd85f89acc2cd23cef844.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fe9258fc18a23767e72828261bf9b5759f5916b85fcea2c3e8685fcebb5cb498.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Plusle",
+    "nationalPokedexNumbers": [
+      311
+    ],
+    "number": "HGSS16",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Call for Family",
+        "text": "Search your deck for up to 2 Basic Pokémon and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10+",
+        "name": "Tag Team Boost",
+        "text": "If Plusle is on your Bench, this attack does 10 damage plus 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Exposure to electricity from Minun and Plusle promotes blood circulation and relaxes muscles.",
+    "hp": 60,
+    "id": "hsp-HGSS17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dc8ff781551e5e0ca18555dda76523d00b83ac0f433fe321ee38ea22ebd56b18.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2c51924399e90d8ed128081687edc22f63790a642c7f6176d206bc7eab75af26.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Minun",
+    "nationalPokedexNumbers": [
+      312
+    ],
+    "number": "HGSS17",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "hsp-HGSS18",
+    "images": {
+      "large": "https://images.pokemontcg.io/hsp/HGSS18_hires.png",
+      "small": "https://images.pokemontcg.io/hsp/HGSS18.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tropical Tidal Wave",
+    "nationalPokedexNumbers": [],
+    "number": "HGSS18",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, discard all Trainer and Stadium cards your opponent has in play. If tails, discard all Trainer and Stadium cards you have in play."
+    ],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Noriko Hotta",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Zap Cannon",
+        "text": "During your next turn, Raikou can't use Zap Cannon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "The rain clouds it carries let it fire thunderbolts at will. They say that it descended with lightning.",
+    "hp": 80,
+    "id": "hsp-HGSS19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5eb6c3c6d096bb22c01c64020197afb32d3490fb8744806ed78bd2b696e7002f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/72cd701c09ad43e7d11c808875443677c51d1052e7bdc5550b7c55d9ebc75f1b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Raikou",
+    "nationalPokedexNumbers": [
+      243
+    ],
+    "number": "HGSS19",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yuri Umemura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Flare Blitz",
+        "text": "Discard all Fire Energy attached to Entei."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Volcanoes erupt when it barks. Unable to contain its sheer power, it races headlong around the land.",
+    "hp": 80,
+    "id": "hsp-HGSS20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/104e52ee5d897a726b30b4cb609ee782014233432ce89f74ccef2a0e810877be.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/884664db1311919b8014d47937b2b344ec44305d0995d8665c96d83de614c8e3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Entei",
+    "nationalPokedexNumbers": [
+      244
+    ],
+    "number": "HGSS20",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hideaki Hakozaki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Sheer Cold",
+        "text": "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Said to be the embodiment of north winds, it can instantly purify filthy, murky water.",
+    "hp": 80,
+    "id": "hsp-HGSS21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a75120f45497c534cc8121f37da88f50d4bda4164362b30b9462ec5cbafbcd43.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8536c545f93253d454a90aa7cd95b6ba5ca08f61dd740538292e5b11ef9061a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Suicune",
+    "nationalPokedexNumbers": [
+      245
+    ],
+    "number": "HGSS21",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Stiffen",
+        "text": "During your opponent's next turn, any damage done to Porygon by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Version Update",
+        "text": "Search your deck for Porygon2, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Porygon2"
+    ],
+    "flavorText": "It is a manmade Pokémon. Since it doesn't breathe, people are eager to try it in any environment..",
+    "hp": 50,
+    "id": "hsp-HGSS22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a43ac18c3902f4f980716c55906b0d39f2e74bb2da81c66f1eaa37f5357fe9b8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5f743dea9082835cc24b8285128ecebfc8c274dbcfcac7e9d887d126f5d1d55d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Porygon",
+    "nationalPokedexNumbers": [
+      137
+    ],
+    "number": "HGSS22",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Shortcut",
+        "text": "The Retreat Cost for each Porygon, Porygon2, and Porygon-Z you have in play is Colorless less.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Reckless Charge",
+        "text": "Porygon2 does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Porygon",
+    "evolvesTo": [
+      "Porygon-Z"
+    ],
+    "flavorText": "This upgraded version of Porygon is designed for space exploration. It can't fly, though.",
+    "hp": 80,
+    "id": "hsp-HGSS23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ab29e448b51149efd11f7447c3baec811a085504c5acedb796dabf8a017e9a71.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5145db45162e5057ada5a7dc86e05c1614d39876bd8b5e5bd976616308681cf6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Porygon2",
+    "nationalPokedexNumbers": [
+      233
+    ],
+    "number": "HGSS23",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Detect",
+        "text": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to Hitmonchan during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Sky Uppercut",
+        "text": "This attack's damage isn't affected by Resistance."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Its punches slice the air. However, it seems to need a short break after fighting for three minutes.",
+    "hp": 70,
+    "id": "hsp-HGSS24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/416867686a6b34f58f24216163ecc5ed9d5fe0d484fdfd24521f1943eeee8078.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/04ccc69c7b8229a18d9dcb2d65124b1d6b4e9d98474efd0bef2d1ef91f2b6b83.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Hitmonchan",
+    "nationalPokedexNumbers": [
+      107
+    ],
+    "number": "HGSS24",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20",
+        "name": "Kick",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "High Jump Kick",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "If it starts kicking repeatedly, both legs will stretch even longer to strike a fleeing foe.",
+    "hp": 80,
+    "id": "hsp-HGSS25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6722a23c65002f70332519c2758d8eb494ccb22f6776d6dbfe9766691370eaac.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/63aa89213e4406a77334f45cd1dc49a507fb00733585c35d55a71cacac454087.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/hsp.json",
+          "kind": "baseline",
+          "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Hitmonlee",
+    "nationalPokedexNumbers": [
+      106
+    ],
+    "number": "HGSS25",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "hsp",
+    "sources": [
+      {
+        "id": "cards/en/hsp.json",
+        "kind": "baseline",
+        "sha256": "088103522f80dbf365f82370336652e6d2f8d95c5f5d50f637279bca98e6a6d0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  }
+]
