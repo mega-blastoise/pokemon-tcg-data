@@ -1,0 +1,1658 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Fire Wing",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Fire Blast",
+        "text": "Discard a Fire Energy attached to Ho-Oh."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 80,
+    "id": "pop5-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5d15f43d79b39fe8361f0ec9ba03dbd42ffab8051ff91fceca0deb7b70e993de.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/355c0ea175ccaf9519a06c3a81683d2021f6af3e191e351386ad8744978461c6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ho-Oh",
+    "nationalPokedexNumbers": [
+      250
+    ],
+    "number": "1",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Scratch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Bite",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Charmeleon"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "pop5-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fae9bf365702dea23ece22517ea9252d861c2c5e88ce02fd47ad452f507a5d11.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5f0d7a58e1ba45ef044c1e223ed9c8fc8cc66233edae791daa1849fa5a15a3de.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmander δ",
+    "nationalPokedexNumbers": [
+      4
+    ],
+    "number": "10",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "",
+        "name": "Feint Attack",
+        "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on that Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Persian"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "pop5-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2196794f44633dacb908de8bda4cbae00152602d940d42354f5e47a96233e8d4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8b9da2513eba0c1d4518e8f84829483c7df3ba9237df02917011809b6118f7c0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Meowth δ",
+    "nationalPokedexNumbers": [
+      52
+    ],
+    "number": "11",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Lightning Ball",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Thunderbolt",
+        "text": "Discard all Energy cards attached to Pikachu."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "pop5-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b08fca413b4fe1fdf05bdb116384a7ef2d055d0e71343de6e27bc843768c08b8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/420a2c0ac3d4cc46aa0bbbcb08452a8e84b7514639aa0b7220a7e0ba964e38f2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "12",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Electric Punch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Heavy Metal",
+        "text": "Flip a coin for each Metal Energy attached to Pikachu. This attack does 10 damage plus 20 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": null,
+    "hp": 40,
+    "id": "pop5-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/93677982b6a70ede01ca3548ea693144d765a25ae1886837a10e76b6a17f6fdb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9bbe6aa13c350be679c9e42ba00781d6ed3fd1ced009ca272afbb26d0e399263.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu δ",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "13",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Mist",
+        "text": "Any damage done to Pelipper by attacks from Stage 2 Evolved Pokémon (both yours and your opponent's) is reduced by 30 (after applying Weakness and Resistance).",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Lightning Wing",
+        "text": "Does 10 damage to 1 of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Wingull",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "pop5-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d0ddfc4e7c89ca621b69a008f7a3e7b987abab48714321772a60f4912a8a6437.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/02c36f42ba288ee69eda3a57b129d579c5b455be6270f65839d136396343dc6f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pelipper δ",
+    "nationalPokedexNumbers": [
+      279
+    ],
+    "number": "14",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Detect",
+        "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Zangoose during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Metal Claw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "pop5-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0a151495a89a629f5362a444caf1913906e5f06c13fcdd1b7b0db291a8a1cb81.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/890383a20722812ede60161c1d4a357ff376910e19243fcdb415dcf4a45a750b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zangoose δ",
+    "nationalPokedexNumbers": [
+      335
+    ],
+    "number": "15",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Purple Ray",
+        "text": "Once during your turn, when you put Espeon Star from your hand onto your Bench, you may use this power. Each Active Pokémon (both yours and your opponent's) is now Confused.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "name": "Psychic Boom",
+        "text": "Does 30 damage plus 10 more damage for each Energy attached to the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "pop5-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/56cdaf03e00877e9e29abe34a47dcb0503414652c285a3685b7ddf094bfd8e00.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5dfeeda59d5d1ba240bedca9869695042085e47335dc89898fedd4327621d92c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Espeon ★",
+    "nationalPokedexNumbers": [
+      196
+    ],
+    "number": "16",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Pokémon Star in your deck."
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "Star"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Dark Ray",
+        "text": "Once during your turn, when you put Umbreon Star from your hand onto your Bench, you may choose 1 card from your opponent's hand without looking and discard it.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "",
+        "name": "Feint Attack",
+        "text": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on that Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "pop5-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f4bbc570be88cc2f3951aad43bb25da5326286f0fd3b447ecf5da7b2aaf4bbfd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/59c7e34c01ee9806fe5162ed0ba108a37d754d256ab33d70055e8e096562e422.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Umbreon ★",
+    "nationalPokedexNumbers": [
+      197
+    ],
+    "number": "17",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Pokémon Star in your deck."
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "Star"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Super Psy Bolt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Aerowing",
+        "text": "Before doing damage, you may flip a coin. If tails, this attack does nothing. If heads, this attack does 60 damage instead."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 80,
+    "id": "pop5-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f45f4646b906f0dff6d6a961785f89cc8493d5307a50b1e976b5d50e271538a0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2c7e4fa4264fe71411fb856e81399d5761f9e36ccd713d255683be39194a8153.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lugia",
+    "nationalPokedexNumbers": [
+      249
+    ],
+    "number": "2",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Copy",
+        "text": "Choose 1 of the Defending Pokémon's attacks. Copy copies that attack. This attack does nothing if Mew doesn't have the Energy necessary to use that attack. (You must still do anything else required for that attack.) Mew performs that attack."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "",
+        "name": "Extra Draw",
+        "text": "If your opponent has any Pokémon-ex in play, search your deck for up to 2 basic Energy cards and attach them to Mew. Shuffle your deck afterward."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "pop5-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9c799630f53f6ed6e8d6c22cdf7f20d526680d36b6a49a749b3b0d1ad934f064.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6566e11928777ffb7b2ad27ce2760c603114df52cd7ddac3a98e21a6a80daf0d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew δ",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "3",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Takumi Akabane",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "pop5-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6e4a8412d6294f5c0939e1b205fc50025aa9e52d8ec6b5ad26bf4cfc6dff41ce.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5c6af6880d097de73dd77f8dcad540470b9f4b46b5e5bf114dfc30b060189829.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Double Rainbow Energy",
+    "nationalPokedexNumbers": [],
+    "number": "4",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Double Rainbow Energy can be attached only to an Evolved Pokémon (excluding Pokémon-ex). While in play, Double Rainbow Energy provides every type of Energy but provides 2 Energy at a time. (Has no effect other than providing Energy.) Damage done to your opponent's Pokémon by the Pokémon Double Rainbow Energy is attached to is reduced by 10 (before applying Weakness and Resistance). When the Pokémon Double Rainbow Energy is attached to is no longer an Evolved Pokémon, discard Double Rainbow Energy."
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Special"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Slash",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Thunder Jolt",
+        "text": "Flip a coin. If tails, Charmeleon does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Charmander",
+    "evolvesTo": [
+      "Charizard"
+    ],
+    "flavorText": null,
+    "hp": 70,
+    "id": "pop5-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b0fc64f64325e0251155835540c011aefabfbf69088a52519bb54566490a362c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bf2bead0af9e0044745e22fac117c387568cc42c9b6d155dac57fc246e94e7c3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmeleon δ",
+    "nationalPokedexNumbers": [
+      5
+    ],
+    "number": "5",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "pop5-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/29fbf14d4e917a7809e0388b15e8ba954452b7e274d0050ad67b04b120ce6384.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c56f140a9f388f22674a276a40b0acab3dadb60ce33e2b59d5086720096e2650.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bill's Maintenance",
+    "nationalPokedexNumbers": [],
+    "number": "6",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+      "If you have any cards in your hand, shuffle 1 of them into your deck, then draw 3 cards."
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "pop5-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dffc7823ff88806a6f3e3754dfe794adaa5aaa5b34d4d0e6111f5d1127d1ca5a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6f326a6cdf2b90ffbc4a070c67c68752c93f802f06fbd670c0875acd045d9edd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rare Candy",
+    "nationalPokedexNumbers": [],
+    "number": "7",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Choose 1 of your Basic Pokémon in play. If you have a Stage 1 or Stage 2 card that evolves from that Pokémon in your hand, put that card on the Basic Pokémon. (This counts as evolving that Pokémon.)"
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshikawa",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "pop5-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4bd07aef11b492df10896d9c24674fa0ce39de0a869f9901e9605986ea4acada.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/51d9f28e3a70281219e0adc05fda29d3c422f82fb0236e42942c2a2dfd5504fc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Boost Energy",
+    "nationalPokedexNumbers": [],
+    "number": "8",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Boost Energy can be attached only to an Evolved Pokémon. Discard Boost Energy at the end of the turn it was attached. Boost Energy provides ColorlessColorlessColorless Energy. The Pokémon Boost Energy is attached to can't retreat. If the Pokémon Boost Energy is attached to isn't an Evolved Pokémon, discard Boost Energy."
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Special"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Takumi Akabane",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "pop5-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6a735fb83d5a8a068e3a70ee734c58e94c6ba5df3349622ab6fae2bc91489f3c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a80a74badd397be4ad72009663822d93e32f1c0112e2c2458366c1cea70b2273.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/pop5.json",
+          "kind": "baseline",
+          "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "δ Rainbow Energy",
+    "nationalPokedexNumbers": [],
+    "number": "9",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "δ Rainbow Energy provides Colorless Energy. While attached to a Pokémon that has δ on its card, δ Rainbow Energy provides every type of Energy but provides only 1 Energy at a time. (Has no effect other than providing Energy.)"
+    ],
+    "setId": "pop5",
+    "sources": [
+      {
+        "id": "cards/en/pop5.json",
+        "kind": "baseline",
+        "sha256": "be87d064a5981a6d5a1dad558fab18a4e30e3c111ba1e903dd51e401c4c53791",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Special"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  }
+]

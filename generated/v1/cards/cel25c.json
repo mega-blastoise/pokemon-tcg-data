@@ -1,0 +1,2605 @@
+[
+  {
+    "abilities": [
+      {
+        "name": "Exoskeleton",
+        "text": "Any damage done to Donphan by attacks is reduced by 20 (after applying Weakness and Resistance).",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kent Kanetsuna",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "60",
+        "name": "Earthquake",
+        "text": "Does 10 damage to each of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "90",
+        "name": "Heavy Impact",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Phanpy",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "cel25c-107_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5dfa731baf3f883c007699532dc47b336d631d9fd00a6269e4222d733f7606a9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/674f29038a4e9d0c8f87e0dad98313c77c696b980ba36997427d0a91f3280bc3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Donphan",
+    "nationalPokedexNumbers": [
+      232
+    ],
+    "number": "107",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "Prime"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Bright Look",
+        "text": "Once during your turn (before your attack), when you put Luxray GL LV.X from your hand onto your Active Luxray GL, you may switch the Defending Pokémon with 1 of your opponent's Benched Pokémon.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Flash Impact",
+        "text": "Does 30 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Luxray GL",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 110,
+    "id": "cel25c-109_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8b62a66c212a9a3baca57ada857ca8e888e5c80728df2465cb4f2e6cef4681bc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5ba428b31d4c83608d9661db8102cd7f46618aa0d37d630b24a0876efb08f831.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "X",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Luxray GL LV.X",
+    "nationalPokedexNumbers": [
+      405
+    ],
+    "number": "109",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [
+      "Put this card onto your Active Luxray GL. Luxray GL LV. X can use any attack, Poké-Power, or Poké-Body from its previous Level."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Level-Up",
+      "SP"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Outrage",
+        "text": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Blue Flare",
+        "text": "Discard 2 Fire Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "This Pokémon appears in legends. It sends flames into the air from its tail, burning up everything around it.",
+    "hp": 130,
+    "id": "cel25c-113_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4fb0761060c543c6eebd67e2864073c456bbd1ebe8b502b7470c42dde658c352.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9ad7da0df82c7e539441e573752519d4fe33bdcccc0bbec3a4fd3e25dcd28ddf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Reshiram",
+    "nationalPokedexNumbers": [
+      643
+    ],
+    "number": "113",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Outrage",
+        "text": "Does 10 more damage for each damage counter on this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Bolt Strike",
+        "text": "This Pokémon does 40 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "This Pokémon appears in legends. In its tail, it has a giant generator that creates electricity.",
+    "hp": 130,
+    "id": "cel25c-114_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e788f96cc1def28559f7efd7974d9aa651b0ef4f8f8461193b6145ffed20f118.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7c564ec034b00910710f291092e48037d066e2d2b3039ff208a2d39c92f71688.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zekrom",
+    "nationalPokedexNumbers": [
+      644
+    ],
+    "number": "114",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Healing Breath",
+        "text": "Once during your turn (before your attack), when you put Garchomp C LV.X from your hand onto your Active Garchomp C, you may remove all damage counters from each of your Pokémon SP.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shizurow",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Dragon Rush",
+        "text": "Discard 2 Energy attached to Garchomp C. Choose 1 of your opponent's Pokémon. This attack does 80 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Garchomp C can't use Dragon Rush during your next turn."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Garchomp C",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 110,
+    "id": "cel25c-145_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5356035da54917c4d83f409fe80fbcb64f91c45c69bb39e17c5f84c859ebbbdb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/253b684c6806454b9037001202a1d4c3be6dafe8400b9964678d487b6c8c316c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "X",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Garchomp C LV.X",
+    "nationalPokedexNumbers": [
+      445
+    ],
+    "number": "145",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Put this card onto your Active Garchomp C. Garchomp C LV.X can use any attack, Poké-Power, or Poké-Body from its previous Level."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Level-Up",
+      "SP"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Colorless",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Energy Trans",
+        "text": "As often as you like during your turn (before your attack), you may take 1 Grass Energy card attached to 1 of your Pokémon and attach it to a different one. This power can't be used if Venusaur is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": "60",
+        "name": "Solarbeam",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Ivysaur",
+    "evolvesTo": [],
+    "flavorText": "This plant blooms when it is absorbing solar energy. It stays on the move to seek sunlight.",
+    "hp": 100,
+    "id": "cel25c-15_A1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/db9ce935ef50e757b4c832cda557268df7b3d321cd51a4dd31cbb23bfa4626d6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/484f5a0f6ac9d70b585b7b15820090fb2f380941035960f2b88cdb3827cf06c7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "67",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Venusaur",
+    "nationalPokedexNumbers": [
+      3
+    ],
+    "number": "15",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "cel25c-15_A2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/39f5eea24d4caa71fb1f15c670cafd7baaf2a922d9441da32062c66927e57c92.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0804562d9381973eb8f54a84ce2c1c651b36f9b86b08ef0f8e2b4d45a2e7a9e9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Here Comes Team Rocket!",
+    "nationalPokedexNumbers": [],
+    "number": "15",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Each player plays with his or her Prize cards face up for the rest of the game."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Plasma",
+        "text": "If there are any Lightning Energy cards in your discard pile, attach 1 of them to Rocket's Zapdos."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Electroburn",
+        "text": "Rocket's Zapdos does damage to itself equal to 10 times the number of Lightning Energy cards attached to it."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "cel25c-15_A3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6d9b589d5d337f8ede3d49416d2852f2c34616ea8e9036dc2878a8046bc61b10.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8bde0d17f07f8d9f05613d43ed4884e0d1637af3c68b92a3d04b6e611af8ad9f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "34",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Zapdos",
+    "nationalPokedexNumbers": [
+      145
+    ],
+    "number": "15",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Cosmic Power",
+        "text": "Once during your turn (before your attack), you may choose up to 2 cards from your hand and put them on the bottom of your deck in any order. If you do, draw cards until you have 6 cards in your hand. This power can't be used if Claydol is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Midori Harada",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Spinning Attack",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Baltoy",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 80,
+    "id": "cel25c-15_A4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5fa04fce385cbdce1d1c130a39f2cb2948168cec9178e6ead521b14e28182255.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/10cd20e169554b76f44d099c85d345f8c86e2b8fada70300803e551d7688d31c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "45",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Claydol",
+    "nationalPokedexNumbers": [
+      344
+    ],
+    "number": "15",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "+20"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Dark Ray",
+        "text": "Once during your turn, when you put Umbreon Star from your hand onto your Bench, you may choose 1 card from your opponent's hand without looking and discard it.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "",
+        "name": "Feint Attack",
+        "text": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effects on that Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "cel25c-17_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4aa9d94ac93eaab6a5b454b76124421359dd62ca2aa8029302d585c18894119f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b6a293b925d626efce2b4e6df5a40d0d6a102735560312d9e1e7ccce4e88f539.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Umbreon ★",
+    "nationalPokedexNumbers": [
+      197
+    ],
+    "number": "17",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Pokémon Star in your deck."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "Star"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Eeeeeeek",
+        "text": "Shuffle your hand into your deck, then draw 7 cards."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Clefairy"
+    ],
+    "flavorText": "Because of its unusual, star-like silhouette, people believe that it came here on a meteor.",
+    "hp": 30,
+    "id": "cel25c-20_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2528e249ace61f9069f758e72deb941e6120620e5002d1e5cb86ace6527c4732.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3df5005219566d05e956047cf7b64ed29a8fd431c4fb0b34fbd6f7ed7b152171.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "6",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cleffa",
+    "nationalPokedexNumbers": [
+      173
+    ],
+    "number": "20",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "If this Baby Pokémon is your Active Pokémon and your opponent tries to attack, your opponent flips a coin (before doing anything required in order to use that attack). If tails, your opponent's turn ends without an attack."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Baby"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "30+",
+        "name": "Birthday Surprise",
+        "text": "If it's not your birthday, this attack does 30 damage. If it is your birthday, flip a coin. If heads, this attack does 30 damage plus 50 more damage; if tails, this attack does 30 damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Your Birthdate: ______________________________",
+    "hp": 50,
+    "id": "cel25c-24_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3ea796c1aff5d4c66085cc1b6aa303939ac9709233d5c08d8f0cd556fe9ceb4d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0862dcdbc17b77c74107e6c9ff6744f1964aa6a23f8e070b89ee078a12eea0c3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "17",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "_____'s Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "24",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Rain Dance",
+        "text": "As often as you like during your turn (before your attack), you may attach 1 Water Energy card to 1 of your Water Pokémon. (This doesn't use up your 1 Energy card attachment for the turn.) This power can't be used if Blastoise is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "40+",
+        "name": "Hydro Pump",
+        "text": "Does 40 damage plus 10 more damage for each Water Energy attached to Blastoise but not used to pay for this attack's Energy cost. Extra Water Energy after the 2nd doesn't count."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Wartortle",
+    "evolvesTo": [],
+    "flavorText": "A brutal Pokémon with pressurized water jets on its shell. They are used for high-speed tackles.",
+    "hp": 100,
+    "id": "cel25c-2_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/63a67e90a2fbfad4080e923e7ae6c8d2bd1a4963939a18f307b5fb09cc926741.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5c809b080b25a551cc2656e2dbe9edbcbd5ce70dff43e7aad553d9aed36d90d7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "52",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Blastoise",
+    "nationalPokedexNumbers": [
+      9
+    ],
+    "number": "2",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Energy Burn",
+        "text": "As often as you like during your turn (before your attack), you may turn all Energy attached to Charizard into Fire Energy for the rest of the turn. This power can't be used if Charizard is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "100",
+        "name": "Fire Spin",
+        "text": "Discard 2 Energy cards attached to Charizard in order to use this attack."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Charmeleon",
+    "evolvesTo": [],
+    "flavorText": "Spits fire that is hot enough to melt boulders. Known to unintentionally cause forest fires.",
+    "hp": 120,
+    "id": "cel25c-4_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/04d91a6572cff33e29d350d6cb85ced95affb9b9e51c04202eacc70f2622faf4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/576968c08cbf8985db72469d530da986f39adbcba8e61967a0f59676232c9a60.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "76",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charizard",
+    "nationalPokedexNumbers": [
+      6
+    ],
+    "number": "4",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shizurow",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "X Ball",
+        "text": "Does 20 damage times the amount of Energy attached to this Pokémon and the Defending Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Psydrive",
+        "text": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 170,
+    "id": "cel25c-54_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/819ce86229708382c39f42d283484978d0bf723fb93c2d4179a73cdd191e6760.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2683be43b6bc8e5c109dca4b9632b2f4bf7af9095ed4c1f853fd89632ae268f0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mewtwo-EX",
+    "nationalPokedexNumbers": [
+      150
+    ],
+    "number": "54",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Wonder Tag",
+        "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Energy Drive",
+        "text": "This attack does 20 damage times the amount of Energy attached to both Active Pokémon. This damage isn't affected by Weakness or Resistance."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Tapu Cure-GX",
+        "text": "Heal all damage from 2 of your Benched Pokémon. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 170,
+    "id": "cel25c-60_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b7d304a1fbc5d285c655a1ca4b12c1e00f02343aac69ba2e20dfb23c644eddfc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f46d095cee52c65e9f266c457086437874d53bc9476d1f78293559f328defb3a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tapu Lele-GX",
+    "nationalPokedexNumbers": [
+      786
+    ],
+    "number": "60",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Gold Scale",
+        "text": "Your opponent may draw 2 cards. Either way, you may draw 2 cards."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Dragon Bond",
+        "text": "Search your deck for a card named Gyarados, Dark Gyarados, or Shining Gyarados. Show it to your opponent and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Gyarados"
+    ],
+    "flavorText": "An underpowered, pathetic Pokémon. It may jump high on rare occasions, but never more than seven feet.",
+    "hp": 30,
+    "id": "cel25c-66_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/978be65eeeda27a161ebb12127a7836d8587bd138916581d5c935c1460469842.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/03b8ffb50456f60f05d239f10a59826977af0d25ff4f1cb363edca53160ec650.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "45",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shining Magikarp",
+    "nationalPokedexNumbers": [
+      129
+    ],
+    "number": "66",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Shining Magikarp in your deck."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "cel25c-73_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/98d390414c80cf421aa5b4dcab64b1ce92a56f993e50b6baaf3d6e676d6bdb5d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/36879a4cf0776918cd86a3eeeb150f2699c14ff696eddc52956fc8dfa63f6b73.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Imposter Professor Oak",
+    "nationalPokedexNumbers": [],
+    "number": "73",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Your opponent shuffles his or her hand into his or her deck, then draws 7 cards."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": {
+      "name": "Δ Evolution",
+      "text": "You may play this card from your hand to evolve a Pokémon during your first turn or the turn you play that Pokémon."
+    },
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Emerald Break",
+        "text": "This attack does 30 damage times the number of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Rayquaza-EX",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 220,
+    "id": "cel25c-76_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7a658b91c4afd483351b1befa78ee0843cc9ebe9565d74c705e27b47b0864b3e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d9d8d8adaf649c1cc5402934ca4936ba68e24fbabc7ccd2d99b4cbd97f620aae.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "M Rayquaza-EX",
+    "nationalPokedexNumbers": [
+      384
+    ],
+    "number": "76",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.",
+      "Mega Evolution rule: When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "MEGA",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "cel25c-86_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2cb1478e0af9b18982604f7e46e6c9c20cd5c17620aee7534f9ec1f2468db5dd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e98ac301d81cd782484cf4629403861ae5be983ebd6db3886fe4ce34537a60b3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Admin.",
+    "nationalPokedexNumbers": [],
+    "number": "86",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+      "Each player shuffles his or her hand into his or her deck. Then, each player counts his or her Prize cards left and draws up to that many cards. (You draw your cards first.)"
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Versatile",
+        "text": "Mew ex can use the attacks of all Pokémon in play as its own. (You still need the necessary Energy to use each attack.)",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Power Move",
+        "text": "Search your deck for an Energy card and attach it to Mew ex. Shuffle your deck afterward. Then, you may switch Mew ex with 1 of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 90,
+    "id": "cel25c-88_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1ebd507258f2c3035a86ebc752dd68f3efb07404a7ebbae403acbbf88ca3e8f9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6818e5e49c07eacf724d3b901e1044c5f5856a428d6e14d590645c060e69aab4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew ex",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "88",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been knocked out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "ex"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Final Beam",
+        "text": "When Dark Gyarados is Knocked Out by an attack, flip a coin. If heads, this power does 20 damage for each Water Energy attached to Dark Gyarados to the Pokémon that Knocked Out Dark Gyarados. Apply Weakness and Resistance. This power doesn't work if Dark Gyarados is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "30",
+        "name": "Ice Beam",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Magikarp",
+    "evolvesTo": [],
+    "flavorText": "Normally found only in the deep ocean, it has recently been seen in shallow waters as well.",
+    "hp": 70,
+    "id": "cel25c-8_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fa44cd7467c247e0de709c19cc437c0adb07fa8e5b8ed23ed7a64664d087cd13.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f6724ca0f46325aa47a273aac903fb1bddf6180e812a5277e3f771df45fa768f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "31",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dark Gyarados",
+    "nationalPokedexNumbers": [
+      130
+    ],
+    "number": "8",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Imprison",
+        "text": "Once during your turn (before your attack), if Gardevoir ex is your Active Pokémon, you may put an Imprison marker on 1 of your opponent's Pokémon. Any Pokémon that has any Imprison markers on it can't use any Poké-Powers or Poké-Bodies. This power can't be used if Gardevoir ex is affected by a Special Condition.",
+        "type": "Poké-Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masahiko Ishii",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Flame Ball",
+        "text": "You may move a Fire Energy card attached to Gardevoir ex to 1 of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Kirlia",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 150,
+    "id": "cel25c-93_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3d3da82e3f7148dd5eca26293c6c17cc7eaad2530f4515d4a9f43ac1812c623e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f9cc128a7d8499c3e39c0fb7f822c180f7e685951462488babd03f6ef1e95dec.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Gardevoir ex δ",
+    "nationalPokedexNumbers": [
+      282
+    ],
+    "number": "93",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been knocked out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2",
+      "ex"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fairy",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Break Through",
+        "text": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fairy",
+          "Fairy",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "140",
+        "name": "X Blast",
+        "text": "This Pokémon can't use X Blast during your next turn."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 170,
+    "id": "cel25c-97_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2e32fbdb5a16ff981f17673784ae7230af868a4247cff6e4b19b106670c9d3cd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea8d2b3bdd4f677d78bd88574c93827202723907d4e8a0363805d9553090b987.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Xerneas-EX",
+    "nationalPokedexNumbers": [
+      716
+    ],
+    "number": "97",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Power Saver",
+        "text": "As long as the number of Pokémon in play (both yours and your opponent's) that has Team Magma in its name is 3 or less, Team Magma's Groudon can't attack.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kazuo Yazawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Linear Attack",
+        "text": "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Pulverize",
+        "text": "If the Defending Pokémon already has at least 2 damage counters on it, this attack does 50 damage plus 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "cel25c-9_A",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3ab065887e44818de2a722241b64a2fd94f2042ce00c02ecd21913db087fd12f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/db7bbd6c0a6211053722895518db89a4df95eee93d6123f5a3e3074c4334ae90.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/cel25c.json",
+          "kind": "baseline",
+          "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Groudon",
+    "nationalPokedexNumbers": [
+      383
+    ],
+    "number": "9",
+    "rarity": "Classic Collection",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "This Pokémon is both Fighting Darkness type."
+    ],
+    "setId": "cel25c",
+    "sources": [
+      {
+        "id": "cards/en/cel25c.json",
+        "kind": "baseline",
+        "sha256": "7e43cc81cde9dac9f4cca3d1f267ce7bbce36d16458022af42216ec040607c3e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting",
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7141 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "tetsuya koizumi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Metapod"
+    ],
+    "flavorText": "Perhaps because it would like to grow up quickly, it has a voracious appetite, eating a hundred leaves a day.",
+    "hp": 60,
+    "id": "sm115-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/585cf844b5c440b421335bff5ab20264b26112edda084e49dde2cacd44faaad7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9f83d76732c823ec0a118f28e4e4cd4ccf075ac12b838c5ed43df5669b1dda6f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Caterpie",
+    "nationalPokedexNumbers": [
+      10
+    ],
+    "number": "1",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Satoshi Shirai",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": "50",
+        "name": "Fire Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Magmortar"
+    ],
+    "flavorText": "Its entire body is burning. When it breathes, the temperature rises. When it sneezes, flames shoot out!",
+    "hp": 90,
+    "id": "sm115-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/835ee8fa6cb50e1e352e583084b5d9f309beb42324c461df8061bab2c51bf7c2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/08f96378601bd5d7a6e377276efed807a4d4da72110672c4300f28799e68e1f9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magmar",
+    "nationalPokedexNumbers": [
+      126
+    ],
+    "number": "10",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "nagimiso",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "20",
+        "name": "Headache",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Golduck"
+    ],
+    "flavorText": "Using psychokinesis gives it a headache, so it normally passes the time spacing out and doing as little as possible.",
+    "hp": 60,
+    "id": "sm115-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2b25f55dfb396204d8bfe4297b342c3628e9e24742f84c368d870019b9b0da9a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/525ad9f074c1ed96d30dfed92739b97240da7f2dc97c3ea61951562202ef795e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Psyduck",
+    "nationalPokedexNumbers": [
+      54
+    ],
+    "number": "11",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Misa Tsutsui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Yawn",
+        "text": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Slowbro",
+      "Slowking"
+    ],
+    "flavorText": "Alolan home cooking involves drying Slowpoke tails and then simmering them into a salty stew.",
+    "hp": 70,
+    "id": "sm115-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a50d725a4cbe0f303272c26d275820bb0e44ebdecdc4af56baa73f646e3a8a1e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a4552a3673e39745ce680f2e28a8f7fe056d0dcea79198fbb4ba8572d59bfc13.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Slowpoke",
+    "nationalPokedexNumbers": [
+      79
+    ],
+    "number": "12",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Numbing Water",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Starmie"
+    ],
+    "flavorText": "In many places, there are folktales of stardust falling into the ocean and becoming Staryu.",
+    "hp": 50,
+    "id": "sm115-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9bc545a0e55fd51598c3456e590ab3fcac74e7d4f6cc64fd783bd4797d0ab586.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a725bbbb96c63c66674e1a8e321a9254098d5c34879340c28bd77c009009ff27.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Staryu",
+    "nationalPokedexNumbers": [
+      120
+    ],
+    "number": "13",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "PLANETA Otani",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "40",
+        "name": "Star Stream",
+        "text": "Attach 2 Water Energy cards from your discard pile to 1 of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Spinning Attack",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Hydro Pump-GX",
+        "text": "This attack does 40 more damage times the amount of Water Energy attached to this Pokémon. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Staryu",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 190,
+    "id": "sm115-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/737e1e335a7fef1cc53838177200ae226c190c7ba6c5e81a9c1f1cf59f1e8371.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3f9a8ab772ed68afb1d0949cf2f4a9f229815cf92e04bb66a5191695a013ee05.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Starmie-GX",
+    "nationalPokedexNumbers": [
+      121
+    ],
+    "number": "14",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shigenori Negishi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Splash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Gyarados"
+    ],
+    "flavorText": "In the distant past, they were fairly strong, but they have become gradually weaker over time.",
+    "hp": 30,
+    "id": "sm115-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/78b82f537b61e0ed8ec15d2e7f440be6d1b20f23a472e00efc932d3d5fc0a5cf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/49a526ddbaca455c473505b0ff3ea8684170c4ffd9358ba69d784c94e04f221e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magikarp",
+    "nationalPokedexNumbers": [
+      129
+    ],
+    "number": "15",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "130",
+        "name": "Dragon Rage",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "240",
+        "name": "Hyper Beam-GX",
+        "text": "(You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Magikarp",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 230,
+    "id": "sm115-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3fc4568664bebf32964a73787175ac31e02f61114d574b3e8c1590aab8782fb1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e820bdd8dd402cd3b7e10917bdd65317b6ae5ccba87d70090fa42db0169ecf1c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Gyarados-GX",
+    "nationalPokedexNumbers": [
+      130
+    ],
+    "number": "16",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kodama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Aqua Wave",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It likes swimming around with people on its back. In the Alola region, it's an important means of transportation over water.",
+    "hp": 120,
+    "id": "sm115-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3faaecc7a0477caab51e8d1f097257bc85fbf3c18a9387630316ec62b66bdb09.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6ef322184bd5ce9e49025457035e00fe7d72a9133b7ca46969c7ea66fd060b36.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lapras",
+    "nationalPokedexNumbers": [
+      131
+    ],
+    "number": "17",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Water Gun",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Bubble Drain",
+        "text": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Eevee",
+    "evolvesTo": [],
+    "flavorText": "Clean, clear waters are its usual habitat. When it's about to be attacked by an invading enemy, it dives into the water to hide.",
+    "hp": 120,
+    "id": "sm115-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b1240d6fbbc440154909193bf24d6a699ab47ab67f614d175bbcab47f5faca5d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f4d5729df1dbca7c4da1c5d332f9c86acf895cd71bb9c702b1eceed3b1e97da1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Vaporeon",
+    "nationalPokedexNumbers": [
+      134
+    ],
+    "number": "18",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Quick Attack",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Electro Ball",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "Its nature is to store up electricity. Forests where nests of Pikachu live are dangerous, since the trees are so often struck by lightning.",
+    "hp": 70,
+    "id": "sm115-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/398ed7e6f0cb4ac5402ebf00cf60f3b8e9c95a5927e127397a21bcfec9cd79bf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/757df1149e9f2f65ef55f6604b31509894563b123de5cc9f76a17b4f0b4c9553.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "19",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shibuzoh.",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Caterpie",
+    "evolvesTo": [
+      "Butterfree"
+    ],
+    "flavorText": "Its shell is filled with a thick liquid. All of the cells throughout its body are being rebuilt in preparation for evolution.",
+    "hp": 90,
+    "id": "sm115-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/06eb74171e675521c0481f3fe0b3a54647221bc93ecfa242fe5074a475387f3f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5c8486a19571721c880a864e1c381635070ffc1f4d0e19f3acf40c57300c521e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Metapod",
+    "nationalPokedexNumbers": [
+      11
+    ],
+    "number": "2",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Thunderbolt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "200",
+        "name": "Spark Ball-GX",
+        "text": "(You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Pikachu",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 210,
+    "id": "sm115-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9103c1247f09b88da3938107c1fe7fe6bb1479da91096479d45fa14b89905a0a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/51671e00a02c1bb26d7853ceef48e17a13ca1ecf93d33f2da23d300a8bb49b0d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Raichu-GX",
+    "nationalPokedexNumbers": [
+      26
+    ],
+    "number": "20",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "SATOSHI NAKAI",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Lightning Ball",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Electrode"
+    ],
+    "flavorText": "It was discovered when Poké Balls were introduced. It is said that there is some connection.",
+    "hp": 50,
+    "id": "sm115-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a1ad7caf575b21b6385f0fb9daeef2ae9b97f65e28cf20be0a3d0c5a2c0b938a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cbddf3c441b18453c9c5ea9ef03ea42ec649567e20421846b341cfe416791c0d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Voltorb",
+    "nationalPokedexNumbers": [
+      100
+    ],
+    "number": "21",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Anesaki Dynamic",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "30",
+        "name": "Lightning Ball",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Electroblast",
+        "text": "Flip 2 coins. This attack does 30 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Voltorb",
+    "evolvesTo": [],
+    "flavorText": "It explodes in response to even minor stimuli. It is feared, with the nickname of \"The Bomb Ball.\"",
+    "hp": 100,
+    "id": "sm115-22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9b436b452fc8d59d406d2956f9d2389ccde9b4d7a168c6a116127a7fd42d0c88.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/47e1779c7844d0dd782fe8e9865e4aada5e935c1482dc0dc0e6fe3c419285678.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Electrode",
+    "nationalPokedexNumbers": [
+      101
+    ],
+    "number": "22",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Electromagnetic Wall",
+        "text": "As long as this Pokémon is your Active Pokémon, whenever your opponent attaches an Energy card from their hand to 1 of their Pokémon, put 2 damage counters on that Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Thunderbolt",
+        "text": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Eevee",
+    "evolvesTo": [],
+    "flavorText": "Its lungs contain an organ that creates electricity. The crackling sound of electricity can be heard when it exhales.",
+    "hp": 90,
+    "id": "sm115-23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cc58e5300c54139f93c022b75e3fb2177598551731674ad22372d818f8755baf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7bd80507ce81f1f1fa252a4f2b3f8af04a659e326f488d0b9d481f79c9f8b910.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jolteon",
+    "nationalPokedexNumbers": [
+      135
+    ],
+    "number": "23",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Hurricane Call",
+        "text": "Flip 4 coins. For each heads, search your deck for a Lightning Energy card and attach it to 1 of your Pokémon-GX or Pokémon-EX. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Sky-High Claws",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A legendary bird Pokémon that is said to appear from clouds while dropping enormous lightning bolts.",
+    "hp": 120,
+    "id": "sm115-24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/905be1768a3a075c2370bdc0c2a70295ede5e0a64e3193b207af958646dfde59.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fe15cb0412ed5b93b9f7ba96b92733bc934a26690cba095bdf65dda7d61937fe.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zapdos",
+    "nationalPokedexNumbers": [
+      145
+    ],
+    "number": "24",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MAHOU",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Wrap",
+        "text": "Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Arbok"
+    ],
+    "flavorText": "By dislocating its jaw, it can swallow prey larger than itself. After a meal, it curls up and rests.",
+    "hp": 60,
+    "id": "sm115-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b67966a2253815ee940a4f6734a7a80da7dcc15dd1fa7214571c958f3fa22b6d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/079a56d2db1a44768eecdea83d11656f3462ac35a08bde6d2967c5903fde80ae.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ekans",
+    "nationalPokedexNumbers": [
+      23
+    ],
+    "number": "25",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Tail Whap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Arbok"
+    ],
+    "flavorText": "By dislocating its jaw, it can swallow prey larger than itself. After a meal, it curls up and rests.",
+    "hp": 60,
+    "id": "sm115-26",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a16ec0ae30dae1c7daacb0da11b1810f6daeafede96faf500c486218d436501f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/00ce36bcb554c57cc0541cd5d8d21eb147a58da7c4ff15f54012dd009a7ef976.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ekans",
+    "nationalPokedexNumbers": [
+      23
+    ],
+    "number": "26",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Last Pattern",
+        "text": "If this Pokémon is Knocked Out by damage from an opponent's attack, discard 2 random cards from your opponent's hand.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Rocket Tail",
+        "text": "If Jessie & James is in your discard pile, this attack does 80 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Ekans",
+    "evolvesTo": [],
+    "flavorText": "The latest research has determined that there are over 20 possible arrangements of the patterns on its stomach.",
+    "hp": 120,
+    "id": "sm115-27",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5aee1d7c63a0d9c4bb838e9be5310f07824455aa2f3d5f3965946105625ffdf0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/20b3fe8eaa395e81970f7d3ce9e8d67e24509ce405c8e392b4a7eb51bc2653f4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Arbok",
+    "nationalPokedexNumbers": [
+      24
+    ],
+    "number": "27",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Saya Tsuruta",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Weezing"
+    ],
+    "flavorText": "Its thin, balloon-like body is inflated by horribly toxic gases. It reeks when it is nearby.",
+    "hp": 60,
+    "id": "sm115-28",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0f19f5c4828763db0d92bd263d8bf005e6e91b25635b94f0af6c9862124e3654.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d6d661c0d2fa50500e0729a5485847ed3b107a0065206f6bb4ce6e2daf063792.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Koffing",
+    "nationalPokedexNumbers": [
+      109
+    ],
+    "number": "28",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Surrender Now",
+        "text": "Once during your turn, if this Pokémon is discarded with the effect of Jessie & James, you may have your opponent discard a card from their hand. (They discard that card after the effect of Jessie & James.)",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Hideki Ishikawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Koffing",
+    "evolvesTo": [],
+    "flavorText": "If one of the twin Koffing inflates, the other one deflates. It constantly mixes its poisonous gases.",
+    "hp": 120,
+    "id": "sm115-29",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4e3873acc05f808999ce2f038b4cb17b1d64a8549f2f693d0cbb6d3180271f6e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6b1e04e7443dcc2f8cdddcdddae03f7aabf1243a91b48df17c146ffd94e6cddd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Weezing",
+    "nationalPokedexNumbers": [
+      110
+    ],
+    "number": "29",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Gust",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Metapod",
+    "evolvesTo": [],
+    "flavorText": "Its wings are covered in toxic scales. If it finds bird Pokémon going after Caterpie, Butterfree sprinkles its scales on them to drive them off.",
+    "hp": 130,
+    "id": "sm115-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c78cd4a2a195e9d386ac8349e987d1f420c24a56384e34837c71a9f72441da3d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7d1b69b222f2c758b44f7a0cba9899f0ee2ca9cfd7192ed86693581ae6fbcfa8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Butterfree",
+    "nationalPokedexNumbers": [
+      12
+    ],
+    "number": "3",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Slap",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Lovely Kiss",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It sways its hips to a rhythm all its own. The precise movements of Jynx living in Alola are truly wonderful.",
+    "hp": 100,
+    "id": "sm115-30",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/940d3c07b1dbebf2fa7204574b02b33e3946090c7393f239bb926a0eeeb00feb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/80c2ed8776663302e2b451a96aa7e1009a6922202d2ee4e7778784d54ebb4ceb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jynx",
+    "nationalPokedexNumbers": [
+      124
+    ],
+    "number": "30",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "aky CG Works",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "110",
+        "name": "Super Psy Bolt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Psycrush-GX",
+        "text": "Discard all Energy from your opponent's Active Pokémon. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 180,
+    "id": "sm115-31",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/137a117bb10b09192e1f76063b34e951be612476f9038bc4ad589783a3e12e0b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2aed288a38c468d38fad0d43e033ee8ffe66b84b1d5bee6e219bed0a62af6a3c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mewtwo-GX",
+    "nationalPokedexNumbers": [
+      150
+    ],
+    "number": "31",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "50",
+        "name": "Psyshot",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Because it can use all kinds of moves, many scientists believe Mew to be the ancestor of Pokémon.",
+    "hp": 80,
+    "id": "sm115-32",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/47b03fa203adf51408665dd7a30f33930ce0f43997220d2ccc074790141bf38b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9c895606422807f0a5332eb4a3991ec024a33db4cea5555d44d530b5a5a09d01.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "32",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Graveler"
+    ],
+    "flavorText": "Geodude that have lived a long life have had all their edges smoothed out until they're totally round. They also have a calm, quiet disposition.",
+    "hp": 70,
+    "id": "sm115-33",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0058984e86e2a7275bd0016c5567e92fc9e8a45e7d31227a64669e7f6c5b5865.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/825388b28ad27fe1aa70436655096dba65d865bbeecb1ca6dee06fe3892df199.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Geodude",
+    "nationalPokedexNumbers": [
+      74
+    ],
+    "number": "33",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Tackle",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Mudslide",
+        "text": "Discard 2 Fighting Energy from this Pokémon. This attack does 80 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Geodude",
+    "evolvesTo": [
+      "Golem"
+    ],
+    "flavorText": "It climbs up cliffs as it heads toward the peak of a mountain. As soon as it reaches the summit, it rolls back down the way it came.",
+    "hp": 100,
+    "id": "sm115-34",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/43841a37351ca55d2499ecbcd0e7bdb274a7708b10fbf031a20b6dd35f936c1b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e99905204214504a9fa130b26940abb90519bfb2b17d95223643448bc95ced4b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Graveler",
+    "nationalPokedexNumbers": [
+      75
+    ],
+    "number": "34",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Rock Slide",
+        "text": "This attack does 20 damage to 3 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "140",
+        "name": "Land Crush",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Graveler",
+    "evolvesTo": [],
+    "flavorText": "When Golem grow old, they stop shedding their shells. Those that have lived a long, long time have shells green with moss.",
+    "hp": 170,
+    "id": "sm115-35",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4d656463b0ebd0e840ee2576ca9ff627dcfae34aca686d596907affbe328493d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e54c6a5a6e11cc90753eadaf1b92ae299b8452a434f1e20f880e25d2dc574d56.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Golem",
+    "nationalPokedexNumbers": [
+      76
+    ],
+    "number": "35",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "PLANETA Igarashi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "30",
+        "name": "Bind",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 5,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "150",
+        "name": "Heavy Impact",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 5,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "200",
+        "name": "Rocky Avalanche-GX",
+        "text": "During your opponent's next turn, this Pokémon takes 100 less damage from attacks (after applying Weakness and Resistance). (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Steelix"
+    ],
+    "flavorText": null,
+    "hp": 200,
+    "id": "sm115-36",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d5139bffe24cd7e9cb2e1bbfe059202770a51b53cfb06a6ece533afea1a7e7d0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0413b04caabce256bc4dbe8175ab1177069be97e988f4a46f60dd33bec403549.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Onix-GX",
+    "nationalPokedexNumbers": [
+      95
+    ],
+    "number": "36",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hasuno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sharpshooting",
+        "text": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Marowak"
+    ],
+    "flavorText": "The skull it wears on its head is that of its dead mother. According to some, it will evolve when it comes to terms with the pain of her death.",
+    "hp": 60,
+    "id": "sm115-37",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c8613a2077b8b032f15c81b74f706cae72b79a9c5146d6b1398bcc363b68787f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/35d8ede434e6f2fe88e6a6b57297b5ae33ea12491b1bd8f036fe41b94484a365.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cubone",
+    "nationalPokedexNumbers": [
+      104
+    ],
+    "number": "37",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Saya Tsuruta",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Lead",
+        "text": "Flip a coin. If heads, search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fairy"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Clefable"
+    ],
+    "flavorText": "They're popular, but they're rare. Trainers who show them off recklessly may be targeted by thieves.",
+    "hp": 60,
+    "id": "sm115-38",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/02a3afbde24c9cdfa9b793f28d4844b87befca39f7ac5272f96afe6c507310d3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0c8dc498c258598d2dc0fd4a6c69b0048bf55039b1f3f33de7a2bd03d1f99e1b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Clefairy",
+    "nationalPokedexNumbers": [
+      35
+    ],
+    "number": "38",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kirisAki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fairy"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Moon Dance",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Clefable"
+    ],
+    "flavorText": "They're popular, but they're rare. Trainers who show them off recklessly may be targeted by thieves.",
+    "hp": 60,
+    "id": "sm115-39",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c55ca96658ac89747e2caab5fdcfa47b620a883b0b986d8bec272a85c3ae2666.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1cfe08f19c7beca0ab820c50ba4d1e5f01cc4c14fbacb458af93dfb247722591.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Clefairy",
+    "nationalPokedexNumbers": [
+      35
+    ],
+    "number": "39",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "OOYAMA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Scratch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Slash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Parasect"
+    ],
+    "flavorText": "Whether it's due to a lack of moisture or a lack of nutrients, in Alola the mushrooms on Paras don't grow up quite right.",
+    "hp": 70,
+    "id": "sm115-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a16c2e95465ad4d099a6d6efd38c8daf8d0bff60e8709009739caa4319da8af0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e6abb88af4fb4bcc3d91f664cf5a001d088625f533c175b20f4be048ce3cf0d5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Paras",
+    "nationalPokedexNumbers": [
+      46
+    ],
+    "number": "4",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fairy",
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Moon Impact",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Clefairy",
+    "evolvesTo": [],
+    "flavorText": "It can't help but hear a pin drop from over half a mile away, so it lives deep in the mountains where there aren't many people or Pokémon.",
+    "hp": 120,
+    "id": "sm115-40",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6282fbe7e5799c95965e36b61e6ba3fe0dfbde1e3a6b5e6ded28e811b4db9efc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1331c07e92e3b959f3a98ff2fdb2a26a0f188e3d48ad4ef77ba50b151ca6f984.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Clefable",
+    "nationalPokedexNumbers": [
+      36
+    ],
+    "number": "40",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mizue",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fairy"
+        ],
+        "damage": "10",
+        "name": "Singing Voice",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Rollout",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Wigglytuff"
+    ],
+    "flavorText": "Recordings of Jigglypuff's strange lullabies can be purchased from department stores. These CDs can be found near the bedding area.",
+    "hp": 70,
+    "id": "sm115-41",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/979477402fc0fa661c7346b7e12f51e2ee8f5af3246b4ea58d1194bad72d9ab3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8ffd083983ee38cc3337e330a15e70a4925bbf8bc4a0db500450d22f7f538e2c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jigglypuff",
+    "nationalPokedexNumbers": [
+      39
+    ],
+    "number": "41",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fairy",
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "100+",
+        "name": "Rolling Rush",
+        "text": "Flip a coin until you get tails. This attack does 30 more damage for each heads."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fairy",
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "130",
+        "name": "Lovely Star-GX",
+        "text": "Heal all damage from this Pokémon. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Jigglypuff",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 210,
+    "id": "sm115-42",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9d6825e266e4f480b1204cd9bf40fcd32f7765297e87b1cb2b33e199d942da5b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2d2da353667cccfb400c5b6d902512bf8cb49f4b5b3f8d91117cbeae79c235e8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Wigglytuff-GX",
+    "nationalPokedexNumbers": [
+      40
+    ],
+    "number": "42",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hideki Ishikawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fairy"
+        ],
+        "damage": "",
+        "name": "Happy Mime",
+        "text": "Each player draws a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Fairy"
+        ],
+        "damage": "40×",
+        "name": "Double Slap",
+        "text": "Flip 2 coins. This attack does 40 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Its pantomime skills are wonderful. You may become enraptured while watching it, but next thing you know, Mr. Mime has made a real wall.",
+    "hp": 90,
+    "id": "sm115-43",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e052e70ed76cea705df67815b22c5492b626a882ae3a66366ed38adf082f0072.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5e6ee8b4827f8a38208ff9db29fb201b7f7d51b28119591af54e7a96d2f75719.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mr. Mime",
+    "nationalPokedexNumbers": [
+      122
+    ],
+    "number": "43",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Water",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "210",
+        "name": "Trinity Burn",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sky Legends-GX",
+        "text": "Shuffle this Pokémon and all cards attached to it into your deck. If this Pokémon has at least 1 extra Fire, Water, and Lightning Energy attached to it (in addition to this attack's cost), this attack does 110 damage to 3 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 300,
+    "id": "sm115-44",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/654031697c9216abf03e8f8aa5de216dbb9434b58e32c455b4a510a7fe7d0c0d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9923ac25a703c92384d22361bbb5253171d9007db9f57d435839e721da0d6d32.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Moltres & Zapdos & Articuno-GX",
+    "nationalPokedexNumbers": [
+      144,
+      145,
+      146
+    ],
+    "number": "44",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "TAG TEAM",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Eri Yamaki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Leek Slap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Sirfetch'd"
+    ],
+    "flavorText": "The plant stalk it holds is its weapon. The stalk is used like a sword to cut all sorts of things.",
+    "hp": 80,
+    "id": "sm115-45",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8a1b4dceb9c50d36a42d2d43f83c9558c9d0bc58357d7a062104dc9625b120d9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/24465be075988c1d9087b0cb7b9a43ad3173d4ce91c9c8b566ef0c1691507491.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Farfetch'd",
+    "nationalPokedexNumbers": [
+      83
+    ],
+    "number": "45",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sowsow",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Double-Edge",
+        "text": "This Pokémon does 20 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Blissey"
+    ],
+    "flavorText": "It seems that other Pokémon's efforts to take its delicious, nutritious egg away from it caused Chansey to get faster at fleeing.",
+    "hp": 130,
+    "id": "sm115-46",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/15b3875847c4c6c325764573f7c948c896b3e1281653afa0f5221815f8dd9c04.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6a91773fbc4bf8ad8b530fe662b23497c43342fe8985fb044afec3ac2f0db51e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chansey",
+    "nationalPokedexNumbers": [
+      113
+    ],
+    "number": "46",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "You Iribi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "name": "Parental Fury",
+        "text": "Flip a coin until you get tails. This attack does 40 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Kangaskhan protects its child by keeping it in its pouch. It has zero forgiveness for those who harm its child and will beat them down.",
+    "hp": 120,
+    "id": "sm115-47",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fbbeafdb1276992616b1e635d21060578ad78e0b30107e03e8e8006c1fa3ed16.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fa8ec452843a5aa0f2b5ac18cf258050d5032e7d5c4122b5f3003f7a84108cc4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kangaskhan",
+    "nationalPokedexNumbers": [
+      115
+    ],
+    "number": "47",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Curiosity",
+        "text": "Your opponent reveals their hand."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Spin Tackle",
+        "text": "Flip a coin. If tails, this Pokémon does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Sylveon",
+      "Espeon",
+      "Umbreon",
+      "Leafeon",
+      "Glaceon"
+    ],
+    "flavorText": "The question of why only Eevee has such unstable genes has still not been solved.",
+    "hp": 60,
+    "id": "sm115-48",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a9beb93cfb206e2836d71dd3deb66a734e852ca40b97d5a6264c3e3d1d3d58a4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a7b8d96b71675c1d9a654e797a891f323d7dafc72d14b0173cbe5bc602a18f63.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Eevee",
+    "nationalPokedexNumbers": [
+      133
+    ],
+    "number": "48",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hitoshi Ariga",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Gnaw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Sylveon",
+      "Espeon",
+      "Umbreon",
+      "Leafeon",
+      "Glaceon"
+    ],
+    "flavorText": "Current studies show it can evolve into an incredible eight different species of Pokémon.",
+    "hp": 60,
+    "id": "sm115-49",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b9e428e3d678ba3ed8f89d84729f8b871413ee6d1026c9dc628f451bb40a12a1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/20ca3353370274dfaae7e5e0fb5f5328b666e9a3501531e8b54e780d01fe41b8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Eevee",
+    "nationalPokedexNumbers": [
+      133
+    ],
+    "number": "49",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hasuno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Slash",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Sharp Scythe",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Scizor"
+    ],
+    "flavorText": "Its two sharp scythes are more than just weapons. It uses them with dexterity to dress its prey before eating.",
+    "hp": 100,
+    "id": "sm115-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b7c4fba29d4ce530966403e09c0da91a45f6342993a221588f8f43f78929dc9b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/60571e22f8c34f546c432dc9884fd99b06271fa7a76e2265d347213e970205f8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Scyther",
+    "nationalPokedexNumbers": [
+      123
+    ],
+    "number": "5",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Incredible Snore",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It doesn't do anything other than eat and sleep. When prompted to make a serious effort, though, it apparently displays awesome power.",
+    "hp": 150,
+    "id": "sm115-50",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9a8e84b13f6ef3528e3a3c01e27a0346c7886855bdf86de8d785d55bfee0f40f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4e21476cc59bf0a52dda75dc562bcb3af6645e8fd17f1354e874baf187cefc64.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Snorlax",
+    "nationalPokedexNumbers": [
+      143
+    ],
+    "number": "50",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-51",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/182916f909c565bb1ec724fcdd462af4b56b8a996cbece839e270e8728c5f5c5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b55e121b19ce99d4acc171ac2e005edb5502c83b4a6b66dcefcf86c7d8cdcfde.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bill's Analysis",
+    "nationalPokedexNumbers": [],
+    "number": "51",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Look at the top 7 cards of your deck. You may reveal up to 2 Trainer cards you find there and put them into your hand. Shuffle the other cards back into your deck.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-52",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea963b3d6cb0705742886ea668a448449527ab2db188d71885fcfe1ccd49df73.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9d4aeb4ccffcd3dfb4f9afd1ac843d2746c4b3b1a3d1d0c8e20a6ceb7f0df894.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Blaine's Last Stand",
+    "nationalPokedexNumbers": [],
+    "number": "52",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play this card only when it is the last card in your hand.",
+      "Draw 2 cards for each Fire Pokémon you have in play.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-53",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/efd272010c83228d9e472ca83c64bea4c0f90775e3769f048264990ec96e924a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5a461dea6cc428bc2be58b12e3ef4ade2cf5dfdca08a567807e92dea97cd4e66.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Brock's Grit",
+    "nationalPokedexNumbers": [],
+    "number": "53",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Shuffle 6 in any combination of Pokémon and basic Energy cards from your discard pile into your deck.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-54",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8782816add003040867b150efe5e40fc794e93499fe078fc6d35db62f168444.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/68eaa18ed1850e055b1bf588a5bdd91c04ca2e635c1c04b58309371909259359.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Brock's Pewter City Gym",
+    "nationalPokedexNumbers": [],
+    "number": "54",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Onix-GX (both yours and your opponent's) take 40 less damage from the opponent's attacks (after applying Weakness and Resistance).",
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-55",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7efc65b9a2133b974ff6329e579c346ee74184daccb52e1dc1e4017a4fd27cd8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/236dd3d7ed06c584848bfb2467e8f215785f888042c17ed98502baeef946042f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Brock's Training",
+    "nationalPokedexNumbers": [],
+    "number": "55",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach an Energy card from your hand to 1 of your Geodude, Graveler, Golem, Onix-GX, Cubone, Rhyhorn, Rhydon, or Sudowoodo.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sanosuke Sakuma",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-56",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2fe2074b7cd7d725f8eae06fbcb776bfbaf1c1f4ecf50a303e7d6b83da747765.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d7d11358b601045a16fefedb5a00bd9eee0f1c969193e403bd8d44afebb6d8e1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Erika's Hospitality",
+    "nationalPokedexNumbers": [],
+    "number": "56",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play this card only if you have 4 or fewer other cards in your hand.",
+      "Draw a card for each of your opponent's Pokémon in play.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-57",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c402e762ce61de4cd790b00eec32bce5b83401da7e89441f832b81e5de142588.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c09005971e40f253df7b973a79d544f290e5fd93e008748facb26f3fdf8709d2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Giovanni's Exile",
+    "nationalPokedexNumbers": [],
+    "number": "57",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard up to 2 of your Benched Pokémon that have no damage counters on them and all cards attached to them.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-58",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/226bf10a13ba8e75edeb3ee4bfaee3834880b8ac9e2e2b7e02ce69f5a2748817.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/17e73dc9e4e88f2e93eaec20566f65db4c14fa1a599f870db0b29057a68beaaa.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Banned",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jessie & James",
+    "nationalPokedexNumbers": [],
+    "number": "58",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Each player discards 2 cards from their hand. Your opponent discards first.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-59",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/43123cd66280b3d2584e3d5c4e22cdfa9c54d3f73b1fdc547630fb2d9b154b11.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/257db9be841e115db150ef76cad9cd4526a99c93a79aa5a0041560c03ab8bd20.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Koga's Trap",
+    "nationalPokedexNumbers": [],
+    "number": "59",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Your opponent's Active Pokémon is now Confused and Poisoned.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "110",
+        "name": "Superpowered Horns",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "160",
+        "name": "Guillotine-GX",
+        "text": "(You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 180,
+    "id": "sm115-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cef1139a66886f93a11427c42de432d990a2ebcef23d3d1adba0492c8ee13088.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4fb0dcec39f8f78f2ef12f466879456263a2717b8867723f0ec7e4eb393bae86.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pinsir-GX",
+    "nationalPokedexNumbers": [
+      127
+    ],
+    "number": "6",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-60",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e35064937ac45304b845d934c164e4e0972e4e2fb7b1583d310573a75b8362e3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1283673940b3db2f18abf94604dc58f78655896ab36cf9fd0b9a486741b2b18a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Banned",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lt. Surge's Strategy",
+    "nationalPokedexNumbers": [],
+    "number": "60",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play this card only if you have more Prize cards remaining than your opponent.",
+      "During this turn, you can play 3 Supporter cards (including this card).",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-61",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/87b86081674a3883309503e5a384eb993d79014da53dce078c529a7a78bffa15.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d734c71bfe1344c8e4a102dccce6173d2c032b4788b0b552d50e97800ce0c229.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Misty's Cerulean City Gym",
+    "nationalPokedexNumbers": [],
+    "number": "61",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "The attacks of Starmie-GX (both yours and your opponent's) do 40 more damage to the opponent's Active Pokémon (before applying Weakness and Resistance).",
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-62",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/242ee9d51610bef2573fc848bc498e8a90b89ea816365a068cb58dd8c2c34306.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/19291691a0da52dc3840cb060eddc6e05debed04809c65e3b3e39f906b3f9f3a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Misty's Determination",
+    "nationalPokedexNumbers": [],
+    "number": "62",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard a card from your hand. If you do, look at the top 8 cards of your deck and put 1 of them into your hand. Shuffle the other cards back into your deck.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-63",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/88fe7b7f89f68295fcc824f3048177e98861989990e4433e59e71ddaff5c6b97.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/76b17861fb2142ecc754112ccda0bbb9e648db73053c58929f5118d20617cedd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Misty's Water Command",
+    "nationalPokedexNumbers": [],
+    "number": "63",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Move any number of Water Energy from your Pokémon to your Psyduck, Horsea, Staryu, Starmie-GX, Magikarp, Gyarados, or Lapras in any way you like.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-64",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/69a835a157302886a0e5b2e6e26e701784a62c9c583c4b3f042a8cd8899a93d7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/efbf19a86a19754f70a34e9654f2864c286b63ac23d98ed5e3d72cc8be06ee75.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pokémon Center Lady",
+    "nationalPokedexNumbers": [],
+    "number": "64",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Heal 60 damage and remove all Special Conditions from 1 of your Pokémon.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hitoshi Ariga",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-65",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/19bcabf6fb0fe83d6fedb2e9f69b387cda9a011f08d704680bb10236bc631727.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/21f59078b92c7119ac371d7408cba1f6cc22b1f050bebdaf690894c07f8ee871.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Sabrina's Suggestion",
+    "nationalPokedexNumbers": [],
+    "number": "65",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Your opponent reveals their hand. You may choose a Supporter card you find there and use the effect of that card as the effect of this card.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Water",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "210",
+        "name": "Trinity Burn",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sky Legends-GX",
+        "text": "Shuffle this Pokémon and all cards attached to it into your deck. If this Pokémon has at least 1 extra Fire, Water, and Lightning Energy attached to it (in addition to this attack's cost), this attack does 110 damage to 3 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 300,
+    "id": "sm115-66",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c1644d47d4a9c7b4493fcfd215bdb4f1bb738f9ba8de738cdfbc3eedc3681a29.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/358f0a41bb865964f07bd7a220188bdda0fa0d80d67f78e185f8c68bcba7904a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Moltres & Zapdos & Articuno-GX",
+    "nationalPokedexNumbers": [
+      144,
+      145,
+      146
+    ],
+    "number": "66",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "TAG TEAM",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-67",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d6f12c800ed5c5aa074a3b83e302d1172f7e8cc90b8d2dc9ae19e6782af68e91.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2efd0a75f202f961327c6685caf11edc0ce857b3852bc203e45e93fae6bff49d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Giovanni's Exile",
+    "nationalPokedexNumbers": [],
+    "number": "67",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard up to 2 of your Benched Pokémon that have no damage counters on them and all cards attached to them.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sm115-68",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c10deadfaa755504203fbe9763a1f11e6f856d3931738b6fb13f227c2335e037.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/878f530bea884dd23d938603fdb2c063cf5c3591cdb5383a35637ec862710faf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Banned",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jessie & James",
+    "nationalPokedexNumbers": [],
+    "number": "68",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Each player discards 2 cards from their hand. Your opponent discards first.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Water",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "210",
+        "name": "Trinity Burn",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sky Legends-GX",
+        "text": "Shuffle this Pokémon and all cards attached to it into your deck. If this Pokémon has at least 1 extra Fire, Water, and Lightning Energy attached to it (in addition to this attack's cost), this attack does 110 damage to 3 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 300,
+    "id": "sm115-69",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d82b67fd91c649b344817251b794d535f9eebdd4dedef5470f25b5180bdc1810.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/715af531bc39684fb20e28f4b2ebb5e535b4fc515bccd31133784fcfb993a600.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Moltres & Zapdos & Articuno-GX",
+    "nationalPokedexNumbers": [
+      144,
+      145,
+      146
+    ],
+    "number": "69",
+    "rarity": "Rare Rainbow",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "TAG TEAM rule: When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "TAG TEAM",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "10",
+        "name": "Gnaw",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Flare",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Charmeleon"
+    ],
+    "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+    "hp": 70,
+    "id": "sm115-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/405d24f950565b520ae4128ab01adb3b5cd3a5ce7033a5b5ed0202903f2b16ff.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bfbc71459302696290af24375d56bdbd38113939fb25db5b11eb71dae247acd3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmander",
+    "nationalPokedexNumbers": [
+      4
+    ],
+    "number": "7",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Slash",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Flamethrower",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Charmander",
+    "evolvesTo": [
+      "Charizard"
+    ],
+    "flavorText": "It lashes about with its tail to knock down its foe. It then tears up the fallen opponent with sharp claws.",
+    "hp": 100,
+    "id": "sm115-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/14a223d905f5060a31c9c08f8acae23d0d52e5a15aee8da5dc6dc7caa0874523.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8f8d2d505eec40c664766553d0cdda750f4190a2e58d0e9e2a50f9ac26e40cde.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmeleon",
+    "nationalPokedexNumbers": [
+      5
+    ],
+    "number": "8",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "aky CG Works",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "140",
+        "name": "Flamethrower",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "300",
+        "name": "Flare Blitz-GX",
+        "text": "(You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Charmeleon",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 250,
+    "id": "sm115-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d7db275ab28aaa3dfa032b24f9865b29eb6392159669a7120ede673e6eda88fd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/476f5db20c92f62020de4d871582453333520a9e4e427b834bf527bfd1b4edb0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sm115.json",
+          "kind": "baseline",
+          "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charizard-GX",
+    "nationalPokedexNumbers": [
+      6
+    ],
+    "number": "9",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-GX rule: When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "sm115",
+    "sources": [
+      {
+        "id": "cards/en/sm115.json",
+        "kind": "baseline",
+        "sha256": "cfc342d1035e104e4227ea6593175804c69f4868f410c43e44a91fa6d4df6876",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  }
+]

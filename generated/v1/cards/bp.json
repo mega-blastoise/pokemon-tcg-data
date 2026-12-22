@@ -1,0 +1,931 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Thundershock",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "name": "Thunderpunch",
+        "text": "Flip a coin. If heads, this attack does 30 damage plus 10 more damage; if tails, this attack does 30 damage plus Electabuzz does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Electivire"
+    ],
+    "flavorText": "Normally found near power plants, it can wander away and cause major blackouts in cities.",
+    "hp": 70,
+    "id": "bp-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e38b461c57dc14486ba552601e1c555ce85c5620551c79d96ff431595e8673a7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c229a9d92b422ac2ef16159418dedbbdfa76b80a261af40bca8bef720dd4a5cb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "35",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Electabuzz",
+    "nationalPokedexNumbers": [
+      125
+    ],
+    "number": "1",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20",
+        "name": "Jab",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Special Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "While seeming to do nothing, it fires punches in lightning-fast volleys that are impossible to see.",
+    "hp": 60,
+    "id": "bp-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f67b5e4dde57f2da0f85d57b8892a0030f5b3bbe2f4bc0488a3a4b42a85037a4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/89b17ae20f2cc7d58b2e8005ad9569f65f8121cca6cad7c329b9ac019f74ac8b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "33",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Hitmonchan",
+    "nationalPokedexNumbers": [
+      107
+    ],
+    "number": "2",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "bp-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/897eeec4572741b93d217de7e91898ede538e2e78ba63a11a4d2d215dd9fe350.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8de255751cf493641cc634490bf2fb8b0390e09dd11e2c46feff299d99b3ffb0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Professor Elm",
+    "nationalPokedexNumbers": [],
+    "number": "3",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Shuffle your hand into your deck. Then, draw 7 cards. You can't play any more Trainer cards this turn."
+    ],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "K Hoshiba",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Focus",
+        "text": "During your next turn, Rocket's Scizor's Agility attack's damage is doubled."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Agility",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Rocket's Scizor."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "bp-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b6c1bee6734ad59b59f52565dd9efd086f09e285535562769c8dda0b95a7f375.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a244490f040398d53d8dd7ba1a05d1ddc5c01c2b7c8b4e575db2e3b9847546aa.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Scizor",
+    "nationalPokedexNumbers": [
+      212
+    ],
+    "number": "4",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Katsura Tabata",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "",
+        "name": "Entrap",
+        "text": "The Defending Pokémon can't retreat during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Continuous Scratch",
+        "text": "Flip 4 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "bp-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4093a49252e357fde5fb3f5df80c9ff57e49422c21cb4e5afa1050de89cf04a5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3a13f5421c0d05221b2609815fc2f89f563c5baa1de91d94d5ee21f5a0cfc923.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Sneasel",
+    "nationalPokedexNumbers": [
+      215
+    ],
+    "number": "5",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Vine Pull",
+        "text": "Once during your turn when Dark Ivysaur retreats, choose 1 of your opponent's Benched Pokémon and switch it with his or her Active Pokémon.",
+        "type": "Poké-Body"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Fury Strikes",
+        "text": "Your opponent puts 3 markers onto his or her Pokémon (divided as he or she chooses). (More than 1 marker can be put on the same Pokémon.) Then, this attack does 10 damage to each Pokémon for each marker on it. Don't apply Weakness and Resistance. Remove the markers at the end of the turn."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Bulbasaur",
+    "evolvesTo": [
+      "Dark Venusaur"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "bp-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/aaf3ec2d951479b59064b92d76a799c27718cb9d13884f59c45902541b11a962.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/544d6691061f5e5858ea1b45129857773828f04774dec40bcc1de2c582f969f2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dark Ivysaur",
+    "nationalPokedexNumbers": [
+      2
+    ],
+    "number": "6",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Grass"
+        ],
+        "damage": "30",
+        "name": "Horrid Pollen",
+        "text": "Flip 2 coins. If 1 is heads, the Defending Pokémon is now Asleep and Poisoned. If both are heads, the Defending Pokémon is now Confused and Poisoned. If both are tails, the Defending Pokémon is now Paralyzed and Poisoned."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Dark Ivysaur",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "bp-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e5eaa5a411eef5d3323a72684910feda84dd04035d6ea4e36aa5cbd7bd545105.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6557f9f40161fe4aa6760ab865c0908d49ae23aa548610b14e3f264eb7df12cc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dark Venusaur",
+    "nationalPokedexNumbers": [
+      3
+    ],
+    "number": "7",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Juxtapose",
+        "text": "Flip a coin. If heads, switch the number of damage counters on Rocket's Mewtwo with the number of damage counters on the Defending Pokémon (even if it would Knock Out either Pokémon). (It's okay if 1 of the Pokémon has no damage counters on it.)"
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "20",
+        "name": "Hypnoblast",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Psyburn",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "bp-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cf9814c1ba63cac5ad9c98573ae92f4c2d9e32bc486df8610f1af3030a72ca49.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1b3b545b1a1404f101eefe87e2df018a6dfaa82066a99969ed43d443820b8997.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "35",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Mewtwo",
+    "nationalPokedexNumbers": [
+      150
+    ],
+    "number": "8",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "",
+        "name": "Crosscounter",
+        "text": "If an attack does damage to Rocket's Hitmonchan during your opponent's next turn (even if Rocket's Hitmonchan is Knocked Out), flip a coin. If heads, Rocket's Hitmonchan attacks your opponent's Active Pokémon for double that amount of damage. (If Rocket's Hitmonchan takes 20 damage, it does 40 damage to that Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Magnum Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "bp-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7912c5685c993514b398d62cee756d242422d7de3ea3d481d17919ae28594b9f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b5d9dbd8bb0b2fb88823c1712a3e180c0244cd816bfa316cb14803cf198ea8e7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/bp.json",
+          "kind": "baseline",
+          "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "29",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Hitmonchan",
+    "nationalPokedexNumbers": [
+      107
+    ],
+    "number": "9",
+    "rarity": "Promo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "bp",
+    "sources": [
+      {
+        "id": "cards/en/bp.json",
+        "kind": "baseline",
+        "sha256": "822ad84d4fa40e91f9a81dece37a678baf9ffe6f8dfb3597bb3cacf3d275a802",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  }
+]

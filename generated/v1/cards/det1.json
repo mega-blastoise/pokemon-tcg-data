@@ -1,0 +1,1916 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Find a Friend",
+        "text": "Search your deck for a Grass Pokémon, reveal it, and put it into your hand. Then, shuffle your deck."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Ivysaur"
+    ],
+    "flavorText": "A strange seed was planted on its back at birth. The plant sprouts and grows with this Pokémon.",
+    "hp": 60,
+    "id": "det1-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/441cb0294647be41766034d59e2ecaa623b23c70c4df6834d8d098cba5d52e35.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/21e1ad508dc78d87fd94714b6a8f88f55bd7d194306c5c0b6686cc507940c926.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bulbasaur",
+    "nationalPokedexNumbers": [
+      1
+    ],
+    "number": "1",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "",
+        "name": "Scout",
+        "text": "Your opponent reveals their hand."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Surprise Attack",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "He loves to show off his vast knowledge. This expressive Pikachu is like a middle-aged man.",
+    "hp": 90,
+    "id": "det1-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ff8bfb7b4ac05550929fa1332c372075169fdf86d901b45a0db14b0191d3697c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4b5a1e9b4d063c3e6b1330d19975c06f38f9d670d3044eb1b1877d4dabd6412f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Detective Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "10",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Pantomime",
+        "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may switch 1 of your face-down Prize cards with the top card of your deck.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Juggling",
+        "text": "Flip 4 coins. This attack does 20 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Its pantomime skills are wonderful. You may become enraptured while watching it, but next thing you know, Mr. Mime has made a real wall.",
+    "hp": 80,
+    "id": "det1-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ff962f3e5d05780ec468089194222e28ba837bd96b908e654bbce4ea9dc9d046.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ab97b161392401e79c1aa047dad8c4fa1d7e7c1da1d596d83c05435c8511587e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mr. Mime",
+    "nationalPokedexNumbers": [
+      122
+    ],
+    "number": "11",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Psyjack",
+        "text": "Choose 1 of your opponent's Active Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "130",
+        "name": "Break Burn",
+        "text": "Discard 2 Psychic Energy from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "This Pokémon was created by years of horrific gene splicing and DNA engineering experiments.",
+    "hp": 130,
+    "id": "det1-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cf3e64790fa7cdd9a0d6a20041d9240830053d9fe0a1b75dc7bddb057598ef92.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e16616a406beafa6a8bc62b5be4e0bd934a497b21e0a39aa837f92baec02702d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mewtwo",
+    "nationalPokedexNumbers": [
+      150
+    ],
+    "number": "12",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "",
+        "name": "Directing Traffic",
+        "text": "Look at the top 5 cards of your deck and put them back in any order."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "80+",
+        "name": "Cross Chop",
+        "text": "Flip a coin. If heads, this attack does 60 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Machoke",
+    "evolvesTo": [],
+    "flavorText": "It grasps its opponents with its four arms and twists them up in an intricate hold. People call it \"the Machamp special.\"",
+    "hp": 160,
+    "id": "det1-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/059b1dedfdc44299f211ab848ed4c0d2d99ede25ea758095c72a1af6eef9bc0b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/12e45f23c87ed8d1594136cca284f178d03cb16366257c487142d5cf3b45c6fb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Machamp",
+    "nationalPokedexNumbers": [
+      68
+    ],
+    "number": "13",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fairy"
+        ],
+        "damage": "",
+        "name": "Healing Melody",
+        "text": "Heal 10 damage from each of your Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Wigglytuff"
+    ],
+    "flavorText": "Recordings of Jigglypuff's strange lullabies can be purchased from department stores. These CDs can be found near the bedding area.",
+    "hp": 60,
+    "id": "det1-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5f4fc65aaa227e301978cb8393af900136b0eb1cc01767569810f5d67006a960.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cc7d6e3835d080e8310c775b941eec1654cb52d927c01f9f1233df698a6a48d5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jigglypuff",
+    "nationalPokedexNumbers": [
+      39
+    ],
+    "number": "14",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Play Rough",
+        "text": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Granbull"
+    ],
+    "flavorText": "It grows close to others easily and is also easily spoiled. The disparity between its face and its actions makes many young people wild about it.",
+    "hp": 70,
+    "id": "det1-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/325809eb6061e5d7c78ffc28d1d2979e28a3856379280069dde4b7b9e83b97bd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1a310f72aef1a9d116d67007488f26ff2ec83589558ff74e5e1d649434c6cc0d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Snubbull",
+    "nationalPokedexNumbers": [
+      209
+    ],
+    "number": "15",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Continuous Lick",
+        "text": "Flip a coin until you get tails. This attack does 20 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Lickilicky"
+    ],
+    "flavorText": "It checks out whatever's around it by licking everything. If you don't clean off a spot where it's licked you, you'll break out in a rash!",
+    "hp": 100,
+    "id": "det1-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8766a1c1d18b36f175caf4b00dd296f5131100d90bc3b8a0ea6c489c351819d7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b2a8e113649b575b2510910b7e497b375522d4e59419f5404ca912a7fb40854d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lickitung",
+    "nationalPokedexNumbers": [
+      108
+    ],
+    "number": "16",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Copy Anything",
+        "text": "Choose 1 of your opponent's Pokémon's attacks and use it as this attack. If this Pokémon doesn't have the necessary Energy to use that attack, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "While it can transform into anything, each Ditto apparently has its own strengths and weaknesses when it comes to transformations.",
+    "hp": 60,
+    "id": "det1-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0875e7c982417c2eca26c409b60886031ae8f3d9414b538b260bbce90aad2354.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cf3ed049f7a48203f4ba18450b359157c3c2d13781dfab681641682e5196e6a3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ditto",
+    "nationalPokedexNumbers": [
+      132
+    ],
+    "number": "17",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "150",
+        "name": "Pitch",
+        "text": "Your opponent switches their Active Pokémon with 1 of their Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Vigoroth",
+    "evolvesTo": [],
+    "flavorText": "The world's laziest Pokémon. It moves to another spot when there's no food left within its reach.",
+    "hp": 180,
+    "id": "det1-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6362e2e4fe644e8748f9ede7aacd36427e8fdcb2bfa3c550680bee2c9269da81.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/891d4fde897e38e175068466b8aaacdcbf933bc82683b8cd40276fc46083f462.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Slaking",
+    "nationalPokedexNumbers": [
+      289
+    ],
+    "number": "18",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Table Service",
+        "text": "Once during your turn (before your attack), you may heal 30 damage from 1 of your Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Punch and Run",
+        "text": "Switch this Pokémon with 1 of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Lombre",
+    "evolvesTo": [],
+    "flavorText": "If it hears festive music, all its muscles fill with energy. It can't help breaking out into a dance.",
+    "hp": 140,
+    "id": "det1-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3317073acb37fd98aeed708e5381c828a68c59fd3dba158df6008e04147e9fd5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eb7d6cb191c2966b3c52961b25cac8737e936a8b7fb05b57154302ea7516c570.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ludicolo",
+    "nationalPokedexNumbers": [
+      272
+    ],
+    "number": "2",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Sleep Spore",
+        "text": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Shiinotic"
+    ],
+    "flavorText": "It scatters its shining spores around itself. Even though they're dangerous, nighttime tours of forests where Morelull live are popular.",
+    "hp": 50,
+    "id": "det1-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0ba8e03747051a9a535ac0fca3a5ab4e59833e2ab3f69126c645bbbf5fdd5a3a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bb827331bf8491b0e43400a6141ca7fc0fb9f3976b826d0ff044e9b6e3153688.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Morelull",
+    "nationalPokedexNumbers": [
+      755
+    ],
+    "number": "3",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Reckless Charge",
+        "text": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Charmeleon"
+    ],
+    "flavorText": "The flame on its tail indicates Charmander's life force. If it is healthy, the flame burns brightly.",
+    "hp": 60,
+    "id": "det1-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0d478bb9e23e61de0c5d9508c8b2d3297d03bfd39bf44015dd825d79df32136a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/05833d1878d62463bf1036aa534a6c6a7b38abfe6f7e305ca6c23c45055b413f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmander",
+    "nationalPokedexNumbers": [
+      4
+    ],
+    "number": "4",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Slash",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "180",
+        "name": "Wild Tackle",
+        "text": "This Pokémon does 50 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Charmeleon",
+    "evolvesTo": [],
+    "flavorText": "When expelling a blast of superhot fire, the red flame at the tip of its tail burns more intensely.",
+    "hp": 180,
+    "id": "det1-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/05269b1d602c53220225ec08fc4e000f0873eef3901ac80b44570c0fca3b756d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d52b1ba07ab642d0d2e40022903ec3699c5f3fea94d999f361c901c44ca5fa9d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charizard",
+    "nationalPokedexNumbers": [
+      6
+    ],
+    "number": "5",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Security Guard",
+        "text": "As long as this Pokémon is your Active Pokémon, all of your Pokémon take 30 less damage from your opponent's attacks (after applying Weakness and Resistance).",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Sharp Fang",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Growlithe",
+    "evolvesTo": [],
+    "flavorText": "Legends tell of its fighting alongside a general and conquering a whole country.",
+    "hp": 120,
+    "id": "det1-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9782982cb5738af43ab63086145d399e34634ac7dea4a62b2d717c043422239a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fab18d3abea524bca5fcc3f4a36b57362464c5ac6ba57d5cf5dd4668f3a0f414.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Arcanine",
+    "nationalPokedexNumbers": [
+      59
+    ],
+    "number": "6",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Panic",
+        "text": "This Pokémon is now Confused."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Golduck"
+    ],
+    "flavorText": "Using psychokinesis gives it a headache, so it normally passes the time spacing out and doing as little as possible.",
+    "hp": 80,
+    "id": "det1-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5b61923729a2ca4b3f95d72196d126d89b144fda30fbdd376e88e0cacc6eb264.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7069b1dfae5aa9128f67fa7fd745bdd8bbca285df8ddb7f6fe53fe33116f7354.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Psyduck",
+    "nationalPokedexNumbers": [
+      54
+    ],
+    "number": "7",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Framestore",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Hold Still",
+        "text": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Gyarados"
+    ],
+    "flavorText": "In the distant past, they were fairly strong, but they have become gradually weaker over time.",
+    "hp": 30,
+    "id": "det1-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5ee42337d38284e9f49ac1605f16b38bb9a1162c3571269cac8d1fde2e6bad4e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/037dbae496f91a73c740ae26872c7d9d89e4c1e84655f97ba5c61d78d112d2e4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magikarp",
+    "nationalPokedexNumbers": [
+      129
+    ],
+    "number": "8",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Evasion Jutsu",
+        "text": "If any damage is done to this Pokémon by attacks, flip a coin. If heads, prevent that damage.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "MPC Film",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "",
+        "name": "Furious Shurikens",
+        "text": "This attack does 50 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Frogadier",
+    "evolvesTo": [],
+    "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "hp": 140,
+    "id": "det1-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6acb0913bb06b69298700d1ae03095f09da47e3fc32bb60c5dc340116f0c1839.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d6a1696830566506a6e45c2c2072045514df74930e9e14e485d974918ee032c5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/det1.json",
+          "kind": "baseline",
+          "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Greninja",
+    "nationalPokedexNumbers": [
+      658
+    ],
+    "number": "9",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "det1",
+    "sources": [
+      {
+        "id": "cards/en/det1.json",
+        "kind": "baseline",
+        "sha256": "cbdbb4b0cff8d2a26d73bc08531d930c7c44f1f78304c13b244ba752d57d41ec",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  }
+]

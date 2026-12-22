@@ -1,0 +1,1330 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/645fe6b883665ec099fe7f88f181078922b5c7df048ccb8190e1a00852b4b8a5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/498d09e8d33a99fd1da511f2c02af0dbcb2e002d189af48e51dd08405e5c3132.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Grass Energy",
+    "nationalPokedexNumbers": [],
+    "number": "1",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/30d3a5c0fdf828fc1d22a6b608a13d6218021cde8fc578b8409a138d4856d693.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b54e76716aa6db3a50b485757eb22ab930ff0e59fefaf72af4b2ddfa39c2c2f2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Fire Energy",
+    "nationalPokedexNumbers": [],
+    "number": "10",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2426bae449b921a672fcf61e4fdfe3d5eb011e34e9cf46f79e51de5b8dfec463.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d3629c3e81a45f0d63255a9342f723eb0cf46a2f23b3738b59d790c7b5987915.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Water Energy",
+    "nationalPokedexNumbers": [],
+    "number": "11",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4bf6dbdba2caa2b3291a92ca49e61414e4be9373688b8a74a5cf7e58dcb30b07.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/02cd1133f15a5e9c9d802e49a97846e8cf11218c5d0c3c3cb75b2af46d6c9e3f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Lightning Energy",
+    "nationalPokedexNumbers": [],
+    "number": "12",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b6e29f1741b4bfae30f1c3d60d021c15b918382fb17327d75fc57e9e74d7f7b1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9eaa76332cc44e05e95f0767aaccdd9f8ca492a9fccd753f6814c1e0a81e5e26.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Psychic Energy",
+    "nationalPokedexNumbers": [],
+    "number": "13",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8af1227ce7c107ace4459b04a35a06a07e4f69537701f67f08ae1a916f55ff1d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4957906641571cf6b129cba8859662072956fdcaa19727b02028a8f25e62cbd0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Fighting Energy",
+    "nationalPokedexNumbers": [],
+    "number": "14",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/260c7b2a4952b816868ab344e32f3c5e9d33cc91328a63813318f59bb61def06.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c0a24f9d72b542d21d0488f7fa4beed8f255915892019aed1a1ab8b8baff2ecf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Darkness Energy",
+    "nationalPokedexNumbers": [],
+    "number": "15",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3027e6389c87c773ed52f5024fc37ebdd06543678a17c51acce4dd1fabc883d7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/46bed2dcfa78a8cfa55c53cdb125c39b6681e4b9c7c4afec3fb89645aefce76f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Metal Energy",
+    "nationalPokedexNumbers": [],
+    "number": "16",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/de8a570f360ea425b339c589dc6b31cc35456415275f42792ca8fbb7e2b57b7e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d1be3183b345a7406e39873c7a5aec5aeb0b9449439a37805ef1c7daa46965df.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Fire Energy",
+    "nationalPokedexNumbers": [],
+    "number": "2",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/28fe4429f489c59934801940c37fbfdf0f8dc51f8680d782f817752cf0cddbf5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8d6c4eb63e4a4a0ac6b796911737486dc97c2e31765c3203743b730e873cb4d5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Water Energy",
+    "nationalPokedexNumbers": [],
+    "number": "3",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/070ed70adff9c01738d09b664654847831309c05b3109163f49655d811ad006b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c0bffb19565bd01a43c98a0024aabc749b955daa044840fd2e9ec68631665acb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Lightning Energy",
+    "nationalPokedexNumbers": [],
+    "number": "4",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4c6eabe6958ee39f875f38e231339b39f051c242306ed6539de2d833c18013b6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/13233bdc66f5cb5dc92f70e3168ce6fd8904cf2fe53871b2c4bee25349867acc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Psychic Energy",
+    "nationalPokedexNumbers": [],
+    "number": "5",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7a5f2db569f7561de6a708fd09653efd119bc6de4e21f54623efa851dba39eed.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/355f5e90d562662cb4088b9d38a2bc754ae2ae67ac4d97a782d40461dbe83ecc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Fighting Energy",
+    "nationalPokedexNumbers": [],
+    "number": "6",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/27dd8af54ca9c9ed461fef375c02cd542858d6804bb3091b4af8865bd58a937f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/699e5a6105539ccf8c344e963d973d0966071e8f9aeffd63e7d9b22daaddc18b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Darkness Energy",
+    "nationalPokedexNumbers": [],
+    "number": "7",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/054e13b765008c53d88efb8c23fe8bebedf3e334535120e2bfb7ccfd8cb1a02f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ec42d6085ce4845f2bb9025fe7c51acab25e8ba1d065fc706684e77e83a753a5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Metal Energy",
+    "nationalPokedexNumbers": [],
+    "number": "8",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "sve-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/03260e89eea48910b5e46adfc7acb547cd55c36043903fa619eed2f0ca5e5072.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ddece167a2fe9708f0ff8c08d91730b159c9b22cf7c6d66e7a2deeb7d2751562.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/sve.json",
+          "kind": "baseline",
+          "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Basic Grass Energy",
+    "nationalPokedexNumbers": [],
+    "number": "9",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "sve",
+    "sources": [
+      {
+        "id": "cards/en/sve.json",
+        "kind": "baseline",
+        "sha256": "86fd3023ce67569f7e03ca2b181da1ecae54f2ef375d15e160d1d2c2e68bb955",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  }
+]

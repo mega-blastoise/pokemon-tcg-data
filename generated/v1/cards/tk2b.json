@@ -1,0 +1,1164 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Flare",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Heat Tackle",
+        "text": "Arcanine does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Growlithe",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 90,
+    "id": "tk2b-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ce355ad8dd5fafa8ca3bf755d0801eb7e8885dd703eea662beb0d20df59805d8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a1ef2e465a5f6b79d3ed074ce7fb39afb4d8c8e3011d7e640f62d7cb0c3b5ee3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Arcanine",
+    "nationalPokedexNumbers": [
+      59
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2b-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b62862a778f02c7e24d6b2d8ffd08e1bcd579b344f5ef33536a1f0d0bc56f5a4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4789a0029acfa392f581e15edc1db9b43f8fcdd7726833c3dd03e2ad5544f01f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Potion",
+    "nationalPokedexNumbers": [],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Remove 2 damage counters from 1 of your Pokémon (remove 1 damage counter if that Pokémon has only 1)."
+    ],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2b-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/017c98a5e9cb99c6bc645936c591e4df332c0bfc637a02e83e387887e189302a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eedec55e67399d0ba16240fa51687e2a18451c7bffe7510cee63747ff71c3d56.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Fire Energy",
+    "nationalPokedexNumbers": [],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2b-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/243e55ee2ed399db17bfe027bb6ad04acbaa4a28dbc19dbe282a58b9ac63ec3b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d639397b0db0ec4862e3b5d9fdc8eba6ead9199c6f26cbedbefab3e799ba5dc5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lightning Energy",
+    "nationalPokedexNumbers": [],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Midori Harada",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Headbutt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Slash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Charmeleon"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2b-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/66ce71d3c5e0a4a16f145ceaa3ccd32ccc296307ab25b31977e660ef29546c6d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3804c6c45714f49a65298277b28d2df41c3872836ec0579e5b01714c13fc2af4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmander",
+    "nationalPokedexNumbers": [
+      4
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Flare",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Damage Burn",
+        "text": "If the Defending Pokémon already has any damage counters on it, this attack does 40 damage plus 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Charmander",
+    "evolvesTo": [
+      "Charizard"
+    ],
+    "flavorText": null,
+    "hp": 70,
+    "id": "tk2b-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7b8a16a75d433bad763f44db1b1de97d4569aeff77f74e0bcd02abf27d91d581.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0dee4e45315b984b92ae3f9a8950778970d08069b2a90adf90e1b18562f1bdef.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charmeleon",
+    "nationalPokedexNumbers": [
+      5
+    ],
+    "number": "3",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Bite",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Flame Tail",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Arcanine"
+    ],
+    "flavorText": null,
+    "hp": 60,
+    "id": "tk2b-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9ca7870c4b865a3ba8cdb8e6a193df873068ffff9dde637a5ec575d8c732f80f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dc5337baa9cea0424b52bcfd8cdc78ed580484286c592d4a5c18ea7f03b98164.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Growlithe",
+    "nationalPokedexNumbers": [
+      58
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Minor Errand-Running",
+        "text": "Search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Quick Attack",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Flaaffy"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2b-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bd7f70b9b69c249558b5e7e45c4348f74ba905494afb96241b61a0b40921b473.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c6c1b9bb192cf1b88ca682aaa187467c942cfac2d56ac57a82bc7fba3b1d29c6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mareep",
+    "nationalPokedexNumbers": [
+      179
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Katsura Tabata",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Drawup Power",
+        "text": "Search your deck for an Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Front Spark",
+        "text": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "tk2b-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2e9213babc5c99c0ded6b3e2ffab2a2153130812f3d59bb421cd9d363080ebbb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a26d3321c31a649071fbfbc27ec43a1ec75e706ec96e7a67c71fa46f438d04fa.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Minun",
+    "nationalPokedexNumbers": [
+      312
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Midori Harada",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Bite",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Firebreathing",
+        "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Ninetales"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2b-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/066514efb523973e2c8388f556d2353f3479c99b81835cf21b82982f28d09f0a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/478da6a148c1073d2390bb5695eff689fb4d28ea0f1ad72741271dcbfd03074f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Vulpix",
+    "nationalPokedexNumbers": [
+      37
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2b-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/88532f4757aab7ddc62e9e59128ceaeb7312d4a57b011e19e3fd64ec09a539c0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/db95bde6d91ce718d719168a6cad2fae7a740024ef31acb01aae78f59eac4a0d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Celio's Network",
+    "nationalPokedexNumbers": [],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+      "Search your deck for a Basic Pokémon or Evolution card (excluding Pokémon-ex), show it to your opponent, and put it into your hand. Shuffle your deck afterward."
+    ],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kai Ishikawa",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2b-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b66c386a82333406eed0f62e5c6b2f2d35ecd6eef71855df7272c82f8616fd4d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6940925c0bbda38f4a9348b03a21a7e36bf00c2801665e1f10f423819bae7721.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2b.json",
+          "kind": "baseline",
+          "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Energy Search",
+    "nationalPokedexNumbers": [],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward"
+    ],
+    "setId": "tk2b",
+    "sources": [
+      {
+        "id": "cards/en/tk2b.json",
+        "kind": "baseline",
+        "sha256": "43c3293f25f12975384cdf651c2a2d26f21e2a3411dab271230f4091b17ea2c5",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  }
+]

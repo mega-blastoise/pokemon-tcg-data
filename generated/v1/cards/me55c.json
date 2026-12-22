@@ -1,0 +1,3032 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Noriko Takaya,                   \n                    \n                      Shinji Higuchi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Lost Crisis",
+        "text": "Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "name": "Moon's Invite",
+        "text": "Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 150,
+    "id": "me55c-100",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/11a37464457150585f388c08712d9f250e06346362e738c3ea34fa907973f08b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/de39c6c7a75d826e76fa9fc4e0a500633e7dcab3c2b0e93e73661c731f4f6b10.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Darkrai & Cresselia LEGEND",
+    "nationalPokedexNumbers": [
+      488
+    ],
+    "number": "100",
+    "rarity": "LEGEND",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Put this card from your hand onto your Bench only with the other half of Darkrai & Cresselia LEGEND.",
+      "When this Pokémon has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "LEGEND"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness",
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      },
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "me55c-101",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b4a8096b3005e53c605765a6a93e2bc3ec5dbf5326f7510dcb7514c81e8957b0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/18f688f103eb145d357400bc16cd5163bf2cc892f227ebc0cb114507991a6aab.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "N",
+    "nationalPokedexNumbers": [],
+    "number": "101",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Each player shuffles his or her hand into his or her deck. Then, each player draws a card for each of his or her remaining Prize cards.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hironobu Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": null,
+        "name": "Healing Water",
+        "text": "Remove a number of damage counters from 1 of your Benched Pokémon equal to the number of Water Energy cards attached to Shining Celebi. If the Pokémon has fewer damage counters than that, remove all of them."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Miracle Leaf",
+        "text": "Flip a number of coins equal to the number of Energy attached to the Defending Pokémon. If you get 1 or more heads, the Defending Pokémon is now Asleep, Confused, or Poisoned (your choice)."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 50,
+    "id": "me55c-106",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/943985eb4eb66006899a7114501d546c3944c540d17c8b21dcde268a30a16911.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f4cb47499bf345887ae947706a6bb1210e5b64fa8932719d441a096753e61b34.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shining Celebi",
+    "nationalPokedexNumbers": [
+      251
+    ],
+    "number": "106",
+    "rarity": "Rare Secret",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Shining Celebi in your deck."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fairy",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Brilliant Arrow",
+        "text": "This attack does 30 damage times the number of Fairy Energy attached to all of your Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Gardevoir-EX",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 210,
+    "id": "me55c-106m",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/56ef24440e89e742f80f03f40136d6f862cad6367a38273166eb3f2ee0e6923e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/782591e57bace76bbc795a03b9498fe6e444ae3504fe7e4fbdedbdfe437bada4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "M Gardevoir-EX",
+    "nationalPokedexNumbers": [
+      282
+    ],
+    "number": "106",
+    "rarity": "Rare Holo EX",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.",
+      "When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "MEGA",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Restructure",
+        "text": "Once during your turn (before your attack), you may have your opponent switch 1 of your Active Pokémon with 1 of your Benched Pokémon. Then, you switch 1 of the Defending Pokémon with 1 of your opponent's Benched Pokémon. This power can't be used if Palkia is affected by a Special Condition.",
+        "type": "Poké-POWER"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "60",
+        "name": "Hydro Reflect",
+        "text": "You may move all Energy cards attached to Palkia to your Benched Pokémon in any way you like. (Ignore this effect if you don't have any Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Palkia",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "me55c-106p",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9b8158e82037233b051c302e8009a222113be4ac8ff539de1d2b20f5b8119360.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8c8be67247d77a2b7246fc3d5ec18a59f1a5151d8559a0df6e2b1fed040c6c4f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Palkia LV.X",
+    "nationalPokedexNumbers": [
+      484
+    ],
+    "number": "106",
+    "rarity": "Rare Holo LV.X",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Put this card onto your Active Palkia. Palkia LV.X can use any attack, Poké-Power, or Poké-Body from its previous level."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "LEVEL-UP"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Danger Perception",
+        "text": "As long as Scizor ex's remaining HP is 60 or less, Scizor ex does 40 more damage to the Defending Pokémon (before applying Weakness and Resistance).",
+        "type": "Poké-BODY"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Steel Wing",
+        "text": "During your opponent's next turn, any damage done to Scizor ex by attacks is reduced by 20 (after applying Weakness and Resistance)."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Cross-Cut",
+        "text": "If the Defending Pokémon is an Evolved Pokémon, this attack does 50 damage plus 30 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Scyther",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "me55c-108",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f5b48a9e25427f9b20836149aeb11868a157dc358f6c64b57f01e6616e32076f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a6917a78c37cba05643cbbec18078bc5a082ac76820a259c604752a08083664a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Scizor ex",
+    "nationalPokedexNumbers": [
+      212
+    ],
+    "number": "108",
+    "rarity": "Rare Holo ex",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "When Pokémon-ex has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1",
+      "ex"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Delta Control",
+        "text": "Once during your turn (before your attack), you may look at the top 4 cards of your deck, choose 1 of them, and put it into your hand. Put the 3 other cards on the bottom of your deck in any order. This power can't be used if Metagross is affected by a Special Condition.",
+        "type": "Poké-POWER"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Metal"
+        ],
+        "damage": "30+",
+        "name": "Crush and Burn",
+        "text": "You may discard as many Energy cards as you like attached to your Pokémon in play. If you do, this attack does 30 damage plus 20 more damage for each Energy card you discarded."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Metang",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 100,
+    "id": "me55c-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c4a037aaf7a0fff9054bf5b1461b6b78dd9f9d0732c9505eb06ae976d84771e5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3297c232ce4c51d2bd1f39832c53c495233998054bb404dfe5812cf63379a805.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Metagross",
+    "nationalPokedexNumbers": [
+      376
+    ],
+    "number": "11",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "This Pokémon is both Lightning Metal type."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning",
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "name": "Cross Fusion Strike",
+        "text": "Choose 1 of your Benched Fusion Strike Pokémon's attacks and use it as this attack."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "130",
+        "name": "Max Miracle",
+        "text": "This attack's damage isn't affected by any effects on your opponent's Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Mew V",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 310,
+    "id": "me55c-114",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3b13ab567523e868e7b83f7ccb65c7dca1442d09ec32e55770302d188ef32c1e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e82ea25f996b281ff491d7bec568b941ee21f1c291272f92cceec7e79b0d55a0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mew VMAX",
+    "nationalPokedexNumbers": [
+      151
+    ],
+    "number": "114",
+    "rarity": "Holo Rare VMAX",
+    "regulationMark": "E",
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [
+      "When your Pokémon VMAX is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VMAX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Red Signal",
+        "text": "When you attach a Plasma Energy from your hand to this Pokémon, you may switch 1 of your opponent's Benched Pokémon with his or her Active Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Eske Yoshinob",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Megalo Cannon",
+        "text": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 170,
+    "id": "me55c-11g",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/11f62bd6072e5677470cc6ebaf5cd9a34a8dbab2bbbe3edc4828990e7ca08de8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/053e2a02f2808a132d024369b8a46ef25d9d73258ee01c775c381629c818283b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Genesect-EX",
+    "nationalPokedexNumbers": [
+      649
+    ],
+    "number": "11",
+    "rarity": "Rare Holo EX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Starbirth",
+        "text": "During your turn, you may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck. (You can't use more than 1 VSTAR Power in a game.)",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "200",
+        "name": "Trinity Nova",
+        "text": "Search your deck for up to 3 basic Energy cards and attach them to your Pokémon V in any way you like. Then, shuffle your deck."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Arceus V",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 280,
+    "id": "me55c-123",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3e4b546fa8b5fa15f835f4685521e32f867c323adc6f56cf9a348c92e078d370.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/24ab1e6f183766cdb7de0a786357c5524e66fc46fbbb95ad26b600c0392a7870.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Arceus VSTAR",
+    "nationalPokedexNumbers": [
+      493
+    ],
+    "number": "123",
+    "rarity": "Holo Rare VSTAR",
+    "regulationMark": "F",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When your Pokémon VSTAR is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "VSTAR"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Intrepid Sword",
+        "text": "Once during your turn, you may look at the top 3 cards of your deck and attach any number of Metal Energy cards you find there to this Pokémon. Put the other cards into your hand. If you use this Ability, your turn ends.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Metal",
+          "Metal"
+        ],
+        "damage": "230",
+        "name": "Brave Blade",
+        "text": "During your next turn, this Pokémon can't attack."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 220,
+    "id": "me55c-138",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b1280fba77a82586d9a262f32fd07edab1b566b551e26cb58c24045609122283.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bb2cd95556e6a59bd686c0bd5b1ac7563701595893d9b61500531c48634f5c39.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zacian V",
+    "nationalPokedexNumbers": [
+      888
+    ],
+    "number": "138",
+    "rarity": "Holo Rare V",
+    "regulationMark": "D",
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When your Pokémon V is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "V"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Crystal Type",
+        "text": "Whenever you attach a Fire, Water, or Psychic basic Energy card from your hand to Lugia, Lugia's type (color) becomes the same as that Energy card type until the end of the turn.",
+        "type": "Poké-BODY"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Fire"
+        ],
+        "damage": "10×",
+        "name": "Psychic",
+        "text": "This attack does 10 damage times the number of Energy cards attached to the Defending Pokémon."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Steam Blast",
+        "text": "Discard an Energy card attached to Lugia."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 80,
+    "id": "me55c-149",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/64d1d347d9f88e609a36059a22cdc7848776f7be39c12f8cee8639a88e5e76dd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1c2f333b6527a62d366390a64429fdac5472bbcbb14e5f0340eaee3e3fc855a3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lugia",
+    "nationalPokedexNumbers": [
+      249
+    ],
+    "number": "149",
+    "rarity": "Rare Secret",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "me55c-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c59585690f8a10df47dfd2432731c2bae113b60214ff80cef8cc0b491c44ecac.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/33728c7a223bf6ede4f56786138b0bd0d54e29f0adc85fefd52f7a5c3bb5b09d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Misty",
+    "nationalPokedexNumbers": [],
+    "number": "18",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard 2 of the other cards in your hand in order to play this card. If this turn's attack does damage to the Defending Pokémon (after applying Weakness and Resistance), and if the attacking Pokémon has Misty in its name, the attack does 20 more damage to the Defending Pokémon."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Nakaoka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Grind",
+        "text": "Does 10 damage plus 10 more damage for each Energy attached to Dark Tyranitar."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": null,
+        "name": "Spinning Tail",
+        "text": "Does 20 damage to each of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 5,
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "name": "Bite Off",
+        "text": "If the Defending Pokémon is Pokémon-ex, this attack does 70 damage plus 50 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Dark Pupitar",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "me55c-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/58370810f1305ff748beeb2ea31eb5adeac9565b0e66f53b7340d495faf62606.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cc8c3756c70da0d4f030ee63b2c799afaf13914a029645e253117dc1d8d21375.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dark Tyranitar",
+    "nationalPokedexNumbers": [
+      248
+    ],
+    "number": "19",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shinji Kanda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "name": "Expert Splasher",
+        "text": "Flip 2 coins. If both of them are heads, this attack does 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 30,
+    "id": "me55c-203",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/66cee0330053f442900c2107fba1bf85736ec0ee898c712ad412cc2cc6baf7d7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e4e235fd722a2408bf6a5cbe17460e3ea37bb523c95b648827410a8c5c15ccca.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magikarp",
+    "nationalPokedexNumbers": [
+      129
+    ],
+    "number": "203",
+    "rarity": "Illustration Rare",
+    "regulationMark": "G",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Darkness"
+        ],
+        "damage": "20×",
+        "name": "Beat Up",
+        "text": "Flip a coin for each of your Pokémon in play (including this one). This attack does 20 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "me55c-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/91e99de89a427dcc4194d493f79908c4e0b52ffb9e6e5d62d99a01e82581ec7f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9ad44ad57685d708fd569cc3e79f768432692afb896ef467fede1d7b2ddde485.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Sneasel",
+    "nationalPokedexNumbers": [
+      215
+    ],
+    "number": "25",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "150",
+        "name": "Full Blitz",
+        "text": "Search your deck for up to 3 Lightning Energy cards and attach them to 1 of your Pokémon. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "200",
+        "name": "Tag Bolt-GX",
+        "text": "If this Pokémon has at least 3 extra Lightning Energy attached to it (in addition to this attack's cost), this attack does 170 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 240,
+    "id": "me55c-33",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cab5d6679eb30695eb8517f0a2f12a379ca96db1aa90c3dd7b1684e475b9b566.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1df4bfc243a73e98e9a05017d868e7d8c2b75f60e24a4ffa204cc45ff2d66eee.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu & Zekrom-GX",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "33",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "GX",
+      "TAG TEAM"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Energy Burn",
+        "text": "As often as you like during your turn (before your attack), you may turn all Energy attached to Charizard into Fire Energy for the rest of the turn. This power can't be used if Charizard is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "100",
+        "name": "Fire Spin",
+        "text": "Discard 2 Energy cards attached to Charizard in order to use this attack."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Charmeleon",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 120,
+    "id": "me55c-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/afd3fe53275ccb0728fe952639e6c36fc9c776032f2a6806fbd6d034f491bbc4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/47dd1b75677155ada63d8f667baeda940374d1ef25c96193e5787b482bd50298.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Charizard",
+    "nationalPokedexNumbers": [
+      6
+    ],
+    "number": "4",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Giant Water Shuriken",
+        "text": "Once during your turn (before your attack), if this Pokémon is your Active Pokémon, you may discard a Water Energy card from your hand. If you do, put 6 damage counters on 1 of your opponents Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Greninja",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 170,
+    "id": "me55c-41",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d521dba0e17fb7ff3f802bed427456f5d59706da4cd2384bf7d9d2a9dd7ce8d6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/37caad6a885f79b24ad05b324d9967c077fade205b7c47e8f3ccb2bbdf9dae3e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Greninja BREAK",
+    "nationalPokedexNumbers": [
+      658
+    ],
+    "number": "41",
+    "rarity": "Rare BREAK",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Greninja BREAK retains the attacks, Abilities, Weakness, Resistance, and Retreat Cost of its previous Evolution."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "BREAK"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Set Up",
+        "text": "Once during your turn, when you put Uxie from your hand onto your Bench, you may draw cards until you have 7 cards in your hand.",
+        "type": "Poké-POWER"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Psychic Restore",
+        "text": "You may put Uxie and all cards attached to it on the bottom of your deck in any order."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "me55c-43",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/15b0b2040d06bad8c0d5055955e88c48b8c238b12db0c6a9bf5b7150f5ef0b7a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/28371e2ab00f8a5e4b01bd1f3634131437590f8e75401761f160bbc49b218a9d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Uxie",
+    "nationalPokedexNumbers": [
+      480
+    ],
+    "number": "43",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "+20"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Flash Bite",
+        "text": "Once during your turn, when you put Crobat G from your hand onto your Bench, you may put 1 damage counter on 1 of your opponent's Pokémon.",
+        "type": "Poké-POWER"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Makoto Imai",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "name": "Toxic Fang",
+        "text": "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 80,
+    "id": "me55c-47",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/77f03e1ee7bce34409745f6f8cbba33cf3de35ab1daec70e89b7a9ee38781122.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/08c4884e7a637033993386e62ae9ee698cca3de22f33255e24abe816a82a574e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Crobat G",
+    "nationalPokedexNumbers": [
+      169
+    ],
+    "number": "47",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Energy Draw",
+        "text": "Once during your turn (before your attack), you may discard 1 Energy card from your hand. Then draw up to 3 cards from your deck. This power can't be used if Delcatty is affected by a Special Condition.",
+        "type": "Poké-POWER"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Max Energy Source",
+        "text": "Does 10 damage times the amount of Energy attached to all of your Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Skitty",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "me55c-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0efd42e288ae6033b16083e9b617debaa3e5b05a5cb59fbcfdf70a3db3516972.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/de6cc17b9b10511004e52300eaf88bc034d921e0e951a640f0ac2be8e93be972.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Delcatty",
+    "nationalPokedexNumbers": [
+      301
+    ],
+    "number": "5",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hideki Ishikawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Lightning",
+          "Metal"
+        ],
+        "damage": "120",
+        "name": "Amazing Shot",
+        "text": "This attack also does 120 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 110,
+    "id": "me55c-50",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cafff3c2cc9098f3cc7c10bef6006aab59ffa618366abcab647b88183268ca5a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9b047a87fe8e803d725433b86ef624dd4bd19ad3290ea16ab0243c9f01f96fb0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Raikou",
+    "nationalPokedexNumbers": [
+      243
+    ],
+    "number": "50",
+    "rarity": "Amazing Rare",
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "30",
+        "name": "Jet Punch",
+        "text": "This attack does 30 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "160",
+        "name": "Knuckle Impact",
+        "text": "This Pokémon can't attack during your next turn."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "40×",
+        "name": "Absorption-GX",
+        "text": "This attack does 40 damage for each of your remaining Prize cards. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 190,
+    "id": "me55c-57",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/616b3de2e1d9fcc954cca1c90855ea81734360649c31b39aaeb8ba244d75be30.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c1e45dc99a40dbd969c439eac794c97c924022eb466ab1612c2e47924103e916.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Buzzwole-GX",
+    "nationalPokedexNumbers": [
+      794
+    ],
+    "number": "57",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Gnaw",
+        "text": null
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Thunder Jolt",
+        "text": "Flip a coin. If tails, Pikachu does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 40,
+    "id": "me55c-58",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/48f484e2b7bf717448fcfacaec1765a41fdce10732a554b7fa1167dd4b424dd5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/988c3b8108192d22e827436d6ef479621c36747cca2f9ef99e4038c90cd7548c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "58",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "name": "Group Therapy",
+        "text": "You and your opponent remove 1 damage counter from each of your Pokémon with damage counters on them."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40-",
+        "name": "Pulled Punch",
+        "text": "If the Defending Pokémon has no damage counters on it, this attack does 40 damage. If it has any damage counters on it, this attack does 10 damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 50,
+    "id": "me55c-69",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7c86943fa611330a8df8303b95fcc006fb4d7a01816709d82fc0c62467235c85.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6c161493edc16c7bc40dc7b8fa3090b37fc4bcf9ef5fcdbac28ccfe59191c3dd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Erika's Jigglypuff",
+    "nationalPokedexNumbers": [],
+    "number": "69",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Trainer",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Eske Yoshinob",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": null,
+        "name": "Celestial Roar",
+        "text": "Discard the top 3 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Lightning"
+        ],
+        "damage": "60×",
+        "name": "Dragon Burst",
+        "text": "Discard all basic Fire Energy or all basic Lightning Energy attached to this Pokémon. This attack does 60 damage times the number of Energy cards you discarded."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 170,
+    "id": "me55c-85",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/22c9974cdc565f67017a3c720b7a2fde5e010e6bb679ff2c1f88bf99dabd186b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1988bf736f684438bd3773f8aa3ea81e854ae86c6a2a3f6161183613b99ba713.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rayquaza-EX",
+    "nationalPokedexNumbers": [
+      384
+    ],
+    "number": "85",
+    "rarity": "Rare Holo EX",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Ultra Road",
+        "text": "Once during your turn (before your attack), you may switch your Active Pokémon with 1 of your Benched Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "PLANETA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "230",
+        "name": "Sunsteel Strike",
+        "text": "Discard all Energy from this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": null,
+        "name": "Sol Burst-GX",
+        "text": "Search your deck for up to 5 Energy cards and attach them to your Pokémon in any way you like. Then, shuffle your deck. (You can't use more than 1 GX attack in a game.)"
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Cosmoem",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 250,
+    "id": "me55c-89",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/16ede9e87ad6ecf648418526e45eb3bcb82bf5195f122a0c3c7592eea438a21b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9e40588b92d739e4e6e8b0ae036f3c078358d3efa9b2ed9b068e43c5a314deda.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Solgaleo-GX",
+    "nationalPokedexNumbers": [
+      791
+    ],
+    "number": "89",
+    "rarity": "Rare Holo GX",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2",
+      "GX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Catastrophe",
+        "text": "As long as Gengar is your Active Pokémon, if any of your opponent's Pokémon would be Knocked Out, put that Pokémon in the Lost Zone instead of discarding. (Discard all cards attached to that Pokémon.)",
+        "type": "Poké-BODY"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Takashi Yamaguchi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "name": "Hurl into Darkness",
+        "text": "Look at your opponent's hand and choose a number of Pokémon you find there up to the number of Psychic Energy attached to Gengar. Put the Pokémon you chose in the Lost Zone."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": null,
+        "name": "Cursed Drop",
+        "text": "Put 4 damage counters on your opponent's Pokémon in any way you like."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Haunter",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 130,
+    "id": "me55c-94",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6f6b70ae534f4eee78c915abf4b7bdedb01b13896c34bcf8d599022a0964b080.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/83e7b2a2b4e6bc47dd282a38c9066ef1852aad40fa9aafd75731a1876766e6b8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Gengar",
+    "nationalPokedexNumbers": [
+      94
+    ],
+    "number": "94",
+    "rarity": "Rare Prime",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Colorless",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Noriko Takaya,                   \n                    \n                      Shinji Higuchi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Lost Crisis",
+        "text": "Choose 2 Energy attached to Darkrai & Cresselia LEGEND and put them in the Lost Zone. If any of your opponent's Pokémon would be Knocked Out by damage from this attack, put that Pokémon and all cards attached to it in the Lost Zone instead of discarding it."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": null,
+        "name": "Moon's Invite",
+        "text": "Move as many damage counters on your opponent's Pokémon as you like to any of your opponent's other Pokémon in any way you like."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 150,
+    "id": "me55c-99",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/60f8ff8c5530670476078d4cf0ba742ddd9487f51306a69476b56e5fc7afe02e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3fddf016b8c53cefeffbd77ef1cfdfdd59bf1631030796075b365df797704aef.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Darkrai & Cresselia LEGEND",
+    "nationalPokedexNumbers": [
+      488
+    ],
+    "number": "99",
+    "rarity": "LEGEND",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Put this card from your hand onto your Bench only with the other half of Darkrai & Cresselia LEGEND.",
+      "When this Pokémon has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "me55c",
+    "sources": [
+      {
+        "id": "cards/en/me55c.json",
+        "kind": "baseline",
+        "sha256": "3318bb2dcce76faf9f0e3a3accba6b2f1eafd9ce023bdbf854c578055b1d16e8",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "LEGEND"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness",
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      },
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  }
+]

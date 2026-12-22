@@ -1,0 +1,3422 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Ember",
+        "text": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Camerupt"
+    ],
+    "flavorText": "No matter how heavy the cargo, we can transport it to our destination with ease, thanks to Numel.",
+    "hp": 70,
+    "id": "dc1-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bc41a8ee78ba7d28e7db31eeb5d4bbf3a7b8e2bb558473d436473c7d90c88535.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/792996ae9b40979f534444f4b425597df5aebbf4a94c02a1c72fd3cc791e8d17.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Numel",
+    "nationalPokedexNumbers": [
+      322
+    ],
+    "number": "1",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Telekinesis",
+        "text": "This attack does 20 damage to 1 of your opponent's Pokémon. This attack's damage isn't affected by Weakness or Resistance."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Claydol"
+    ],
+    "flavorText": "They all cry out at once to let us know when they spot an enemy. It really helps out!",
+    "hp": 50,
+    "id": "dc1-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d1c243ae8f6b08462d1ddb1aa6952d997c2e0ada971d5c0c04ba1223643cf380.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4306139495d4e322a40b5f7a78dd68913f3cd26a8709ee40e88b1e15f9c84764.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Baltoy",
+    "nationalPokedexNumbers": [
+      343
+    ],
+    "number": "10",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Magma Switch",
+        "text": "Once during your turn (before your attack), you may move a basic Energy from 1 of your Pokémon to 1 of your Team Magma Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Power Beam",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Team Magma's Baltoy",
+    "evolvesTo": [],
+    "flavorText": "Claydol's beam can seize opponents and keep them from moving. Long-range attacks are its specialty!",
+    "hp": 90,
+    "id": "dc1-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f41cf73d0385b303e8e591a317a5f594c27e926ceaf0279b9a6f5fbb1c9bad94.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2f6904938ec80d16efa88e5fc9b7438cab5b9fbc2a604a2bb632dde2873c3f42.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Claydol",
+    "nationalPokedexNumbers": [
+      344
+    ],
+    "number": "11",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10",
+        "name": "Gnaw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Lairon"
+    ],
+    "flavorText": "Aron, which even devour metal, can eat and destroy enemy ships in an instant.",
+    "hp": 60,
+    "id": "dc1-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/be846666442f3f991186b34260c26c23f8ae3747a73e3facd72e490c4c230782.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/436a0c395abe4cc2e13e2c27ba8c2fd31f5d253c8afe4e68ce60714628603fb3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Aron",
+    "nationalPokedexNumbers": [
+      304
+    ],
+    "number": "12",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Gnaw",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Take Down",
+        "text": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Team Magma's Aron",
+    "evolvesTo": [
+      "Aggron"
+    ],
+    "flavorText": "When Lairon uses Take Down, the impact from its solid body is enough to destroy concrete!",
+    "hp": 90,
+    "id": "dc1-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d8c8a092b9c4a1a8a79afc7cf5a40da624c500cb2953d9fb489f1fcc9686d0b5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4ff0f58fa57b0c4f6d52e080332ef1669e87050c6884a30abe50274dc9e5b8ab.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Lairon",
+    "nationalPokedexNumbers": [
+      305
+    ],
+    "number": "13",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40×",
+        "name": "Rock Stomp",
+        "text": "Discard as many Fighting Energy attached to your Pokémon as you like. This attack does 40 damage times the amount of Fighting Energy you discarded."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Boulder Storm",
+        "text": "This attack does 20 damage to each of your opponent's Benched Pokémon that has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Team Magma's Lairon",
+    "evolvesTo": [],
+    "flavorText": "Aggron's metal horns can smash through any defenses, no matter how strong!",
+    "hp": 140,
+    "id": "dc1-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cfe4095fcc1ac5e06d8a486ceadf16be263f6d8c70d01be6f5e9f50660d46b15.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8a8a2489c492809b033186129eaa403dcaf7d99bb169f4ee3bd1d225b9799187.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Aggron",
+    "nationalPokedexNumbers": [
+      306
+    ],
+    "number": "14",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Power Saver",
+        "text": "If there are 4 or fewer Team Magma Pokémon in play, this Pokémon can't attack.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "nagimiso",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "name": "Magma Quake",
+        "text": "If your opponent's Active Pokémon already has any damage counters on it, this attack does 80 more damage."
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 190,
+    "id": "dc1-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/264e0ab08f370e69f4a49d95c0f8c56209c08e2088c2929b988c3828ed049295.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b382ec31c4737e22673075dcc56ebc30c5aa21218527d59a3302237190ad7e78.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Groudon-EX",
+    "nationalPokedexNumbers": [
+      383
+    ],
+    "number": "15",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Roar",
+        "text": "Your opponent switches his or her Active Pokémon with 1 of his or her Benched Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Bite",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Mightyena"
+    ],
+    "flavorText": "Poochyena can easily detect invading foes with its acute sense of smell. It's an excellent lookout!",
+    "hp": 60,
+    "id": "dc1-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f1825635009e501e115a6acec02b453b0e9543b8b6bde240ad109fe6ac0948b2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1e82c3410ba942a8ebc109db150816eb63d0ba699f3d6dc85fac8a14d2ef64cd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Poochyena",
+    "nationalPokedexNumbers": [
+      261
+    ],
+    "number": "16",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Infiltrate",
+        "text": "Your opponent reveals his or her hand."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Bite",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Mightyena"
+    ],
+    "flavorText": "Poochyena's nose can identify any scent. It's very useful for reconnaissance.",
+    "hp": 60,
+    "id": "dc1-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/76acc27ab9cacafa695451b2bec63031818089a8ec4a9fb663ea1591bf83c9fb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8ee5e125f0dd25817d9fd55bf36207640ca5f6c3ad5eb630477d38f0a07f9637.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Poochyena",
+    "nationalPokedexNumbers": [
+      261
+    ],
+    "number": "17",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Teampact",
+        "text": "Flip a coin for each Team Aqua Pokémon you have in play. This attack does 30 damage times the number of heads."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Crunch",
+        "text": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Team Aqua's Poochyena",
+    "evolvesTo": [],
+    "flavorText": "Thanks to Mightyena's outstanding leadership, it's very good at combination attacks that can leave a foe helpless.",
+    "hp": 100,
+    "id": "dc1-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9a2f48470c9dcd14bd7119af716ebb12f74d82aa00dc7e42742c2ca446016db0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a88507677169c5fb731d94a43e0398906950aa3ce2d234b4a3ddc72c45bb7e33.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Mightyena",
+    "nationalPokedexNumbers": [
+      262
+    ],
+    "number": "18",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hitoshi Ariga",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Bite",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Hostile Fang",
+        "text": "If your opponent's Active Pokémon is a Team Aqua Pokémon, this attack does 40 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Team Magma's Poochyena",
+    "evolvesTo": [],
+    "flavorText": "This Pokémon is loyal to its master. It will protect its partner to the end, no matter what.",
+    "hp": 100,
+    "id": "dc1-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4a25647bafa9326f59e0739b3ad6db1782a8f0c7bcd6135a5aadedb80994db45.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/901a8da460a40d274a4aca45b45e3626750d902ad5f7637baf5aeef643e6f18b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Mightyena",
+    "nationalPokedexNumbers": [
+      262
+    ],
+    "number": "19",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Burning Draft",
+        "text": "Once during your turn (before your attack), you may attach a Fighting or Fire Energy card from your discard pile to this Pokémon.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Flame Ball",
+        "text": "Move a basic Energy from this Pokémon to 1 of your Benched Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Team Magma's Numel",
+    "evolvesTo": [],
+    "flavorText": "Camerupt, with its strength against fire, played a big role in rescuing team members.",
+    "hp": 110,
+    "id": "dc1-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/412f593c6ef5dd901a0858541666108d57a7c239e053c711850a5d2d9b8eb84c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9a7f555d0155d8cfc3967b57637564a0671de741fd5e58a078aa518d7353a04e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Camerupt",
+    "nationalPokedexNumbers": [
+      323
+    ],
+    "number": "2",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sanosuke Sakuma",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "10×",
+        "name": "Fin Smack",
+        "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Sharpedo"
+    ],
+    "flavorText": "You can't keep up with its movements underwater, can you? If you get caught in this whirlpool, there'll be no escape.",
+    "hp": 50,
+    "id": "dc1-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e4202282517471a28415b7cc7c727db8eaa071d78b98ee110095d676f1638661.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/951dc355f1015d6fd2951d76f2ed5621e4f2def16b77d02c43f4ad499291bc75.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Carvanha",
+    "nationalPokedexNumbers": [
+      318
+    ],
+    "number": "20",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Aqua Search",
+        "text": "Once during your turn (before your attack), you may search your deck for a Team Aqua Pokémon, reveal it, and put it into your hand. Shuffle your deck afterward.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "kawayoo",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Sharp Fang",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Team Aqua's Carvanha",
+    "evolvesTo": [],
+    "flavorText": "It boasts fangs so powerful that they knock opponents out in one shot! Enemies that slip up will be taken down without fail!",
+    "hp": 90,
+    "id": "dc1-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b9fdf3875fb63cb3a423bb9c83577840508d72a69b3f72d094bb080e2784c942.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f2b2a68f4a53d1706a80e7a9c552e25a6c0cfc66eccfb63ac170b95f928e8204.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Sharpedo",
+    "nationalPokedexNumbers": [
+      319
+    ],
+    "number": "21",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Call for Family",
+        "text": "Search your deck for up to 2 Basic Team Magma Pokémon and put them onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Team Play",
+        "text": "This attack does 20 damage times the number of Team Magma Pokémon on your Bench."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Can you handle the formation attack of the fearless Zangoose?",
+    "hp": 90,
+    "id": "dc1-22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/374bc48e5c54f271850530105bdd25096636c9c33e5e0ee29c1e0d7f335085c2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a424bc7baf58027b2d5c7bd405c787e3c3b2ddd930cac099b89fd8ebb692bdb4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Zangoose",
+    "nationalPokedexNumbers": [
+      335
+    ],
+    "number": "22",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Toyste Beach",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Aqua Diffuser",
+        "text": "Your opponent's Active Pokémon is now Confused and Poisoned."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3625dc13b1146dc2758dacd6fc9814e64a8157e0de0015a7545068d702723949.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5e2577f74c74548c48cd8a0354e97fb99db9f1a2e7e5c47a9b48251f16ef72b7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Aqua Diffuser",
+    "nationalPokedexNumbers": [],
+    "number": "23",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached to it.",
+      "The Team Aqua Pokémon this card is attached to can also use the attack on this card. (You still need the necessary Energy to use this attack.)",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Toyste Beach",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "",
+        "name": "Magma Pointer",
+        "text": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2d80347879ced72083b7541a0fb59da8684de89d647d5523056ffc2f548a7587.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/12cc0a2a6b1b18f55d9046ee1172c2a39593023c915756acb99ef2da4a93d803.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magma Pointer",
+    "nationalPokedexNumbers": [],
+    "number": "24",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached to it.",
+      "The Team Magma Pokémon this card is attached to can also use the attack on this card. (You still need the necessary Energy to use this attack.)",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "GAME FREAK inc.",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/213c1c7923ec2c7b6c8777bd4a0b4cc8c4d92c97df7a3031b43e2da6b6353c67.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/41d0125f2c25d7bccff01884c7900806df2b60cfa79299c67e1efb3796d27339.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua Admin",
+    "nationalPokedexNumbers": [],
+    "number": "25",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach a basic Energy card from your discard pile to your Active Team Aqua Pokémon.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "GAME FREAK inc.",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-26",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c1938aa32d6a6f731e6a8b04ed80885d9f0650e119b0c2a46ebb623d3eba0049.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dd3fe39b8d95c7f12e233e56636107b85c0dad141ae1aad8052f940138436901.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua Grunt",
+    "nationalPokedexNumbers": [],
+    "number": "26",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard a card from your hand. (If you can't discard a card, you can't play this card.) Draw 3 cards. If you discarded a Team Aqua Pokémon, draw 1 more card.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Toyste Beach",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-27",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3034bba31ab92f41cac3e3e1fa1652a3b1d4c110296b4b851528c376728722fc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/69867b04d9f1f6a3c22a02eb11f417c46f4183ee33c9ad10996e8f044312b3f7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Great Ball",
+    "nationalPokedexNumbers": [],
+    "number": "27",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Search your deck for a Basic Team Aqua Pokémon and a basic Water Energy card, reveal them, and put them into your hand. Shuffle your deck afterward.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-28",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/de938dfca7475efc1f7f57924a1cc310957da1b78917ef6afc394c97993ba4e9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea1a6c38ef8a84719cdce4f03f7c1414755af712fe9b59e440d6bc74f536dcfe.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Secret Base",
+    "nationalPokedexNumbers": [],
+    "number": "28",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "The Retreat Cost of each Pokémon in play (except for Team Aqua Pokémon) is Colorless more.",
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "GAME FREAK inc.",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-29",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/06f6c0d0f37e9b54592b93dd3a97c7b0576893a2ec4b1818af3349739f8c3ca8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/70fc572e789979251a6d3bd75df3476b8fe55eeaeda73a314afd9f5c7706c565.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma Admin",
+    "nationalPokedexNumbers": [],
+    "number": "29",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Put up to 3 Team Magma Pokémon from your discard pile into your hand.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sanosuke Sakuma",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Water Gun",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Sealeo"
+    ],
+    "flavorText": "Spheal's Water Gun can put out any fire. Flames used by opponents have no effect!",
+    "hp": 60,
+    "id": "dc1-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/921db4df77666aea7c23bd99612c02156c7c5c58851e81f20eee1eac88b1bfe2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8925f86681d55c6c599d94441663ffc021bbd70659fe6af84ec37aed71e1fcdb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Spheal",
+    "nationalPokedexNumbers": [
+      363
+    ],
+    "number": "3",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "GAME FREAK inc.",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-30",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/50a73c225b19bbee2eebbe5c57491d978347ad430dab2b57983f0c5269a075a3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/88af76108264421e780d411b802906ac0aa3596cdd5761a9b8e384716dba0f10.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma Grunt",
+    "nationalPokedexNumbers": [],
+    "number": "30",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Discard a card from your hand. (If you can't discard a card, you can't play this card.) Draw 3 cards. If you discarded a Team Magma Pokémon, draw 1 more card.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Toyste Beach",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-31",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4face9169c90148afcb6f89c90f7f22fc6a604f0405f5343cb4003af1db9e7e6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5a549218e61097f2fe4feb8c569137ef151404d8d68a3ee5faacd77b725c4096.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Great Ball",
+    "nationalPokedexNumbers": [],
+    "number": "31",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Search your deck for a Basic Team Magma Pokémon and a basic Fighting Energy card, reveal them, and put them into your hand. Shuffle your deck afterward.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-32",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5d35b6a1d3d9c8f454eb2b0f5c295055db0642b04bb7245e426aaa0ee79dee70.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/100436c43d8283c508e2a40f57d58fe273aef83561f74a27075b18579125a3ea.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Magma's Secret Base",
+    "nationalPokedexNumbers": [],
+    "number": "32",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Whenever any player puts a Basic Pokémon (except for Team Magma Pokémon) from his or her hand onto his or her Bench, put 2 damage counters on that Pokémon.",
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-33",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4625b4d66da7aabee1c24235f7a165e0e70b600b6bb8edb0c8e9a2f6a7febfce.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f46341f77ff6bc006111af473ba0a7be1577d63d0e76f3a458efb7617266ae34.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Double Aqua Energy",
+    "nationalPokedexNumbers": [],
+    "number": "33",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "This card can only be attached to Team Aqua Pokémon. Discard this card at the end of the turn you attached it.",
+      "This card provides WaterWater Energy only while it is attached to a Team Aqua Pokémon.",
+      "(If this card is attached to anything other than a Team Aqua Pokémon, discard this card.)"
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Special"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dc1-34",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9a897c2501395af6d1827e133e982f3b6078fce3acfdd557e45d5d00e0f7ec4c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1cbbae1ac4a30c187686566839a84e1525360e9addeefc558246b367c8018e34.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Double Magma Energy",
+    "nationalPokedexNumbers": [],
+    "number": "34",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "This card can only be attached to Team Magma Pokémon. Discard this card at the end of the turn you attached it.",
+      "This card provides FightingFighting Energy only while it is attached to a Team Magma Pokémon.",
+      "(If this card is attached to anything other than a Team Magma Pokémon, discard this card.)"
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Special"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Splatter",
+        "text": "This attack does 20 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Hail Storm",
+        "text": "If your opponent's Active Pokémon is a Team Magma Pokémon, this attack does 60 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Team Aqua's Spheal",
+    "evolvesTo": [
+      "Walrein"
+    ],
+    "flavorText": "It provides support by making paths of ice. It can win any battle as long as it's on ice.",
+    "hp": 90,
+    "id": "dc1-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e6afa60be858f930982b7af0818242913d0f07b216d4ff053dd70007721d49b1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7a131b5c7620c38d4c12d74582a2e5fcdb03d532934dc67acf0bee90b13d2e75.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Sealeo",
+    "nationalPokedexNumbers": [
+      364
+    ],
+    "number": "4",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hitoshi Ariga",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Power Blow",
+        "text": "This attack does 30 damage times the amount of Energy attached to this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Dual Blizzard",
+        "text": "Discard 2 Water Energy attached to this Pokémon. This attack does 80 damage to 2 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Team Aqua's Sealeo",
+    "evolvesTo": [],
+    "flavorText": "It's good at attacks that freeze opponents with a powerful cold snap. Then, it pulverizes a frozen foe with its sharp tusks!",
+    "hp": 140,
+    "id": "dc1-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c4bd1b719b071f11d62ff5fb0236bdd0a884ec3b3996043aef809a8f6bfe3169.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8aef9b82f7bee95fdeb5922a8b477b90aaeca78facc054ff2baa7d0f43b67d21.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Walrein",
+    "nationalPokedexNumbers": [
+      365
+    ],
+    "number": "5",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Power Saver",
+        "text": "If there are 4 or fewer Team Aqua Pokémon in play, this Pokémon can't attack.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "nagimiso",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "name": "Aqua Impact",
+        "text": "This attack does 20 more damage for each Colorless in your opponent's Active Pokémon's Retreat Cost."
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 190,
+    "id": "dc1-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/08a2777a5aec03b1d74ddc36fef66ab97960b7d7e533f7eeb36eae70cfb8716c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eba4bd5e5946c3251c56b307c3d631639bcfa31c52b8c9d0b2b0c8ef0de9fb32.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Kyogre-EX",
+    "nationalPokedexNumbers": [
+      382
+    ],
+    "number": "6",
+    "rarity": "Rare Ultra",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "Pokémon-EX rule: When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards."
+    ],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic",
+      "EX"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kawayoo",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Mud-Slap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Muk"
+    ],
+    "flavorText": "Its flexible body, which allows it to squeeze into any cracks, comes in handy when invading enemy hideouts.",
+    "hp": 70,
+    "id": "dc1-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/622d6493bbb3eaff393a5db8a605f226d14e32e552457ba628d957ed959fad0b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2a6c028a04941fbb837267e74e95a9e3e5ac17ab2e3dccd2c6f807a3566d8add.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Grimer",
+    "nationalPokedexNumbers": [
+      88
+    ],
+    "number": "7",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Sludge Festival",
+        "text": "The Retreat Cost of each Pokémon in play (except for Team Aqua Pokémon) is Colorless more.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Pester",
+        "text": "If your opponent's Active Pokémon is affected by a Special Condition, this attack does 60 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Team Aqua's Grimer",
+    "evolvesTo": [],
+    "flavorText": "It immobilizes its opponents by wrapping them in its huge, poisonous body. It'll smoosh you, too!",
+    "hp": 110,
+    "id": "dc1-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a5c7b61a5003399f1ab11d020027b9ad11e8a2dddf99b1371fa6e73238321544.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/41673a0f291c61651cd5689a24b43159b88c62408dcbf8e6a1d5d8c61106e935.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Muk",
+    "nationalPokedexNumbers": [
+      89
+    ],
+    "number": "8",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Venomous Fang",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Poisoned."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Venom Tail",
+        "text": "If your opponent's Active Pokémon is affected by a Special Condition, discard an Energy attached to that Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Seviper's tail is a sharp blade. It can even poison you!",
+    "hp": 90,
+    "id": "dc1-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bd4b15d2bd90e3cd973eb20db3cf2bf35c55889af62083265c41ccd31073d534.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e72cba723e94e4a72c8dbab201ab70cf7e78544093a82649a0122e4a4bc4998c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dc1.json",
+          "kind": "baseline",
+          "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Team Aqua's Seviper",
+    "nationalPokedexNumbers": [
+      336
+    ],
+    "number": "9",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dc1",
+    "sources": [
+      {
+        "id": "cards/en/dc1.json",
+        "kind": "baseline",
+        "sha256": "3586804090398edc4d46797f4d5abcad8752631fb4190447f50db1233448b005",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  }
+]
