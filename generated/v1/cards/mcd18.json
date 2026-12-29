@@ -1,0 +1,1321 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MAHOU",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Take Down",
+        "text": "This Pokémon does 20 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Arcanine"
+    ],
+    "flavorText": "It's both clever and loyal, but if a stranger tries to invade its territory, it barks threateningly.",
+    "hp": 80,
+    "id": "mcd18-1",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/1_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Growlithe",
+    "nationalPokedexNumbers": [
+      58
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Bind Wound",
+        "text": "Flip a coin. If heads, heal 30 damage from 1 of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Hammer In",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Blissey"
+    ],
+    "flavorText": "The eggs laid by Chansey are rich in nutrients and a favorite food of many Pokémon.",
+    "hp": 110,
+    "id": "mcd18-10",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/10_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/10.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chansey",
+    "nationalPokedexNumbers": [
+      113
+    ],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Energy Evolution",
+        "text": "When you attach a basic Energy card from your hand to this Pokémon during your turn, you may search your deck for a card that evolves from this Pokémon that is the same type as that Energy card and put it onto this Pokémon to evolve it. Then, shuffle your deck.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shibuzoh.",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Quick Draw",
+        "text": "Flip a coin. If heads, draw a card."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Sylveon",
+      "Espeon",
+      "Umbreon",
+      "Leafeon",
+      "Glaceon"
+    ],
+    "flavorText": "Possessing an unbalanced and unstable genetic makeup, it conceals many possible evolutions.",
+    "hp": 60,
+    "id": "mcd18-11",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/11_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/11.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Eevee",
+    "nationalPokedexNumbers": [
+      133
+    ],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Code Check",
+        "text": "Look at 1 of your opponent's face-down Prize cards."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Beam",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Porygon2"
+    ],
+    "flavorText": "Roughly 20 years ago, it was artificially created, utilizing the latest technology of the time.",
+    "hp": 60,
+    "id": "mcd18-12",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/12_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/12.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Porygon",
+    "nationalPokedexNumbers": [
+      137
+    ],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shibuzoh.",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Confusion Wave",
+        "text": "Both Active Pokémon are now Confused."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Golduck"
+    ],
+    "flavorText": "As a result of headaches so fierce they cause it to cry, it sometimes uses psychokinesis without meaning to.",
+    "hp": 70,
+    "id": "mcd18-2",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/2_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Psyduck",
+    "nationalPokedexNumbers": [
+      54
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Saya Tsuruta",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Water Arrow",
+        "text": "This attack does 10 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Seadra"
+    ],
+    "flavorText": "Known to shoot down flying bugs with precision blasts of ink from the surface of the water.",
+    "hp": 60,
+    "id": "mcd18-3",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/3_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Horsea",
+    "nationalPokedexNumbers": [
+      116
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shibuzoh.",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Pika Draw",
+        "text": "Draw a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Quick Attack",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "A plan was recently announced to gather many Pikachu and make an electric power plant.",
+    "hp": 60,
+    "id": "mcd18-4",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/4_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mina Nakai",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Headbutt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Whimsy Tackle",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Slowbro",
+      "Slowking"
+    ],
+    "flavorText": "Its long tail often breaks off. It doesn't really feel any pain, though, and the tail grows back, so Slowpoke isn't particularly bothered.",
+    "hp": 70,
+    "id": "mcd18-5",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/5_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Slowpoke",
+    "nationalPokedexNumbers": [
+      79
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Dynamic Chop",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Machoke"
+    ],
+    "flavorText": "It loves working out. As it gazes at its muscles, which continue to swell day by day, it becomes more and more dedicated to its training.",
+    "hp": 60,
+    "id": "mcd18-6",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/6_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Machop",
+    "nationalPokedexNumbers": [
+      66
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Leer",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Headbutt",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Marowak"
+    ],
+    "flavorText": "When it thinks of its deceased mother, it weeps loudly. Mandibuzz that hear its cries will attack it from the air.",
+    "hp": 70,
+    "id": "mcd18-7",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/7_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cubone",
+    "nationalPokedexNumbers": [
+      104
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MAHOU",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Searching Magnet",
+        "text": "Search your deck for up to 3 Metal Energy cards, reveal them, and put them into your hand. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Magneton"
+    ],
+    "flavorText": "It sends out electromagnetic waves, which let it float through the air. Touching it while it's eating electricity will give you a full-body shock.",
+    "hp": 60,
+    "id": "mcd18-8",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/8_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magnemite",
+    "nationalPokedexNumbers": [
+      81
+    ],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Signs of Evolution",
+        "text": "Search your deck for a Dratini, a Dragonair, and a Dragonite, reveal them, and put them into your hand. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Tail Smack",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Dragonair"
+    ],
+    "flavorText": "After a 10-hour struggle, a fisherman was able to pull one up and confirm its existence.",
+    "hp": 60,
+    "id": "mcd18-9",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd18/9_hires.png",
+      "small": "https://images.pokemontcg.io/mcd18/9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd18.json",
+          "kind": "baseline",
+          "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dratini",
+    "nationalPokedexNumbers": [
+      147
+    ],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd18",
+    "sources": [
+      {
+        "id": "cards/en/mcd18.json",
+        "kind": "baseline",
+        "sha256": "fdd410f0894ae320fe39b79082ba3aac8095e241eabcca51d4f46b3455a98608",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fairy",
+        "value": "×2"
+      }
+    ]
+  }
+]

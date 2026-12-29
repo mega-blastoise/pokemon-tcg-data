@@ -1,0 +1,1601 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Collect",
+        "text": "Draw a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Ledian"
+    ],
+    "flavorText": "These very cowardly Pokémon join together and use Reflect to protect their nest.",
+    "hp": 60,
+    "id": "mcd22-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c8970fc7f860d831b16a29dd094bf0e2dae14e7ea6dd515e83a72414ab6abbc3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/92ca4ff7b0d7470dedb334486f1bc1875a0943e99f4127165fa981d2350bd199.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ledyba",
+    "nationalPokedexNumbers": [
+      165
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Levitate",
+        "text": "If this Pokémon has any Energy attached, it has no Retreat Cost.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "sowsow",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Tiny Charge",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Eelektrik"
+    ],
+    "flavorText": "One alone can emit only trickle of electricity, so a group of them gathers to unleash a powerful electric shock.",
+    "hp": 40,
+    "id": "mcd22-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/32a1d01b64f7958b62569b550b082ca9a546cf9e4410342a22b2f52ace4ac4ea.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/00972b1bc2037b54377588fa3db5e941787b1546dc695a80d6e79214eff8414d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tynamo",
+    "nationalPokedexNumbers": [
+      602
+    ],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yukiko Baba",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Flap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Ribombee"
+    ],
+    "flavorText": "An opponent's aura can tell Cutiefly what that opponent's next move will be. Then Cutiefly can glide around the attack and strike back.",
+    "hp": 30,
+    "id": "mcd22-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a158929dd87ee282b40baf621d87d6951fbc55f39d3f4b40afd28802cd8ad0c2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/456901840ae624189278784e831aebf90b17f63b35c01866520154ab0ec65fbb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Cutiefly",
+    "nationalPokedexNumbers": [
+      742
+    ],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shigenori Negishi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Split Spiral Punch",
+        "text": "Your opponent's Active Pokémon is now Confused."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "130",
+        "name": "Strength",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Stufful",
+    "evolvesTo": [],
+    "flavorText": "The moves it uses to take down its prey would make a martial artist jealous. It tucks subdued prey under its arms to carry them to its nest.",
+    "hp": 130,
+    "id": "mcd22-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f3ccdf6adb064883c3f6f00ac3a786ee90df6287efbe8518b758d65bf7efe256.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8cf0ae0da405622dafad95700c8c2391e1f16679e666030c9c1ecda8709b961c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bewear",
+    "nationalPokedexNumbers": [
+      760
+    ],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "HYOGONOSUKE",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Knocking Hammer",
+        "text": "Discard the top card of your opponent's deck."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Darkness",
+          "Darkness",
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "150",
+        "name": "Shakedown",
+        "text": "Discard a random card from your opponent's hand."
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Pancham",
+    "evolvesTo": [],
+    "flavorText": "Using its leaf, Pangoro can predict the moves of its opponents. It strikes with punches that can turn a dump truck into scrap with just one hit.",
+    "hp": 140,
+    "id": "mcd22-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8e31c9459947c753d58299719a6e8202c7d42e110472eac135742891a60e05b3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/78da4dcac55d8f31f08447af8192428086225fe58c4a74d13bf61ce7e46a4454.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pangoro",
+    "nationalPokedexNumbers": [
+      675
+    ],
+    "number": "13",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Tomokazu Komiya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Corkscrew Punch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Fighting"
+        ],
+        "damage": "70+",
+        "name": "Berserk",
+        "text": "If your Benched Pokémon have any damage counters on them, this attack does 90 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Drampa is a kind and friendly Pokémon—up until it's angered. When that happens, it stirs up a gale and flattens everything around.",
+    "hp": 120,
+    "id": "mcd22-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3fcd8251f7f7e1e8ce7889b6d35cbf79f19881b17c7165fbe9c96488b7735ec7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8871e90e8a0db97f9ca0be26b5bb9a80a7d1c5cc3e8b15dbab5a7f0a972ae75.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Drampa",
+    "nationalPokedexNumbers": [
+      780
+    ],
+    "number": "14",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "name": "Live Painting",
+        "text": "Reveal any number of basic Energy cards from your hand. This attack does 30 more damage for each type of basic Energy you revealed in this way."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It draws symbols with the fluid that oozes from the tip of its tail. Depending on the symbol, Smeargle fanatics will pay big money for them.",
+    "hp": 80,
+    "id": "mcd22-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/33ace45a3d78ff60ed8b6863ab934c7a8428319386d6e1d059a858acb3498cad.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a23e850d379543254143ab6ff634cb12929547234d6a1ee9ff90dcea1c23bef2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Smeargle",
+    "nationalPokedexNumbers": [
+      235
+    ],
+    "number": "15",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Sky Circus",
+        "text": "If you played Bird Keeper from your hand during this turn, ignore all Energy in this Pokémon's attack costs.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "HYOGONOSUKE",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Wind Shard",
+        "text": "This attack does 60 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Dartrix"
+    ],
+    "flavorText": "At a distance, it launches its sharp feathers while flying about. If the enemy gets too close, Rowlet switches tactics and delivers vicious kicks.",
+    "hp": 50,
+    "id": "mcd22-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ca4b318d767d788da3d900becff544505e79c67f713b37e7b666d017c37e068e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f5d62e714cac6e8ac35b5c323de4e86d564e5e598b4d9928b5e699d1e66a0703.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rowlet",
+    "nationalPokedexNumbers": [
+      722
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": "D",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mizue",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Blot",
+        "text": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Eldegoss"
+    ],
+    "flavorText": "It whirls around in the wind while singing a joyous song. This delightful display has charmed many into raising this Pokémon.",
+    "hp": 50,
+    "id": "mcd22-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/453cc6e55d62180a33853a38ccc207249b4352041f8e25cb59e9afaec2a58d2f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4f43055ac7c0b7eb47d01d831c2a3dfd866527291e23cec06a4f5d599dce096b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Gossifleur",
+    "nationalPokedexNumbers": [
+      829
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Narumi Sato",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Warm Up",
+        "text": "Search your deck for a Fire Energy card and attach it to 1 of your Pokémon. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Combustion",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Arcanine"
+    ],
+    "flavorText": "Extremely loyal, it will fearlessly bark at any opponent to protect its own Trainer from harm.",
+    "hp": 80,
+    "id": "mcd22-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/61617857125b681db087bd5b0c716616fe21db841d4f265da698978b768051ca.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/243ca409941c613e7d53c9c6d7b1287f7f93d70b922f49972ce9af2423d771bf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Growlithe",
+    "nationalPokedexNumbers": [
+      58
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Teeziro",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Victory Dive",
+        "text": "You may search your deck for up to 2 cards and put them into your hand. Then, shuffle your deck."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When it shares the infinite energy it creates, that being's entire body will be overflowing with power.",
+    "hp": 60,
+    "id": "mcd22-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6864e6da2b2ef813bba074750a4994de3541ba831860f5a8e04ed672c94a01a4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4717ebfb977b74832759174f85dc4bb44c99b6358687ccf5837789eb850f2974.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Victini",
+    "nationalPokedexNumbers": [
+      494
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsushi Furusawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Wintry Call",
+        "text": "Search your deck for up to 2 Melony cards, reveal them, and put them into your hand. Then, shuffle your deck."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Icy Wind",
+        "text": "Your opponent's Active Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Crossing icy seas is no issue for this cold-resistant Pokémon. Its smooth skin is a little cool to the touch.",
+    "hp": 110,
+    "id": "mcd22-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b68aa83573421385b439228599cb1d6fd4f334d044b7d3bc461cce24fb0a4854.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9cdb3187fa6508c3c60e5ce700000d41906f112fd7ae659f25db28a68404b70a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lapras",
+    "nationalPokedexNumbers": [
+      131
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "chibi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "",
+        "name": "Energize",
+        "text": "Attach a Lightning Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Electro Ball",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "When Pikachu meet, they'll touch their tails together and exchange electricity through them as a form of greeting.",
+    "hp": 60,
+    "id": "mcd22-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2bff9136c6c7e0f60ea4b84bcdd9db0617a3335e8797720c18cf4f30b41cc94b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a6018ff3335d91abf27bd3ced1f4518061ecb7980a110effa7136754c4b36002.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sowsow",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Electro Ball",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Lanturn"
+    ],
+    "flavorText": "On the dark ocean floor, its only means of communication is its constantly flashing lights.",
+    "hp": 70,
+    "id": "mcd22-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9e07a7f13cab9c1a820a81c37046c50ad7ecf250615ed8a4d8b7551ff237ba70.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/305c568ec04c6cfb33c53093239639ece658810fe81bb805fa2478de41e1298c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chinchou",
+    "nationalPokedexNumbers": [
+      170
+    ],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Electro Ball",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Mareep",
+    "evolvesTo": [
+      "Ampharos"
+    ],
+    "flavorText": "It stores electricity in its fluffy fleece. If it stores up too much, it will start to go bald in those patches.",
+    "hp": 100,
+    "id": "mcd22-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e2179bb7fc5671f9fc4b6044aa4e5fe90db0e0c3b0de5e9d07a4c52d11270472.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/32f091bd4165baa8a1d21ddcd875740f82b263ef1ef41e5fca6520caa00e9c3f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd22.json",
+          "kind": "baseline",
+          "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Flaaffy",
+    "nationalPokedexNumbers": [
+      180
+    ],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": "E",
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd22",
+    "sources": [
+      {
+        "id": "cards/en/mcd22.json",
+        "kind": "baseline",
+        "sha256": "98ab061f562c843e9d419231494df09ef3df1ecb7e8b7340f01c3dd81e6fdf17",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  }
+]

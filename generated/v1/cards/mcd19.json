@@ -1,0 +1,1266 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sekio",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "20",
+        "name": "Surprise Attack",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Metapod"
+    ],
+    "flavorText": "When attacked by bird Pokémon, it resists by releasing a terrifically strong odor from its antennae, but it often becomes their prey.",
+    "hp": 50,
+    "id": "mcd19-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5d2725bdfe6b21e26797c87653c53621824ef709d868041ea956ba52495b6fb8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ec96c20a39abbcec87971e19233814beb2d8e4f3a4b93110222a8c3cb24b80fc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Caterpie",
+    "nationalPokedexNumbers": [
+      10
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 0,
+        "cost": [],
+        "damage": "10+",
+        "name": "Spoil the Fun",
+        "text": "If you go second, this attack does 60 more damage during your first turn."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Persian"
+    ],
+    "flavorText": "When its delicate pride is wounded, or when the gold coin on its forehead is dirtied, it flies into a hysterical rage.",
+    "hp": 60,
+    "id": "mcd19-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b1e70e4c6da6cb4e29e7b4eb4e5f8b2ed9613aed6c05446a79bbeb9875dee2e2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4eed963d67dc3a6ed75bcfeaf2d6449b6627e25749b4d0285dcc21a5837a2374.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Alolan Meowth",
+    "nationalPokedexNumbers": [
+      52
+    ],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Megumi Mizutani",
+    "attacks": [
+      {
+        "convertedEnergyCost": 0,
+        "cost": [],
+        "damage": "30",
+        "name": "Gold Rush",
+        "text": "Discard any number of Metal Energy cards from your hand. This attack does 30 damage for each card you discarded in this way."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Alolan Diglett",
+    "evolvesTo": [],
+    "flavorText": "This Pokémon are cherished in the Alola region, where they are thought to be feminine deities of the land incarnate.",
+    "hp": 60,
+    "id": "mcd19-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/966f900671635fca1412086ccdd1a0e7dd3b643bd4b8e4e7e8d94f041cd1a8e6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/34c0bd292175d7492788c64052e2e2a9e37505c29e0f690e6fa4b284a282b5ef.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Alolan Dugtrio",
+    "nationalPokedexNumbers": [
+      51
+    ],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Gnaw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Sylveon",
+      "Espeon",
+      "Umbreon",
+      "Leafeon",
+      "Glaceon"
+    ],
+    "flavorText": "Current studies show it can evolve into an incredible eight different species of Pokémon.",
+    "hp": 60,
+    "id": "mcd19-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/994a96979d7aa9bdb965b272f708b0b0b39c93c32efcc26424034876ea326df2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a7c81395fd5fa8c1487b1168ce98b097200e60922739b67d1b2e1957231b4412.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Eevee",
+    "nationalPokedexNumbers": [
+      133
+    ],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Satoshi Shirai",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "20+",
+        "name": "Tropical Shake",
+        "text": "This attack does 20 more damage for each type of basic Energy card in your discard pile. You can't add more than 100 damage in this way."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Exeggcute",
+    "evolvesTo": [],
+    "flavorText": "As it grew taller and taller, it outgrew its reliance on psychic powers, while within it awakened the power of the sleeping dragon.",
+    "hp": 160,
+    "id": "mcd19-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/343e5134827903aed9b55f0ea6c88c6548c8d46dcca28e53a2bb6d20e75100c7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2e3433a97c37b985a22febd73514c938be10c5e2e6f339ef8c0e3765893dd5fd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Alolan Exeggutor",
+    "nationalPokedexNumbers": [
+      103
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yumi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "",
+        "name": "Controlled Burn",
+        "text": "Discard the top card of your opponent's deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Flamethrower",
+        "text": "Discard an Energy from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Magmortar"
+    ],
+    "flavorText": "When angered, it spouts brilliant fire from all over its body. It doesn't calm down until its opponent has burned to ash.",
+    "hp": 80,
+    "id": "mcd19-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d016818cdcd83405606605a67824a5414e8b26db0630fef16a486852adfcaa33.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/115ce09a4e4ae88c229b99cd7505a78df73843510ad691fce5c406e32598d8c0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magmar",
+    "nationalPokedexNumbers": [
+      126
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 0,
+        "cost": [],
+        "damage": "10",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Sandslash"
+    ],
+    "flavorText": "An ancient tradition of Alolan festivals, still carried on to this day, is a competition to slide Sandshrew across ice as far as one can.",
+    "hp": 60,
+    "id": "mcd19-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4b9d74e358b80d591bb64b3b6e493658eb7df1282f0ea402f994b62de64a9f52.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b2dc27ad564ae44a9ed74445b4c18bae5d298b4f0cd3a5a9ae024492326b6762.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Alolan Sandshrew",
+    "nationalPokedexNumbers": [
+      27
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Saya Tsuruta",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "20",
+        "name": "Aqua Bullet",
+        "text": "This attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70+",
+        "name": "Hydro Pump",
+        "text": "This attack does 10 more damage times the amount of Water Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "These Pokémon were once near extinction due to poaching. Following protective regulations, there is now an overabundance of them.",
+    "hp": 120,
+    "id": "mcd19-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1ec58a713f0a092c88376a15956e8c56cecd1a6b38d617fcf77339357d60cdb9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a52013652a29a7ecd50c75eee21f7f836bb8b0593d44b92567b3d56be5db7dbe.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lapras",
+    "nationalPokedexNumbers": [
+      131
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Iron Tail",
+        "text": "Flip a coin until you get tails. This attack does 20 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "A plan was recently announced to gather many Pikachu and make an electric power plant.",
+    "hp": 60,
+    "id": "mcd19-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c93d4e42e262e6137fc21d2756c28c216359a46f42e6e54df5e5c6e6a7af4787.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/439b4826922225e8a018dd121928140e77075d67ae5ced6598329cc2c7d1eb1d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shibuzoh.",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Ominous Eyes",
+        "text": "Put 1 damage counter on 1 of your opponent's Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Haunter"
+    ],
+    "flavorText": "Should a strange light be seen flickering in an abandoned building, Gastly is lurking there.",
+    "hp": 50,
+    "id": "mcd19-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8f8a77750b5506cc5af59ee9ca37ac92011ef5a5e319e6b4a1168c5d3153fa7a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a1e6f0b3a9f810fcbc500a51dfbb4c3197c26986d34f03c1727049f4c9168988.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Gastly",
+    "nationalPokedexNumbers": [
+      92
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Darkness",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Miki Tanaka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "10",
+        "name": "Three-Step Strike",
+        "text": "Flip 3 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Primeape"
+    ],
+    "flavorText": "It can spontaneously become enraged. Everyone near it clears out as it rampages, and the resulting loneliness makes it angrier still.",
+    "hp": 60,
+    "id": "mcd19-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/18198c461da1bc7d1116f9e776197feb9291164ce272ff1f84afabdc24715f11.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d26edfaf6d9ce0e0f193eba19a713643332bbfa1357277a56c32688f9b003d7a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mankey",
+    "nationalPokedexNumbers": [
+      56
+    ],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Screech",
+        "text": "During your next turn, the Defending Pokémon takes 20 more damage from attacks (after applying Weakness and Resistance)."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "10+",
+        "name": "Rage",
+        "text": "This attack does 10 more damage for each damage counter on this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Steelix"
+    ],
+    "flavorText": "It usually lives underground. It searches for food while boring its way through the ground at 50 miles per hour.",
+    "hp": 100,
+    "id": "mcd19-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/40da1e03398a08fffcca885dce06bb143cc9a2e4278ef4a44e1e53f3c491bb30.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/db7871c1f510a92a62652a382f93a8b902a679291a84305824285ffc26027261.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd19.json",
+          "kind": "baseline",
+          "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Onix",
+    "nationalPokedexNumbers": [
+      95
+    ],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd19",
+    "sources": [
+      {
+        "id": "cards/en/mcd19.json",
+        "kind": "baseline",
+        "sha256": "05f67eb00b21e32c50886589000482620918688bd9c46db450703d90a16b1dd4",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  }
+]

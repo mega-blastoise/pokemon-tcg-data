@@ -1,0 +1,4113 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "String Shot",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Kakuna"
+    ],
+    "flavorText": "Often found in forests and grasslands. It has a sharp, toxic barb of around two inches on top of its head.",
+    "hp": 40,
+    "id": "xy0-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e08ee7f499807b5ef651245452c546e8f0cef7577c24792239f8aeeae9acaee4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6990138a8cb5e4a2c7f877716bf406e29adabc9dd6cf1ccddd5dc9ff75fdd396.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Weedle",
+    "nationalPokedexNumbers": [
+      13
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Will-O-Wisp",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "120",
+        "name": "Fire Blast",
+        "text": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Braixen",
+    "evolvesTo": [],
+    "flavorText": "It gazes into the flame at the tip of its branch to achieve a focused state, which allows it to see into the future.",
+    "hp": 140,
+    "id": "xy0-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b93410c8a8695e0f78426b2a95e2bbf40341ff308a7f051cc2ef7d1af7760f59.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/22cbd274a4c8cdd1fa64a6a6deda7d196593329b3e6c298246a2a21d40d2e28a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Delphox",
+    "nationalPokedexNumbers": [
+      655
+    ],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Collect",
+        "text": "Draw a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Simipour"
+    ],
+    "flavorText": "The water stored inside the tuft on its head is full of nutrients. It waters plants with it using its tail.",
+    "hp": 70,
+    "id": "xy0-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9c964c5eadf61792270528866cf96a2499102ba51d88b32e842f3641e06d8f41.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/772df2f06a3917a21cdcbaeec5b879908c523f6740c3df9bf29279078222cdb9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Panpour",
+    "nationalPokedexNumbers": [
+      515
+    ],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Water Drip",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Frogadier"
+    ],
+    "flavorText": "It secretes flexible bubbles from its chest and back. The bubbles reduce the damage it would otherwise take when attacked.",
+    "hp": 60,
+    "id": "xy0-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7ffd33e4e76bc932f74855da9bedd1483a936b6455942f4c8c920c4c25fbe335.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/254a75581e263215f9336068be6f40950283e7616926b3e173015518b1ff1791.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Froakie",
+    "nationalPokedexNumbers": [
+      656
+    ],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "20",
+        "name": "Water Drip",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Aqua Wave",
+        "text": "Flip 2 coins. This attack does 20 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Froakie",
+    "evolvesTo": [
+      "Greninja"
+    ],
+    "flavorText": "It can throw bubble-covered pebbles with precise control, hitting empty cans up to a hundred feet away.",
+    "hp": 80,
+    "id": "xy0-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9da6632e299c5deae49d5de5b7fac51026f7d8472063520f4db8593a1fa61e95.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4b00acb75a8f2aefa88502b330a80636d4b6c4cd5720787f2a50e10f120e2387.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Frogadier",
+    "nationalPokedexNumbers": [
+      657
+    ],
+    "number": "13",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "40",
+        "name": "Mat Block",
+        "text": "Flip a coin. If heads, discard an Energy attached to your opponent's Active Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "Aqua Edge",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Frogadier",
+    "evolvesTo": [],
+    "flavorText": "It creates throwing stars out of compressed water. When it spins them and throws them at high speed, these stars can split metal in two.",
+    "hp": 140,
+    "id": "xy0-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f7f2042e623a241bf486cbd9c9a3de31f73932cdd71d36716fb87036d9c86752.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9be7103f0aaec95d27437893fa8faea4467fa1d0ee45260b3870dc5bf402e68e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Greninja",
+    "nationalPokedexNumbers": [
+      658
+    ],
+    "number": "14",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Water Gun",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Clawitzer"
+    ],
+    "flavorText": "They knock down flying prey by firing compressed water from their massive claws like shooting a pistol.",
+    "hp": 70,
+    "id": "xy0-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/48dbb33473688c89422fab5e4deee7361d9a91a48c177f016299636851cfc1c8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0c747770a960fddfcbd17775a0d389da3a9065b609df348ee77affe8e55c6dbb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Clauncher",
+    "nationalPokedexNumbers": [
+      692
+    ],
+    "number": "15",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mizue",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Bite",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Mightyena"
+    ],
+    "flavorText": "A Pokémon with a persistent nature, it chases its chosen prey until the prey becomes exhausted.",
+    "hp": 60,
+    "id": "xy0-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6ef028eccea22ba384da1c2528a496c90b48688a31e97f86b995ce441c24aa9b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8f86070c251425baaf133964ea82fb0595762f5fb2b8b85869281b27132441a4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Poochyena",
+    "nationalPokedexNumbers": [
+      261
+    ],
+    "number": "16",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Hard Bite",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Poochyena",
+    "evolvesTo": [],
+    "flavorText": "It will always obey the commands of a skilled Trainer. Its behavior arises from its living in packs in ancient times.",
+    "hp": 90,
+    "id": "xy0-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c68dc1db5be4e7d110a6d85f2de66ed65e0a073c5954978171c68d739344b7a7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9b50b9c860fc0f4725645fc598fc8d672dfd67923d5410c4492d31760cac8bc3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mightyena",
+    "nationalPokedexNumbers": [
+      262
+    ],
+    "number": "17",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "10",
+        "name": "Peck",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Malamar"
+    ],
+    "flavorText": "Opponents who stare at the flashing of the light-emitting spots on its body become dazed and lose their will to fight.",
+    "hp": 60,
+    "id": "xy0-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a26d7f0d5cccc51806f40879076639879f81cbff3c4a53828ac40cc65b61438d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4ee408db1ea43141df86b036e03ab543a83e6d2a413fb5cb3764093c7753c81a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Inkay",
+    "nationalPokedexNumbers": [
+      686
+    ],
+    "number": "18",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": "10",
+        "name": "Pierce",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Cut",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Bisharp"
+    ],
+    "flavorText": "Blades comprise this Pokémon's entire body. If battling dulls the blades, it sharpens them on stones by the river.",
+    "hp": 60,
+    "id": "xy0-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/27745367311e3a04cac58814d538a2835ba6d01fbb21a7a03afcea1f28dd3cb0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5d0e5d8a8ed9ca6f97dfbdb9e594e146a6a7564a9f4242ee992350c9df4df8dc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pawniard",
+    "nationalPokedexNumbers": [
+      624
+    ],
+    "number": "19",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Collect",
+        "text": "Draw a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Simisage"
+    ],
+    "flavorText": "It shares the leaf on its head with weary-looking Pokémon. These leaves are known to relieve stress.",
+    "hp": 70,
+    "id": "xy0-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/30b65a8c53d10dac0bb30dcba447936094b906dc7ebeb179e1860abc80509d65.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/83b72f14b9cdd67637919e02de1e116d4e652d6d098c1601b972edfaf960d395.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pansage",
+    "nationalPokedexNumbers": [
+      511
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": "20",
+        "name": "Wicked Jab",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Metal Claw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Pawniard",
+    "evolvesTo": [],
+    "flavorText": "This pitiless Pokémon commands a group of Pawniard to hound prey into immobility. It then moves in to finish the prey off.",
+    "hp": 90,
+    "id": "xy0-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/03cb361b1512d752d898126b05e0cb6f96fd52fdf9e5ad8d90e0ef81255712d9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e5d505fc7856a534e11c24e657d7ed1078412dfcaa6ee905970889b406dd0ed3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bisharp",
+    "nationalPokedexNumbers": [
+      625
+    ],
+    "number": "20",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Continuous Slash",
+        "text": "Flip a coin until you get tails. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Doublade"
+    ],
+    "flavorText": "Apparently this Pokémon is born when a departed spirit inhabits a sword. It attaches itself to people and drinks their life force.",
+    "hp": 60,
+    "id": "xy0-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eff9eacc15f6884a073ea892931be20789438fc4ad4b5280d48833ebc5e3032f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9f5707e0223a770ef485506374cd575732f9cf8897afad41f14d07a333b505d3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Honedge",
+    "nationalPokedexNumbers": [
+      679
+    ],
+    "number": "21",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Headbutt",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Granbull"
+    ],
+    "flavorText": "It has an active, playful nature. Many women like to frolic with it because of its affectionate ways.",
+    "hp": 70,
+    "id": "xy0-22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/79fdbe19c37fa0c3752dedcb8d885c274decd884c43aa5264fc6b8dedceb6baf.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1c211ff787e0c850a20e1453dc255004702a6e0db6e4c2b4d3adb3e65f8474f3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Snubbull",
+    "nationalPokedexNumbers": [
+      209
+    ],
+    "number": "22",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Headbutt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fairy",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Double Stomp",
+        "text": "Flip 2 coins. This attack does 20 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Snubbull",
+    "evolvesTo": [],
+    "flavorText": "It is timid in spite of its looks. If it becomes enraged, however, it will strike with its huge fangs.",
+    "hp": 100,
+    "id": "xy0-23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea66466c8cfe4bf8273ddedd3b9edf6c14a219beb7f38264e3893a42a773f415.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b572cc89d8e84e72549339e68ab60abed8a7737288caefbcf53a189c37069d3a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Granbull",
+    "nationalPokedexNumbers": [
+      210
+    ],
+    "number": "23",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fairy"
+        ],
+        "damage": "10",
+        "name": "Draining Kiss",
+        "text": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Slurpuff"
+    ],
+    "flavorText": "To entangle its opponents in battle, it extrudes white threads as sweet and sticky as cotton candy.",
+    "hp": 60,
+    "id": "xy0-24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/40db4063e1959257146404ebaf93a1d7025546b0ffddb7c897137837651c2654.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a8b44d91058031a16be2f0c6fe135b260b5d3f138f9dafc030b3b02058a498ac.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Swirlix",
+    "nationalPokedexNumbers": [
+      684
+    ],
+    "number": "24",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Slash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Sirfetch'd"
+    ],
+    "flavorText": "The plant stalk it holds is its weapon. The stalk is used like a sword to cut all sorts of things.",
+    "hp": 70,
+    "id": "xy0-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b8e39193ccf9e8e554d4cd3130d4a9e465be0b60863048671c1b44df00ca12c9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1867b07e8e2b3e4729357e299eeb3402ccc866566b5739dd77d0357827339973.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Farfetch'd",
+    "nationalPokedexNumbers": [
+      83
+    ],
+    "number": "25",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Rock Smash",
+        "text": "Flip a coin. If heads, this attack does 30 more damage."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Strength",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It is not satisfied unless it eats over 880 pounds of food every day. When it is done eating, it goes promptly to sleep.",
+    "hp": 120,
+    "id": "xy0-26",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b85a627030485e01b692eeb0919b425a6d5b0a4b2fb56e5b72ba20df6926529c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4910fdd3bd4932a06f389c322598166190df600c5b801ab7b9ae9d1a97507386.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Snorlax",
+    "nationalPokedexNumbers": [
+      143
+    ],
+    "number": "26",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50+",
+        "name": "Sitdown Splash",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "If it is around babies, it milk it produces contains much more nutrition than usual.",
+    "hp": 100,
+    "id": "xy0-27",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8a9f398f0436389853889ebd625e57bd4c5366706d842a8905fbc2e0da6acaa0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ca19d40c4f0461974c138e7c642bbb82588f60f710c5ec3198fda7b5f77c9a71.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Miltank",
+    "nationalPokedexNumbers": [
+      241
+    ],
+    "number": "27",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Jump On",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Delcatty"
+    ],
+    "flavorText": "It can't stop itself from chasing moving things, and it runs in a circle, chasing its own tail.",
+    "hp": 60,
+    "id": "xy0-28",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/43f03ee7affd71160301ed17120f6f2a6a2753f50531dc377558b1c4e35d9de8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3e7715e24b53377dd459585fc51d64bcb3092cff3243bf0da79efb7a2c1ec7d8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Skitty",
+    "nationalPokedexNumbers": [
+      300
+    ],
+    "number": "28",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Rollout",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Bibarel"
+    ],
+    "flavorText": "With nerves of steel, nothing can perturb it. It is more agile and active than it appears.",
+    "hp": 70,
+    "id": "xy0-29",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2d4e2682a97fd54e937f4cbc4fb4df00a9856b1d82d9e61699e8a238246053a3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/65f404ee91f6588d65da75221ebde59b275da3971a14a5ef12fc53843877ca3c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bidoof",
+    "nationalPokedexNumbers": [
+      399
+    ],
+    "number": "29",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Vine Whip",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Seed Bomb",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Quilladin"
+    ],
+    "flavorText": "The quills on its head are usually soft. When it flexes them, the points become so hard and sharp that they can pierce rock.",
+    "hp": 60,
+    "id": "xy0-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4e1d4bb250fc8ef3badb23da0c9965fdb8da9f71b2ddc8907ac51819ed80d478.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5c5d77ba20fe0c4ff0401b3bac30045b2a19f7fb64653d0033e8385dd5417f60.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chespin",
+    "nationalPokedexNumbers": [
+      650
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tackle",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Diggersby"
+    ],
+    "flavorText": "They use their large ears to dig burrows. They will dig the whole night through.",
+    "hp": 60,
+    "id": "xy0-30",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5307c9c2291b0a95204dcb59ebfc4e2b9ca768d9fdabc5be8ad6f633fe6a9038.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b2370e73e043e9c8e14c6d4851b57ea0360f42addecf9da49a5db77b62a32f43.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bunnelby",
+    "nationalPokedexNumbers": [
+      659
+    ],
+    "number": "30",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Razor Wind",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Fletchinder"
+    ],
+    "flavorText": "These friendly Pokémon send signals to one another with beautiful chirps and tail-feather movements.",
+    "hp": 50,
+    "id": "xy0-31",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2ed081a6fc2cbfdb9a4920caaa0fd9d0cc25c4f8ce592380ed796bf4e124883b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d08e312e51e856e91e9a78766d2fe6924e68bc1c0d454d982b3d82c083c5a254.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Fletchling",
+    "nationalPokedexNumbers": [
+      661
+    ],
+    "number": "31",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tight Jaw",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Sharp Fang",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Trimming its fluffy fur not only makes it more elegant but also increases the swiftness of its movements.",
+    "hp": 90,
+    "id": "xy0-32",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/222b46c3ca1cd55961cd5ac6d4d509602957191f22c290ff2befcd15399c55b7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/02aba6fe3ef3d3dd574135c336462f77c7842b9699a38f3931408a4d84d45369.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Furfrou",
+    "nationalPokedexNumbers": [
+      676
+    ],
+    "number": "32",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tight Jaw",
+        "text": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Sharp Fang",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Trimming its fluffy fur not only makes it more elegant but also increases the swiftness of its movements.",
+    "hp": 90,
+    "id": "xy0-33",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b049d72c9e878264593751db59596bdbc3faefa69066ee7b2b0a5dafdf01ac33.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0beee09986f5c53b21464c4b70d067acf7739fc8ba6960c4a926c1b42ddf68e3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Furfrou",
+    "nationalPokedexNumbers": [
+      676
+    ],
+    "number": "33",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "xy0-34",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6c19adf8089c300fbc8ebb68267780007e78f8a698ac15df0bb7615a93cb145e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7432560fe22f982eb0b97ebb97e7fff04b19468affa06fbb58ded0b1604a3406.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Crushing Hammer",
+    "nationalPokedexNumbers": [],
+    "number": "34",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, discard an Energy attached to 1 of your opponent's Pokémon.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "xy0-35",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6c8c65651d8d906d40a4c574a7407f628c863c687a5080588255e058e53a25e7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e1821cc1e6119341c924c7f7e0d90f18f2d8f6e3f1027e89081ffbd67fc66206.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Poké Ball",
+    "nationalPokedexNumbers": [],
+    "number": "35",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, search your deck for a Pokémon, reveal it, and put it into your hand. Shuffle your deck afterward.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "xy0-36",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6e09c347380aeb4dbabc31bf88c1efc58ce0d3c81501da31b5daecb1b268c97d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3c0f0a0e803bccb93d8b5fd927aa1bd13b29cab57750f22c7271519610c02977.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pokémon Catcher",
+    "nationalPokedexNumbers": [],
+    "number": "36",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin. If heads, switch 1 of your opponent's Benched Pokémon with his or her Active Pokémon.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "xy0-37",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6ba5b804605a0bc94d0f1d1870d0b42b3307478687729cf59f6747af8c7f4c3f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1264dfca8a2bf52ba05a08a98e70bb91bd2489b93f0f868a1f0874d2224570d9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Potion",
+    "nationalPokedexNumbers": [],
+    "number": "37",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Heal 30 damage from 1 of your Pokémon.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "xy0-38",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/66aff7fcce80b939dd1a2d00a925009c447c3d2692203aa1755ac41da4970471.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fe970973578eed4f5004b88e14e38094688aaa869204e3f5d5dcebb371d65d9f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Switch",
+    "nationalPokedexNumbers": [],
+    "number": "38",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Switch your Active Pokémon with 1 of your Benched Pokémon.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "xy0-39",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eb0393a31bd2031f2d892654364bac56716198456ad711da3bc149c468c81f11.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f77bd02c0e5a1823663239f7c035a53a3877704568428ef1182b1b23fcbf17fd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tierno",
+    "nationalPokedexNumbers": [],
+    "number": "39",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Draw 3 cards.",
+      "You may play only 1 Supporter card during your turn (before your attack)."
+    ],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Leech Seed",
+        "text": "Heal 10 damage from this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Needle Arm",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Chespin",
+    "evolvesTo": [
+      "Chesnaught"
+    ],
+    "flavorText": "It relies on its sturdy shell to deflect predators' attacks. It counterattacks with its sharp quills.",
+    "hp": 90,
+    "id": "xy0-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e86340f1bfef768455b65ef95b082566818f79eb302d838d296b00102506d8af.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6b778dcfaa0c991adc402471b19e5403b99522f273bbc56c05c9b2b612e654b1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Quilladin",
+    "nationalPokedexNumbers": [
+      651
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Needle Arm",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80+",
+        "name": "Tumbling Attack",
+        "text": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "convertedRetreatCost": 4,
+    "evolvesFrom": "Quilladin",
+    "evolvesTo": [],
+    "flavorText": "Its Tackle is forceful enough to flip a 50-ton tank. It shields its allies from danger with its own body.",
+    "hp": 150,
+    "id": "xy0-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/65693c97aea1e86acdd60dd3dfd2d744c9cd1ed42f53c26348c148cffa9f5b7e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/358edbf8f8328f726b27acb0caabe7fe0bc398f478b8901bf00e5aae1840a057.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chesnaught",
+    "nationalPokedexNumbers": [
+      652
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Combustion",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Magcargo"
+    ],
+    "flavorText": "A common sight in volcanic areas, it slowly slithers around in a constant search for warm places.",
+    "hp": 80,
+    "id": "xy0-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a0deed2e516d8e9b4c9da6da8a1c48cb01c9fe98284539eda6f519013de3b731.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/aba7fa373c1874f216583a2ee5b4f2e605ca9c293783f6c3753d6c9739c2bf36.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Slugma",
+    "nationalPokedexNumbers": [
+      218
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Collect",
+        "text": "Draw a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Simisear"
+    ],
+    "flavorText": "Very intelligent, it roasts berries before eating them. It likes to help people.",
+    "hp": 70,
+    "id": "xy0-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/feeeb1bcd5bf1da0a96bbce16c7ad78870aa2a3a6bb73c5764c14a8bad63a7f5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fcf4671df49df5bc7921a5623cd5ae2e2cfd058115bd9e5031fd013bd1f05253.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pansear",
+    "nationalPokedexNumbers": [
+      513
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "10",
+        "name": "Scratch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Live Coal",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Braixen"
+    ],
+    "flavorText": "Eating a twig fills it with energy, and its roomy ears give vent to air hotter than 390 degrees Fahrenheit.",
+    "hp": 60,
+    "id": "xy0-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7faa210005de29aa91608337bbd6c374afbc8a4c8c726d45b6ab1f200b1c1803.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/196e3497570ad0d2834ebe9cb0d3e742032347349d07c3d382c4d9d0879cb596.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Fennekin",
+    "nationalPokedexNumbers": [
+      653
+    ],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Firebreathing",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Flame Tail",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Fennekin",
+    "evolvesTo": [
+      "Delphox"
+    ],
+    "flavorText": "It has a twig stuck in its tail. With friction from its tail fur, it sets the twig on fire and launches into battle.",
+    "hp": 80,
+    "id": "xy0-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f502b6feb81a353d704c880e3b7dfa6e058fcec30845f79aa890790b2f1d12d1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/303ad16155e6a7fb2be3eb86489a2548aa95e470fddf72a3bbb804a9ee9fef0b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/xy0.json",
+          "kind": "baseline",
+          "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Braixen",
+    "nationalPokedexNumbers": [
+      654
+    ],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "xy0",
+    "sources": [
+      {
+        "id": "cards/en/xy0.json",
+        "kind": "baseline",
+        "sha256": "feff6ddc1fdfb1fd36ea79bc24b260b3b45784fe4ad4fc0f30628b578ae8e58e",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  }
+]

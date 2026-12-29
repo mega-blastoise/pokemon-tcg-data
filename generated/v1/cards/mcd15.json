@@ -1,0 +1,1294 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10+",
+        "name": "Quick Attack",
+        "text": "Flip a coin. If heads, this attack does 10 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Grovyle"
+    ],
+    "flavorText": "Small hooks on the bottom of its feet catch on walls and ceilings. That is how it can hang from above.",
+    "hp": 60,
+    "id": "mcd15-1",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/1_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/1.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Treecko",
+    "nationalPokedexNumbers": [
+      252
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shigenori Negishi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fairy",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Rollout",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Azumarill"
+    ],
+    "flavorText": "The tip of its tail is filled with oil that is lighter than water, so it acts as a float.",
+    "hp": 70,
+    "id": "mcd15-10",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/10_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/10.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Marill",
+    "nationalPokedexNumbers": [
+      183
+    ],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Darkness",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fairy"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Sand Attack",
+        "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Headbutt",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Linoone"
+    ],
+    "flavorText": "A Pokémon with abundant curiosity. It shows an interest in everything, so it always zigzags.",
+    "hp": 60,
+    "id": "mcd15-11",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/11_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/11.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zigzagoon",
+    "nationalPokedexNumbers": [
+      263
+    ],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yuka Morii",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Charm",
+        "text": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tail Smack",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Delcatty"
+    ],
+    "flavorText": "It shows its cute side by chasing its own tail until it gets dizzy.",
+    "hp": 50,
+    "id": "mcd15-12",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/12_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/12.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Skitty",
+    "nationalPokedexNumbers": [
+      300
+    ],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kanako Eo",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Beat",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Lombre"
+    ],
+    "flavorText": "It searches about for clean water. If it does not drink water for too long, the leaf on its head wilts.",
+    "hp": 60,
+    "id": "mcd15-2",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/2_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/2.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lotad",
+    "nationalPokedexNumbers": [
+      270
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Ember",
+        "text": "Flip a coin. If tails, discard a Fire Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Combusken"
+    ],
+    "flavorText": "A fire burns inside, so it feels very warm to hug. It launches fireballs of 1,800 degrees Fahrenheit.",
+    "hp": 60,
+    "id": "mcd15-3",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/3_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Torchic",
+    "nationalPokedexNumbers": [
+      255
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Tomokazu Komiya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Lunge",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Starmie"
+    ],
+    "flavorText": "It appears in large numbers by seashores. At night, its central core flashes with a red light.",
+    "hp": 60,
+    "id": "mcd15-4",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/4_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Staryu",
+    "nationalPokedexNumbers": [
+      120
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Aya Kusube",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Mud-Slap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Marshtomp"
+    ],
+    "flavorText": "To alert it, the fin on its head senses the flow of water. It has the strength to heft boulders.",
+    "hp": 60,
+    "id": "mcd15-5",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/5_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Mudkip",
+    "nationalPokedexNumbers": [
+      258
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Tail Whip",
+        "text": "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Electro Ball",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Raichu"
+    ],
+    "flavorText": "It raises its tail to check its surroundings. The tail is sometimes struck by lightning in this pose.",
+    "hp": 60,
+    "id": "mcd15-6",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/6_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pikachu",
+    "nationalPokedexNumbers": [
+      25
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Charge",
+        "text": "Search your deck for a Lightning Energy card and attach it to this Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Bite",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Manectric"
+    ],
+    "flavorText": "It stores static electricity in its fur for discharging. It gives off sparks if a storm approaches.",
+    "hp": 60,
+    "id": "mcd15-7",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/7_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Electrike",
+    "nationalPokedexNumbers": [
+      309
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Midori Harada",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "40",
+        "name": "Take Down",
+        "text": "This Pokémon does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Rhydon"
+    ],
+    "flavorText": "It is inept at turning because of its four short legs. It can only charge and run in one direction.",
+    "hp": 80,
+    "id": "mcd15-8",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/8_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rhyhorn",
+    "nationalPokedexNumbers": [
+      111
+    ],
+    "number": "8",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20",
+        "name": "Smack",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Medicham"
+    ],
+    "flavorText": "It eats just one berry a day. By enduring hunger, its spirit is tempered and made sharper.",
+    "hp": 50,
+    "id": "mcd15-9",
+    "images": {
+      "large": "https://images.pokemontcg.io/mcd15/9_hires.png",
+      "small": "https://images.pokemontcg.io/mcd15/9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd15.json",
+          "kind": "baseline",
+          "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Meditite",
+    "nationalPokedexNumbers": [
+      307
+    ],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd15",
+    "sources": [
+      {
+        "id": "cards/en/mcd15.json",
+        "kind": "baseline",
+        "sha256": "04b755f08d8217206ecccee38de7f5bde8e90ad060044575596a1903126bfceb",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  }
+]

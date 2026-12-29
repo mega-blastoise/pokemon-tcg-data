@@ -1,0 +1,2249 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Wrap",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Dragonair"
+    ],
+    "flavorText": "It is called the \"Mirage Pokémon\" because so few have seen it. Its shed skin has been found.",
+    "hp": 40,
+    "id": "dv1-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/07aa4018933cbda0847ca267956f5821be1354012483fb4cbf759aba26fe78ec.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/77e9428324a309b62ceb209cc442ae65c69a9c4fc04228a0e62890d5a713d7f0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dratini",
+    "nationalPokedexNumbers": [
+      147
+    ],
+    "number": "1",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Sky Blade",
+        "text": "If Latias is on your Bench, this attack does 20 more damage."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Speed Wing",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A highly intelligent Pokémon. By folding back its wings in flight, it can overtake jet planes.",
+    "hp": 100,
+    "id": "dv1-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/77ebdd994cbcacc9b195ee9702a0a984e127d2e507f595c32a5b4ea5f00a3919.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e57ef0a207dd5548b7200a175d255e656e9ca21776b74ec16a21b6187e96be03.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Latios",
+    "nationalPokedexNumbers": [
+      381
+    ],
+    "number": "10",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "40",
+        "name": "Dragon Pulse",
+        "text": "Discard the top 2 cards of your deck."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Shred",
+        "text": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It lives in the ozone layer far above the clouds and cannot be seen from the ground.",
+    "hp": 120,
+    "id": "dv1-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b3b299e9429a886c26dac1a18d5c4d6378a647a010314b30af39b2ceb7b755cc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ae2c37c67b895136c39911fc0f6e825bb3981a924e871f2aba5c000b2ade409b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rayquaza",
+    "nationalPokedexNumbers": [
+      384
+    ],
+    "number": "11",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mizue",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "",
+        "name": "Signs of Evolution",
+        "text": "Flip a coin. If heads, search your deck for Fraxure, reveal it, and put it into your hand, Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": "10",
+        "name": "Scratch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Fraxure"
+    ],
+    "flavorText": "They use their tusks to crush the berries they eat. Repeated regrowth makes their tusks strong and sharp.",
+    "hp": 40,
+    "id": "dv1-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8ac7fe3f5073ca0d74d444fdc52363e847563fdb0e8150954bd23c09ba4c7733.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b0f68c75e5a67975ca06d4d92b25676c4261d993eab0dc1193d56900d2698e90.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Axew",
+    "nationalPokedexNumbers": [
+      610
+    ],
+    "number": "12",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "TOKIYA",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Metal"
+        ],
+        "damage": "30",
+        "name": "Lunge",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Fraxure"
+    ],
+    "flavorText": "They mark their territory by leaving gashes in trees with their tusks. If a tusk breaks, a new one grows in quickly.",
+    "hp": 50,
+    "id": "dv1-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bb76f7ffe8e383da66f69a17fc7427e92bf83f0bdb3ce87a6448b11002b91cae.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ba987b4d2acf5daef72568f9d311807f20208fa050e97d5a206ea0d0dce9ba2e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Axew",
+    "nationalPokedexNumbers": [
+      610
+    ],
+    "number": "13",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Grit",
+        "text": "If this Pokémon is affected by a Special Condition, each of its attacks does 40 more damage (before applying Weakness and Resistance).",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shin Nagasawa",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Dragon Claw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Axew",
+    "evolvesTo": [
+      "Haxorus"
+    ],
+    "flavorText": "Since a broken tusk will not grow back, they diligently sharpen their tusks on river rocks after they've been fighting.",
+    "hp": 70,
+    "id": "dv1-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/494a6444c6b80e4707852dd085886a3a368c3c2826b040ccab6cab8805a08386.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/035987d804ed805d0c5b17fdfe0b8f5504a088c9a5b6329cece0cfe57447a820.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Fraxure",
+    "nationalPokedexNumbers": [
+      611
+    ],
+    "number": "14",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "match",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Scratch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Sharp Fang",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Axew",
+    "evolvesTo": [
+      "Haxorus"
+    ],
+    "flavorText": "Their tusks can shatter rocks. Territory battles between Fraxure can be intensely violent.",
+    "hp": 80,
+    "id": "dv1-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4ad6bcf5aca4e3c254090d19f675d4ac2dc4327c7f1dd152d3ba154ab6d63f14.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2a1cfcc6668990b028e533e65800106bfac041b029100ec15c9dd255526351fc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Fraxure",
+    "nationalPokedexNumbers": [
+      611
+    ],
+    "number": "15",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Eske Yoshinob",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60+",
+        "name": "Axe Slugger",
+        "text": "If the Defending Pokémon is a Colorless Pokémon, this attack does 60 more damage."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "100",
+        "name": "Dragon Pulse",
+        "text": "Discard the top card of your deck."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Fraxure",
+    "evolvesTo": [],
+    "flavorText": "They are kind but can be relentless when defending territory. They challenge foes with tusks that can cut steel.",
+    "hp": 140,
+    "id": "dv1-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fa83894ec625982084d22c3ae87a2987856c33a286e3bc3fd008e5d10ce51154.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/482062a8dee1b4ab0d2da5e6c2938113ef981a06271f35b27799207f39fa10cd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Haxorus",
+    "nationalPokedexNumbers": [
+      612
+    ],
+    "number": "16",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "kawayoo",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tight Jaw",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "80×",
+        "name": "Dragon Tail",
+        "text": "Flip 2 coins. This attack does 80 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It races through narrow caves, using its sharp claws to catch prey. The skin on its face is harder than a rock.",
+    "hp": 110,
+    "id": "dv1-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/36f8929abac669266bca6163ecc5ff1d5a117887cae3272fade2dac34b96f171.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f3fc8263c5ac0627aea0abf91d1c7d41da1240bf73f98df302857728c2b5bb03.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Druddigon",
+    "nationalPokedexNumbers": [
+      621
+    ],
+    "number": "17",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dv1-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9e0dce1f795a65be0b54f121d70f48e5abdf00dc91eeb7709daa9ce6cd2d00c3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/56bd3dd4725633b553fc0cfe3cbc9239cc67dfd5a281be223218291964a03487.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Exp. Share",
+    "nationalPokedexNumbers": [],
+    "number": "18",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach a Pokémon Tool to 1 of your Pokémon that doesn't already have a Pokémon Tool attached to it.",
+      "When your Active Pokémon is Knocked Out by damage from an opponent's attack, you may move 1 basic Energy card that was attached to that Pokémon to the Pokémon this card is attached to.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dv1-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bcf181ad1e77c00365605ef62612cb6e5d0df60e1ae4e42237753e6db6291a85.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ce045e56b5a9b8e38df91421318ae3fe5a225804985f58e6c75cd886d1483f5e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "First Ticket",
+    "nationalPokedexNumbers": [],
+    "number": "19",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Before you flip a coin to decide who goes first in a game, you may play this card. Don't flip that coin, and you go first. If both players play First Ticket, flip the coin as normal. (You may play only 1 First Ticket before you flip that coin.)",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Naoki Saito",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Hypnotic Gaze",
+        "text": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10",
+        "name": "Tail Whap",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Dragonair"
+    ],
+    "flavorText": "It is called the \"Mirage Pokémon\" because so few have seen it. Its shed skin has been found.",
+    "hp": 40,
+    "id": "dv1-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d2ea3e669716cb906dc51f09b97130701463062c40cced8bc672265884a67376.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f6ff3d91c3d0288514eb5dff6d1f382cee0dd4c4bb3f1f0de13410e3f9afd3ee.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dratini",
+    "nationalPokedexNumbers": [
+      147
+    ],
+    "number": "2",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "5ban Graphics",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "dv1-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/963aaf04f171582fbc5ae7b603efd49c8a4562fd2def6ba0dafebe4ac94262b9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8f683575cf5bc48d7491a9c93d83a288ee4ef2897c0140bbbd47506a6add3fa0.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Super Rod",
+    "nationalPokedexNumbers": [],
+    "number": "20",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Shuffle 3 in any combination of Pokémon and basic Energy cards from your discard pile back into your deck.",
+      "You may play as many Item cards as you like during your turn (before your attack)."
+    ],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ryo Ueda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Dragon Claw",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Blizzard",
+        "text": "Does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It can produce ultracold air. Its body is frozen.",
+    "hp": 130,
+    "id": "dv1-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8c90a75a85bd1d94de01a78c95541c0c6b9d10a16e7a58332fd770e3d8a869c6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/64d17c13522bdb73bc95ccfb21d3bd2e17682262ff7a8becc6cd5daf3434cfdc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kyurem",
+    "nationalPokedexNumbers": [
+      646
+    ],
+    "number": "21",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hajime Kusajima",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tail Whap",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "70",
+        "name": "Dragon Pulse",
+        "text": "Discard the top card of your deck."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Dratini",
+    "evolvesTo": [
+      "Dragonite"
+    ],
+    "flavorText": "If its body takes on an aura, the weather changes instantly. It is said to live in seas and lakes.",
+    "hp": 70,
+    "id": "dv1-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ff38467d8e2db9aa2f9dfb8b430fb9550bbbf3d54e132c1518640f198359b591.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e3debd2f60a0365601e55c7958947d1b4beebeb1f081c4a9e68fb4c739664b3e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dragonair",
+    "nationalPokedexNumbers": [
+      148
+    ],
+    "number": "3",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Healing Melody",
+        "text": "Heal 10 damage from each of your Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Slam",
+        "text": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Dratini",
+    "evolvesTo": [
+      "Dragonite"
+    ],
+    "flavorText": "If its body takes on an aura, the weather changes instantly. It is said to live in seas and lakes.",
+    "hp": 70,
+    "id": "dv1-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e15efb792387fcc43a5825b68d13608c6d806d3656add8b064d15a69df525e39.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d07b22a32ae2704bcec760f23da1d634b856874bb06a6b805e5f4a630bf011f5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dragonair",
+    "nationalPokedexNumbers": [
+      148
+    ],
+    "number": "4",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Hyper Beam",
+        "text": "Flip a coin. If heads, discard an Energy attached to the Defending Pokémon."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Grass",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60×",
+        "name": "Hurricane Tail",
+        "text": "Flip 4 coins. This attack does 60 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Dragonair",
+    "evolvesTo": [],
+    "flavorText": "It is said to make its home somewhere in the sea. It guides crews of shipwrecks to shore.",
+    "hp": 150,
+    "id": "dv1-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f8b09ba32c8a054854a466293548b2d8df3ffe62e48306f95a81c1a0416b0347.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1b5620ece859d1f777d8f5b02e7add3230b26cbe4d516fa2a4c1c26f782ba9d3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Dragonite",
+    "nationalPokedexNumbers": [
+      149
+    ],
+    "number": "5",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Headbutt",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Water"
+        ],
+        "damage": "20",
+        "name": "Dragon Claw",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Shelgon"
+    ],
+    "flavorText": "Dreaming of one day flying, it practices by leaping off cliffs every day.",
+    "hp": 50,
+    "id": "dv1-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/baa7a21e38494f0f871a7aa7525ac51b20e807bad17534c70dbeed3cb39e1c0b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a82320cfac61d3c3cb80f3f01ffa084d58f98fd941a32c9ddf5326fff3fb0ecf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Bagon",
+    "nationalPokedexNumbers": [
+      371
+    ],
+    "number": "6",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Akira Komayama",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Knock Away",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Rollout",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Bagon",
+    "evolvesTo": [
+      "Salamence"
+    ],
+    "flavorText": "Within its rugged shell, its cells have begun changing. The shell peels off the instant it evolves.",
+    "hp": 80,
+    "id": "dv1-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/986c4e3e170d2298cbb23acf545b593e552047dbe4cb60b387c16cb45aa3092a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9f82f43a28cbdb9bab30541eea6ddc7d879b2775892726d943f688cf49100bac.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shelgon",
+    "nationalPokedexNumbers": [
+      372
+    ],
+    "number": "7",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Scornful Storm",
+        "text": "Once during your turn (before your attack), you may have your opponent discard cards from his or her hand until he or she has 4 cards left in his or her hand.",
+        "type": "Ability"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "BERUBURI",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fire",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "90",
+        "name": "Shred",
+        "text": "This attack's damage isn't affected by any effects on the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Shelgon",
+    "evolvesTo": [],
+    "flavorText": "As a result of its long-held dream of flying, its cellular structure changed, and wings grew out.",
+    "hp": 140,
+    "id": "dv1-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b0b39464b2b044fb5048bd84ca0620715284470764d42c701e78066dea8ac853.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6236eaf0113ea8bcb8f26816d889fbd75fe75fbbbef8a53cb2097b5067a87a41.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Salamence",
+    "nationalPokedexNumbers": [
+      373
+    ],
+    "number": "8",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hideaki Hakozaki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Energy Assist",
+        "text": "Attach a basic Energy card from your discard pile to 1 of your Benched Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Psychic"
+        ],
+        "damage": "40",
+        "name": "Sky Heal",
+        "text": "If Latios is on your Bench, heal 20 damage from this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Its body is covered in a down that can refract light in such a way that it becomes invisible.",
+    "hp": 100,
+    "id": "dv1-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/21281fa25b3d04b07e145291c7d36b24229f8763690c1344f76bfec9f4e44f1f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4b806da3d042cae847e2e14002d2accc37559bc731a5e1f0362032522037279a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/dv1.json",
+          "kind": "baseline",
+          "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Latias",
+    "nationalPokedexNumbers": [
+      380
+    ],
+    "number": "9",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "dv1",
+    "sources": [
+      {
+        "id": "cards/en/dv1.json",
+        "kind": "baseline",
+        "sha256": "a143aa13e2a345c38bba1a1a7d7573847af3b2f2d335954c641991592409032c",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Dragon"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Dragon",
+        "value": "×2"
+      }
+    ]
+  }
+]

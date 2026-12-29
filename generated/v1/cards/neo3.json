@@ -1,0 +1,6792 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Toshinao Aoki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Attract Current",
+        "text": "Flip 3 coins. For each heads, you may search your deck for a Lightning Energy card and attach it to 1 of your Lightning Pokémon. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Gigavolt",
+        "text": "Flip a coin. If heads, this attack does 40 damage plus 20 more damage. If tails, this attack does 40 damage and the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Flaaffy",
+    "evolvesTo": [],
+    "flavorText": "The bright light on its tail can be seen far away. It has been treasured since ancient times as a beacon.",
+    "hp": 90,
+    "id": "neo3-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e0bbf0b91a30e8268f872ff09a1eaab084700b020b566e947b91f6b9b50e38bc.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7934f0e3f1877703232a13bc5fb67084d3787ce3e105dd16db9945a74f7ea3a9.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "46",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ampharos",
+    "nationalPokedexNumbers": [
+      181
+    ],
+    "number": "1",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Electromagnetic Power",
+        "text": "As often as you like during your turn (before your attack), you may take 1 Energy card attached to 1 of your Magnemites, Magnetons, or Dark Magnetons and attach it to a different 1 of your Magnemites, Magnetons, and Dark Magnetons. This power can't be used if Magneton is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "\"Big Mama\" Tagawa, CR CG gangs",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Plasma",
+        "text": "If there are any Lightning Energy cards in your discard pile, attach 1 of them to Magneton."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Magnemite",
+    "evolvesTo": [
+      "Magnezone"
+    ],
+    "flavorText": "Three Magnemites are linked by a strong magnetic force. Earaches will occur if you get too close.",
+    "hp": 80,
+    "id": "neo3-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5d71c60a10338f7ff2c017b54e833336dfb39d82a93b32cb36e7f160cdb2154c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4bd987e04862db0d3f8ceb6e0b1625905f6bba4b5b965caaf793b702892cfbfe.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "37",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magneton",
+    "nationalPokedexNumbers": [
+      82
+    ],
+    "number": "10",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Night Eyes",
+        "text": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Perish Song",
+        "text": "If the Defending Pokémon is Asleep and was attacked with Night Eyes during your last turn, it is Knocked Out."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Mismagius"
+    ],
+    "flavorText": "It likes playing mischievous tricks such as screaming and wailing to startle people at night.",
+    "hp": 50,
+    "id": "neo3-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9d9d3e03c28ebd7c064007c91ea4d318172d92a9c7e4b3059e230e0f6a946615.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2ced0df7295c08bc96c50db5751d02889da253137d3ed8f8b5aaa021f18d0a0b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "25",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Misdreavus",
+    "nationalPokedexNumbers": [
+      200
+    ],
+    "number": "11",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Energy Converter",
+        "text": "Once during your turn (before your attack), you may choose 1 basic Energy card attached to 1 of your Pokémon and choose an Energy type. Treat that Energy card as that type until the end of your turn. This power can't be used if Porygon2 is Asleep, Confused, or Paralyzed. If Porygon2 becomes Asleep, Confused, or Paralyzed, the Energy card goes back to its original type.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Delta Beam",
+        "text": "Flip a coin. If heads, choose whether the Defending Pokémon becomes Asleep, Confused, or Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Porygon",
+    "evolvesTo": [
+      "Porygon-Z"
+    ],
+    "flavorText": "This upgraded version of Porygon is designed for space exploration. It can't fly, though.",
+    "hp": 70,
+    "id": "neo3-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1320fbb9cc784069d9a56bff68a824ed03b3a7f3611313579a4042c7f8da64b4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6e6753f10fb3d0266cf6f54ef64594931f620b635345e33dca96d5142c8c9cff.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "33",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Porygon2",
+    "nationalPokedexNumbers": [
+      233
+    ],
+    "number": "12",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Lightning Burst",
+        "text": "Whenever you attach a Lightning Energy card from your hand to Raikou, if your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with the Defending Pokémon. This power stops working while Raikou is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "50",
+        "name": "Lightning Tackle",
+        "text": "Flip a coin. If tails, Raikou does 20 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "The rain clouds it carries let it fire thunderbolts at will. They say that it descended with lightning.",
+    "hp": 80,
+    "id": "neo3-13",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/db819828592e3dbaa429e3f98ec0df02701dd3f678ed2a5d5aadd685fcd4a857.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8af5f7d3925443bc6ec019ce53f49221e761a10275b8458550135557fb5bd46a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "40",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Raikou",
+    "nationalPokedexNumbers": [
+      243
+    ],
+    "number": "13",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Crystal Body",
+        "text": "Prevent all effects of your opponent's attacks, other than damage, done to Suicune. This power stops working while Suicune is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "30",
+        "name": "Aurora Wave",
+        "text": "Flip 2 coins. If both are heads, the Defending Pokémon is now Paralyzed. If only 1 is heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Said to be the reincarnation of north winds, it can instantly purify filthy, murky water.",
+    "hp": 70,
+    "id": "neo3-14",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4cf7adbc8aae4c276c0acd811a531831861e9f832b8f43d8143de7f2d8c0396c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/aa56267f33cf5750b4251693983f0d38be01a9ed7d1a096b1f41304b7af9bab8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "33",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Suicune",
+    "nationalPokedexNumbers": [
+      245
+    ],
+    "number": "14",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Prehistoric Memory",
+        "text": "Whenever an Evolved Pokémon attacks (even if it's your opponent's), it can use any attack from its Basic Pokémon card or any Evolution card attached to it. It still has to pay for that attack's Energy cost. This power stops working while Aerodactyl is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Fly",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Aerodactyl. If tails, this attack does nothing (not even damage)."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Mysterious Fossil",
+    "evolvesTo": [],
+    "flavorText": "A vicious Pokémon from the distant past, it appears to have flown by spreading its wings and gliding.",
+    "hp": 60,
+    "id": "neo3-15",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b36bc39d6c89212388ee5df82802c5c5baf99c944101d8bb0dc9eded79e9e63a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4279e0ca15c9d697971737c930994e001460bfd7bb8e0b8d9f52abb913c5be2c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "27",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Aerodactyl",
+    "nationalPokedexNumbers": [
+      142
+    ],
+    "number": "15",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "10+",
+        "name": "Psychic Leaf",
+        "text": "Flip a coin for each Energy attached to the Defending Pokémon. This attack does 10 damage plus 10 more damage for each heads. Remove a number of damage counters from Celebi equal to the damage done to the Defending Pokémon (after applying Weakness and Resistance). If Celebi has fewer damage counters than that, remove all of them."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "When Celebi disappears deep in a forest, it is said to leave behind an egg it brought from the future.",
+    "hp": 50,
+    "id": "neo3-16",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5674f031d80280f57339bdfce5f8c27109c1fc20d9a57b3e52440eb809bad566.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/15e71fb2fcfe10c919c3e85df1d83fd5b6aa1336b0a135b1928aba7d8e79d962.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "14",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Celebi",
+    "nationalPokedexNumbers": [
+      251
+    ],
+    "number": "16",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Legendary Body",
+        "text": "As long as Entei is your Active Pokémon, Entei and Energy cards attached to it aren't affected by effects from Trainer cards other than Stadium cards. As long as this Power is active, discard any Trainer cards attached to Entei. (This power works even if Entei is Asleep, Confused, or Paralyzed.)",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "50",
+        "name": "Mega Flame",
+        "text": "Flip 2 coins. For each tails, discard 1 Fire Energy card from Entei, if it has any."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A Pokémon that races across the land. It is said that one is born every time a new volcano appears.",
+    "hp": 60,
+    "id": "neo3-17",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/15b71422d89d134197a5a8e71d187ecd7c945a40279dff7c7321411d1075f11c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7ea84f6e8e83aeba44fe8f7a7b89684591d72eac8c3b8d243434de9f652ac4bf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "24",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Entei",
+    "nationalPokedexNumbers": [
+      244
+    ],
+    "number": "17",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Aya Kusube",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "name": "Rainbow Burn",
+        "text": "This attack does 30 damage plus 10 more damage for each type of Basic Energy card, if any, attached to Ho-Oh."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A legend says that its body glows in seven colors. A rainbow is said to form behind it when it flies.",
+    "hp": 90,
+    "id": "neo3-18",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/321dd4b4c14a64b616bbb5615408fd53d49abc0d177d9408b5050e6f44707b55.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a0fa9523b9c2a58d54e887078fe36dbaeb1696a3ad6cf5915a6424c2761eb8ea.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "44",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ho-oh",
+    "nationalPokedexNumbers": [
+      250
+    ],
+    "number": "18",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Genetic Memory",
+        "text": "Use any attack from Kingdra's Basic Pokémon card or Evolution card. (Kingdra doesn't have to pay for that attack's Energy cost.)"
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "50",
+        "name": "Twister",
+        "text": "Flip 2 coins. For each heads, choose 1 Energy card attached to the Defending Pokémon, if any, and discard it. If both are tails, this attack does nothing (not even damage)."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Seadra",
+    "evolvesTo": [],
+    "flavorText": "It sleeps deep on the ocean floor to build its energy. It is said to cause tornadoes as it wakes.",
+    "hp": 90,
+    "id": "neo3-19",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/82cbb16487b976deaa3fc5341ef160d53775179f7ead5cc4e5945ef95bf3e41e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/aef2447eba8afb9f6b59070b4bf82a90cc8af6711c603666fb0baff6fd122a04.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "49",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Kingdra",
+    "nationalPokedexNumbers": [
+      230
+    ],
+    "number": "19",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [
+      {
+        "name": "Softboiled",
+        "text": "When you play Blissey from your hand, you may flip a coin. If heads, remove 8 damage counters from Blissey. If tails, remove 4 damage counters from Blissey. Either way, if Blissey has fewer damage counters than that, remove all of them.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Yuka Morii",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Body Slam",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Chansey",
+    "evolvesTo": [],
+    "flavorText": "Anyone who takes even one bite of Blissey's egg becomes unfailingly caring and pleasant to everyone.",
+    "hp": 120,
+    "id": "neo3-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e258928598962f4eb9a90d4c5f3de28e854736569c7bf688d4377cf2ae7a0853.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e7059f7026327f0f6182a1b808dcdf10c4f944e6cab6b9d0de2599f3b606fb47.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "62",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Blissey",
+    "nationalPokedexNumbers": [
+      242
+    ],
+    "number": "2",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Aya Kusube",
+    "attacks": [
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Aerowing",
+        "text": "You may flip a coin. If heads, this attack does 80 damage. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It is said to be the guardian of the seas. It is rumored to have been seen on the night of a storm.",
+    "hp": 90,
+    "id": "neo3-20",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/45ad4968c3ae9b36155dbaec5c6c4d1449be6446e0b958e61dcc9b1e6b853f28.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0f473335acfb8cf90e4f04d6f43c6d75e8624da5ff230469be5ac8271591533f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "43",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lugia",
+    "nationalPokedexNumbers": [
+      249
+    ],
+    "number": "20",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masako Yamashita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Thundershock",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "40",
+        "name": "Lightning Strike",
+        "text": "You may discard all Lightning Energy cards attached to Raichu. If you do, this attack does 80 damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Pikachu",
+    "evolvesTo": [],
+    "flavorText": "If the electric pouches in its cheeks become fully charged, both ears will stand straight up.",
+    "hp": 80,
+    "id": "neo3-21",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/eeab09ce88e02ebaa9421cada65aa4cffc123062e696e0faf3a5693c88856fc9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/316f337842532a1d16b9009f245038519e54eaee9f74399a10652ed94b8621d8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "39",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Raichu",
+    "nationalPokedexNumbers": [
+      26
+    ],
+    "number": "21",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Legendary Body",
+        "text": "As long as Raikou is your Active Pokémon, Raikou and Energy cards attached to it aren't affected by effects from Trainer cards other than Stadium cards. As long as this Power is active, discard any Trainer cards attached to Raikou. (This power works even if Raikou is Asleep, Confused, or Paralyzed.)",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Lightning",
+          "Lightning"
+        ],
+        "damage": "30",
+        "name": "Lightning Spark",
+        "text": "If your opponent has any Benched Pokémon, flip a coin. If heads, choose 1 of them and this attack does 20 damage to it. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "A Pokémon that races across the land while barking a cry that sounds like crashing thunder.",
+    "hp": 60,
+    "id": "neo3-22",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/421c37efc838c9a00be70cbd87ede9091690d87c7b7a4f2031d7440ba9f2d66e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d9360218cf96800a951b34bb65212c5084ca4383a22656c88bf9850fc645e3ab.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "26",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Raikou",
+    "nationalPokedexNumbers": [
+      243
+    ],
+    "number": "22",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Aya Kusube",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Attack",
+        "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Metal",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Agility",
+        "text": "Flip a coin. If heads, during your opponent's next turn, prevent all effects of attacks, including damage, done to Skarmory."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "After nesting in bramble bushes, the wings of its chicks grow hard from scratches by thorns.",
+    "hp": 60,
+    "id": "neo3-23",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cf65ff9810ba9f586e183ef3ba964362bb42d81fd8b84e942bfb1820736f15a2.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cb3fc4acf9d2e98cfeb9e5fbc4dd2becca75f3b839230ee6fd46965e01182e3c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "29",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Skarmory",
+    "nationalPokedexNumbers": [
+      227
+    ],
+    "number": "23",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Grass",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Darkness"
+        ],
+        "damage": "",
+        "name": "Swipe",
+        "text": "Flip a coin. If heads, discard all Trainer cards attached to your opponent's Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Quick Attack",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Weavile"
+    ],
+    "flavorText": "Its paws conceal sharp claws. If attacked, it suddenly extends the claws and startles its enemy.",
+    "hp": 60,
+    "id": "neo3-24",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5ca764dad407ffe0f784a26f7c74f9c84cb06b5b0ffecf8ae132acddebdf404b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b9b42d44e778d9719b4c5ac988061579632bc64359a26b610ce3dc4b92c36eb4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "32",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Sneasel",
+    "nationalPokedexNumbers": [
+      215
+    ],
+    "number": "24",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keita Komatsuya, CR CG gangs",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Confuse Ray",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Core Stream",
+        "text": "Choose an Energy type other than Colorless. This attack does 20 damage to each of your opponent's Pokémon with any Energy cards of that type attached to it. Don't apply Weakness and Resistance."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Staryu",
+    "evolvesTo": [],
+    "flavorText": "The center section of its body is called the core. It glows in a different color each time it is seen.",
+    "hp": 70,
+    "id": "neo3-25",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea6039e4ac76b4d7d189bfa987fe885ec183242e78fa69df30091b5592d84f13.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/51c5ca097a5a3affb684d786882ea5633e3ee7ff4eaa6cf5fb5c07171fcf4aaf.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "31",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Starmie",
+    "nationalPokedexNumbers": [
+      121
+    ],
+    "number": "25",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Mimic",
+        "text": "As long as Sudowoodo is your Active Pokémon, it copies all of the Defending Pokémon's attacks, including their costs. This power can't be used if Sudowoodo is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Slam",
+        "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It disguises itself as a tree to avoid attack. It hates water, so it will disappear if it starts raining.",
+    "hp": 60,
+    "id": "neo3-26",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/775177b628705447bfdf17c0df19753f8d729f6b3a9d2cd4f1afa1b1206de656.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/72258fbdc36bee4dc97d1e237c936b6d84bb1482b006fbf79823975ba74aea6b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "27",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Sudowoodo",
+    "nationalPokedexNumbers": [
+      185
+    ],
+    "number": "26",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Legendary Body",
+        "text": "As long as Suicune is your Active Pokémon, Suicune and Energy cards attached to it aren't affected by effects from Trainer cards other than Stadium cards. As long as this Power is active, discard any Trainer cards attached to Suicune. (This power works even if Suicune is Asleep, Confused, or Paralyzed.)",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Naoyo Kimura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "30+",
+        "name": "Crystal Wave",
+        "text": "Flip a coin. If heads, this attack does 30 damage plus 10 more damage. If tails, this attack does 30 damage and, if your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with the Defending Pokémon. (Do the damage before switching the Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "This Pokémon races across the land. It is said that north winds will somehow blow whenever it appears.",
+    "hp": 60,
+    "id": "neo3-27",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0955b03800a4c363576c32072456867778e175b422dcbe0d5c09b103ed3d0357.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a1df583d5b536d265efabf99f1844c657fb87ca4ca57b5509043d32a68792a51.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "25",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Suicune",
+    "nationalPokedexNumbers": [
+      245
+    ],
+    "number": "27",
+    "rarity": "Rare",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Toshinao Aoki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "20",
+        "name": "Electric Punch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Tail Shock",
+        "text": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Mareep",
+    "evolvesTo": [
+      "Ampharos"
+    ],
+    "flavorText": "Its fluffy fleece easily stores electricity. Its rubbery hide keeps it from being electrocuted.",
+    "hp": 70,
+    "id": "neo3-28",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c718526659db776e2fc8eb35b6093e123db5c271c0b3b9bc63ecfdc4b2fa294c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f68253d42a7a7342acca06dc8caeabf7b60fdda276c79de0a027f4479a31225e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "32",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Flaaffy",
+    "nationalPokedexNumbers": [
+      180
+    ],
+    "number": "28",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masako Yamashita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Screech",
+        "text": "Until the end of your next turn, if an attack damages the Defending Pokémon (after applying Weakness and Resistance), that attack does 20 more damage to the Defending Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Poison Bite",
+        "text": "If this attack damages the Defending Pokémon, the Defending Pokémon is now Poisoned and you remove a number of damage counters from Golbat equal to half that damage (rounded up to the nearest 10). If Golbat has fewer damage counters than that, remove all of them. Either way, the Defending Pokémon is now Poisoned."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Zubat",
+    "evolvesTo": [
+      "Crobat"
+    ],
+    "flavorText": "It can drink more than 10 ounces of blood at once. If it has too much, it gets heavy and flies clumsily.",
+    "hp": 60,
+    "id": "neo3-29",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9fb2b2a2bce69bd211a19a201fc95537af56ab3a2d2affae14b84bfb59443bac.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b41332f40eaf8a80a22d659199c6d1943b57ae241e23a258050d6cc00f7d7281.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "27",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Golbat",
+    "nationalPokedexNumbers": [
+      42
+    ],
+    "number": "29",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Time Travel",
+        "text": "If an opponent's attack would Knock Out Celebi, flip a coin. If heads, Celebi isn't Knocked Out and you shuffle it and all cards attached to it into your deck. This power doesn't work if Celebi is already Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Hironobu Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Psychic Damage",
+        "text": "Flip 3 coins. For each heads, put 1 damage counter on the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "This Pokémon wanders across time. Grass and trees flourish in the forests in which it has appeared.",
+    "hp": 50,
+    "id": "neo3-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d402707eb8649a838e4ebc8f6c97539ab6bbd6f4d493c8787d87fd42a7d4e8ef.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a6458ddec3a19c68dc56f9ae31828a4137958f7fa664f31e65c060c574ea5d59.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "16",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Celebi",
+    "nationalPokedexNumbers": [
+      251
+    ],
+    "number": "3",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yukiko Baba",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Earthquake",
+        "text": "Does 10 damage to each of your own Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "50",
+        "name": "Rock Tumble",
+        "text": "Don't apply Resistance."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Geodude",
+    "evolvesTo": [
+      "Golem"
+    ],
+    "flavorText": "With a free and uncaring nature, it doesn't mind if pieces break off while it rolls down mountains.",
+    "hp": 70,
+    "id": "neo3-30",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5ae08b65a3d1f19f92f51c620d95d528bb5e9b39f52b1d96bcf95ded3e229024.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b73a01b0ca5dd4df0e3b44c3d8c1e93b9af643a4c32e6cc9ee9a79b140c20d45.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "32",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Graveler",
+    "nationalPokedexNumbers": [
+      75
+    ],
+    "number": "30",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Tomokazu Komiya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Freezing Kiss Goodnight",
+        "text": "The Defending Pokémon is now Asleep."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "20+",
+        "name": "Strange Dance",
+        "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage and the Defending Pokémon is now Confused. If tails, this attack does 20 damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It rocks its body rhythmically. It appears to alter the rhythm depending on how it is feeling.",
+    "hp": 60,
+    "id": "neo3-31",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9f68ecb00a49b1a6879a2ab4bb509b49ce57f66cffbc0a40c9893ce8cba37eb3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/038210f8673fe2161d0b406c053429ea83f4b9e06575056f46462ee79635b058.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "20",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jynx",
+    "nationalPokedexNumbers": [
+      124
+    ],
+    "number": "31",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Submerge",
+        "text": "Once during your turn (before your attack), you may change Lanturn's type to Water until the end of your turn. This power can't be used if Lanturn is Asleep, Confused, or Paralyzed. If Lanturn becomes Asleep, Confused, or Paralyzed after you have used this power, its type changes back to Lightning.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Lightning",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Blinding Light",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Chinchou",
+    "evolvesTo": [],
+    "flavorText": "It blinds prey with an intense burst of light, then swallows the immobilized prey in a single gulp.",
+    "hp": 80,
+    "id": "neo3-32",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/60c7222168da1631212110c39506c637ca35935d02a6c29a6d18115a07c9dbfb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0c365b6b0aff0a2cb429ebe9a54d9c4b680977d27e42676f74e40c3daf737a6c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "31",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lanturn",
+    "nationalPokedexNumbers": [
+      171
+    ],
+    "number": "32",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Magma Pool",
+        "text": "If Magcargo is your Active Pokémon and moves to the Bench, remove 1 Fire Energy card attached to Magcargo, if any, and attach it to the new Active Pokémon. (You can't choose an Energy card that you used to pay the Retreat Cost.)",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "40+",
+        "name": "Lava Flow",
+        "text": "You may discard any number of Fire Energy cards attached to Magcargo when you use this attack. If you do, this attack does 40 damage plus 20 more damage for each Fire Energy card you discarded in this way."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Slugma",
+    "evolvesTo": [],
+    "flavorText": "The shell on its back is just skin that has cooled and hardened. It breaks easily with a slight touch.",
+    "hp": 80,
+    "id": "neo3-33",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3733b30d7357da3232b64cb1e4ed187eaf3a51b48b35b2a863c115f0aee11d83.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5eac4c4ef0458c503d8f943e5996d262208e5ad3f332ffd3d5fb56105c3cc635.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "48",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Magcargo",
+    "nationalPokedexNumbers": [
+      219
+    ],
+    "number": "33",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Tomokazu Komiya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Constrict",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Water",
+          "Water"
+        ],
+        "damage": "40",
+        "name": "Octazooka",
+        "text": "Flip a coin. If heads, whenever the Defending Pokémon attacks, your opponent flips a coin. If tails, that attack does nothing. (Benching or evolving that Pokémon ends this effect.)"
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Remoraid",
+    "evolvesTo": [],
+    "flavorText": "It traps enemies with its suction cupped tentacles then smashes them with its rockhard head.",
+    "hp": 80,
+    "id": "neo3-34",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea8957b75099b6782e93ad885da0e70eafa12df49418b32facecb6123f4ea655.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5129552082f5e748bb8bb37e29b2dd43df8289812ffe35e4ee12c7e36db47aa4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "43",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Octillery",
+    "nationalPokedexNumbers": [
+      224
+    ],
+    "number": "34",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Allergic Pollen",
+        "text": "As long as Parasect is in play, cards in any player's discard piles are not affected by attacks or Pokémon Powers. This power stops working if Parasect becomes Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "30",
+        "name": "Sleep Pinchers",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Paras",
+    "evolvesTo": [],
+    "flavorText": "It stays mostly in dark, damp places, the preference not of the bug, but of the big mushrooms on its back.",
+    "hp": 60,
+    "id": "neo3-35",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a3876b6a6098bf7d379a94dda2e9ce62e218c83fd6bcb016d70e407c9a355133.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e18acc773d6596f82f93ff14a4a2908416875a9abc043e39e8c5b4f675ff6c80.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "30",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Parasect",
+    "nationalPokedexNumbers": [
+      47
+    ],
+    "number": "35",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Nap",
+        "text": "Remove 3 damage counters from Piloswine. If it has fewer damage counters than that, remove all of them."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Fighting",
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "80",
+        "name": "High-Speed Charge",
+        "text": "Piloswine does 30 damage to itself. Piloswine can't use this attack during your next turn."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": "Swinub",
+    "evolvesTo": [
+      "Mamoswine"
+    ],
+    "flavorText": "If it charges at an enemy, the hairs on its back stand up straight. It is very sensitive to sound.",
+    "hp": 90,
+    "id": "neo3-36",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1dfa0f53c71ed50968c72462c4dac3f7eb6bafa9186416e0ac95bad2b7fe2954.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e2a8e6b20414bc09d39ca26398535ebe9de71434c5f6a8ec6f8838e2643eb37b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "41",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Piloswine",
+    "nationalPokedexNumbers": [
+      221
+    ],
+    "number": "36",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Miki Tanaka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10+",
+        "name": "Rising Lunge",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage. If tails, this attack does 10 damage."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "damage": "20+",
+        "name": "Horn Swipe",
+        "text": "Flip 2 coins. If both are heads, this attack does 20 damage plus 40 more damage. If 1 or both of them are tails, this attack does 20 damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Goldeen",
+    "evolvesTo": [],
+    "flavorText": "Using its horn, it bores holes in riverbed boulders, making nests to prevent its eggs from washing away.",
+    "hp": 70,
+    "id": "neo3-37",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d1619da0e87c1155753c43119cdbdc33686b0d513d61eb64ea7c17c4f1e5a96b.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b2e8206e4d3befc6bb56b2e0dfa9dd448b744a75f08d62a495c46ea1134f274a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "29",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Seaking",
+    "nationalPokedexNumbers": [
+      119
+    ],
+    "number": "37",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yukiko Baba",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Terrorize",
+        "text": "If the Defending Pokémon is a Basic Pokémon, choose 1 of its attacks. That Pokémon can't use that attack during your opponent's next turn."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Overhead Toss",
+        "text": "If you have any Benched Pokémon, flip a coin. If tails, this attack does 10 damage to 1 of them. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Those who stare at its antlers will gradually lose control of their senses and be unable to stand.",
+    "hp": 60,
+    "id": "neo3-38",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b4bcfae75fa55d4c0eec05a42053c40eabd5ed59acc602206a2f0bb2d4726f9c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2c746158efa4390d63bfc4177ec9a2005efe84a521b2c6958bc688e8dc4d4aa8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "27",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Stantler",
+    "nationalPokedexNumbers": [
+      234
+    ],
+    "number": "38",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "[Bear]",
+        "text": "Once during your turn (before your attack), you may move 1 damage counter from 1 of your Pokémon with Unown in its name to Unown [B]. This power can't be used if Unown [B] has 10 HP left. This power can be used even if Unown [B] is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "CR CG gangs",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Hidden Power",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Their shapes look like hieroglyphs on ancient tablets. It is said that the two are somehow related.",
+    "hp": 50,
+    "id": "neo3-39",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d8765dd7226fa6bcf883b1c38a84e3306375148b47c025556cb7abd66bac27d4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6163b1938a8271092d1ddb27ec093da91d6dedf70288a50cd2101f08230e9ab5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "19",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Unown [B]",
+    "nationalPokedexNumbers": [
+      201
+    ],
+    "number": "39",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You may have up to 4 Basic Pokémon cards in your deck with Unown in their names."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Shin-ichi Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "20",
+        "name": "Triggered Poison",
+        "text": "If your opponent attaches an Energy card to the Defending Pokémon during his or her next turn, that Pokémon becomes Poisoned."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Cross Attack",
+        "text": "Flip 4 coins. This attack does 20 damage times the number of heads. If you get 2 or more heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Golbat",
+    "evolvesTo": [],
+    "flavorText": "It flies so silently through the dark on its four wings that it may not be noticed even when nearby.",
+    "hp": 90,
+    "id": "neo3-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2f6519dea169fe7f2a617806a482cd4ac8e85077a32d52f0c295daeeb412d6ca.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d7b22fd47f4dbff29febe4e290318ce6f2c5eaae8424f8a65810e8ea3049b8bb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "51",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Crobat",
+    "nationalPokedexNumbers": [
+      169
+    ],
+    "number": "4",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "[Yield]",
+        "text": "Once during your turn (before your attack), you may flip a coin. If heads, search your deck for a Psychic Energy card and attach it to 1 of your Pokémon with Unown in its name. Shuffle your deck afterward. This power can be used even if Unown [Y] is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "CR CG gangs",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Hidden Power",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Their shapes look like hieroglyphs on ancient tablets. It is said that the two are somehow related.",
+    "hp": 40,
+    "id": "neo3-40",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1dd5292c2274b1fdc3bb4ca3ef4acafcd95366f88fedb4108763524b2c103446.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dc7c2192fa6094b3270ebf80e8e8647d5db742b7f821392d9dc1e7b871dfd641.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "12",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Unown [Y]",
+    "nationalPokedexNumbers": [
+      201
+    ],
+    "number": "40",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You may have up to 4 Basic Pokémon cards in your deck with Unown in their names."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Grab",
+        "text": "Choose a Trainer card attached to 1 of your opponent's Pokémon. Your opponent shuffles that card into his or her deck."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Tail Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Ambipom"
+    ],
+    "flavorText": "It lives atop tall trees. When leaping from branch to branch, it deftly uses its tail for balance.",
+    "hp": 40,
+    "id": "neo3-41",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/610196260100a06a9edb0fd3dce69aed262ae3f540c3da00ae3f86bccabecbb9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1f0295a56aa1ec2f59990193ecf8281fbe6ea93f226cba3219ed9912f8759d2a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "19",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Aipom",
+    "nationalPokedexNumbers": [
+      190
+    ],
+    "number": "41",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "10+",
+        "name": "Positive Ion",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage. If tails, this attack does 10 damage."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Negative Ion",
+        "text": "If the Defending Pokémon attacks Chinchou during your opponent's next turn, any damage done to Chinchou is reduced by 10 (before applying Weakness and Resistance). (Benching or evolving either Pokémon ends this effect.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Lanturn"
+    ],
+    "flavorText": "On the dark ocean floor, its only means of communication is its constantly flashing lights.",
+    "hp": 50,
+    "id": "neo3-42",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c16ec1e5aabb764153e307355f88d25e5ba6d5872ce286f2c7694530dab6e479.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/90dde52a17bc8227483fee52e4c809194958eabee30ef6384bce979bc357b97f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "13",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Chinchou",
+    "nationalPokedexNumbers": [
+      170
+    ],
+    "number": "42",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Miki Tanaka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Gust",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Colorless",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Leek Jab",
+        "text": "This attack can't be used during your next turn. (Benching Farfetch'd ends this effect.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Sirfetch'd"
+    ],
+    "flavorText": "If anyone tries to disturb where the essential plant sticks grow, it uses its own stick to thwart them.",
+    "hp": 50,
+    "id": "neo3-43",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/80fac45f09ea36bd756a7b6c539da902d9ef5222e943721fe97578698e36b09f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/162f71aa07a70578dd26df8bd6827c982428adf5b8245a5a545bc54fe57681a3.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "22",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Farfetch'd",
+    "nationalPokedexNumbers": [
+      83
+    ],
+    "number": "43",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masako Yamashita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fighting"
+        ],
+        "damage": "20",
+        "name": "Knuckle Punch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Graveler"
+    ],
+    "flavorText": "It uses its arms to steadily climb steep mountain paths. It swings its fists around if angered.",
+    "hp": 40,
+    "id": "neo3-44",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/25f3c84543cc89909a67be5a8dd38fa0250d981099cdafcac65dbfefe5843bc4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c4dd024503caf15fd680b6118f32cc13a8abc7118fbce819c28c77abfeaac71f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "14",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Geodude",
+    "nationalPokedexNumbers": [
+      74
+    ],
+    "number": "44",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yuka Morii",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fin Smack",
+        "text": "Flip 2 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Seaking"
+    ],
+    "flavorText": "Its dorsal, pectoral and tail fins wave elegantly in the water. That is why it is known as the water dancer.",
+    "hp": 40,
+    "id": "neo3-45",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/478ce27c8b6da76b2aa5809c3178142255254c9e18e745dec8a3a0bce97f330e.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0faf13f0983b49e27db270e57b5c2b2a2cefe82562ccf822acae02f87afc917a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "14",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Goldeen",
+    "nationalPokedexNumbers": [
+      118
+    ],
+    "number": "45",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hironobu Yoshida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Call for Family",
+        "text": "Search your deck for a Basic Pokémon card named Murkrow and put it onto your Bench. Shuffle your deck afterward. (You can't use this attack if your Bench is full.)"
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Flock Attack",
+        "text": "Flip a number of coins equal to the number of Murkrows on your Bench. This attack does 10 damage plus 10 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Honchkrow"
+    ],
+    "flavorText": "Feared and loathed by many, it is believed to bring misfortune to all those who see it at night.",
+    "hp": 40,
+    "id": "neo3-46",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ea1d29efac0d9a70facb3f8eb7e4ba0393ebad02ddd948f15e9aa8e0822a573d.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/387e81802b2bfa49481cc194511120aea15105291b7e3020f822e0ed5a6038c6.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "21",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Murkrow",
+    "nationalPokedexNumbers": [
+      198
+    ],
+    "number": "46",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Sleep Spore",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Scratch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Parasect"
+    ],
+    "flavorText": "It is doused with mushroom spores when it is born. As its body grows, mushrooms sprout from its back.",
+    "hp": 40,
+    "id": "neo3-47",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5fc4322c8ba10ccc28c7bfbf79bc57f55f1ac876aa73a74d3ab437f0f424afb3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/24b40e75607f93afc6f1c35b918bdc5b556b1a3c4dce001a22ae28c054b4bc11.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "10",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Paras",
+    "nationalPokedexNumbers": [
+      46
+    ],
+    "number": "47",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yuka Morii",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "30",
+        "name": "Mud Slap",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Whirlpool",
+        "text": "If the Defending Pokémon has any Energy cards attached to it, choose 1 of them and discard it."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Wooper",
+    "evolvesTo": [],
+    "flavorText": "Due to its relaxed and carefree attitude, it often bumps its head on boulders and boat hulls as it swims.",
+    "hp": 70,
+    "id": "neo3-48",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a03fdfc2e8c9e48b835e295394ae192fb1d3baeea3e379d251cc4fd2d9714e43.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d084709908b00d25123f0247c26b9d511e2ad5bed2acca078a460f66a9b7c36f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "35",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Quagsire",
+    "nationalPokedexNumbers": [
+      195
+    ],
+    "number": "48",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Sumiyoshi Kizuki",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Poison Sting",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Needle Storm",
+        "text": "Flip a coin until you get tails. This attack does 20 damage times the number of heads you get."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "To fire its poison spikes, it must inflate its body by drinking over 2.6 gallons of water all at once.",
+    "hp": 60,
+    "id": "neo3-49",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/344d2dc6c99f8f206197cf02cfbd02fed214caf675b6cd7b38771e7b119c26c8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/cdfdd86f4a58e6b001ab2d110ca7afe0571a26fce2a94720676fc78a327c1e83.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "30",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Qwilfish",
+    "nationalPokedexNumbers": [
+      211
+    ],
+    "number": "49",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Tomokazu Komiya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Present",
+        "text": "Flip 3 coins. If exactly 1 is heads, this attack does 40 damage. If exactly 2 are heads, remove 3 damage counters from the Defending Pokémon. If the Defending Pokémon has fewer damage counters than that, remove all of them. If all 3 are heads, this attack does 60 damage. If all 3 are tails, remove all damage counters from the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It carries food all day long. There are tales about lost people who were saved by the food it had.",
+    "hp": 60,
+    "id": "neo3-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/bca4c445532e0756251ced04e05089efeffb913af1a54bbb2d9fe07805089a05.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7d0cfec88080e7bb90e3abe0698a3768f930a0c37d69deb2b9c8ac140a230a06.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "34",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Delibird",
+    "nationalPokedexNumbers": [
+      225
+    ],
+    "number": "5",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Miki Tanaka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Sharpshooting",
+        "text": "Flip a coin. If heads, choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. Don't apply Weakness and Resistance."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Octillery"
+    ],
+    "flavorText": "It has superb accuracy. The water it shoots out can strike even moving prey from more than 300 feet.",
+    "hp": 40,
+    "id": "neo3-50",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/74a7eed5eaaa87dccdb354f784eec6165c1c68b84a896e818bcdf26aa1de6663.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b3f696c0612a7176832813d5a6d6cac65a39521ef18df83d84c0c1cc19ecca26.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "15",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Remoraid",
+    "nationalPokedexNumbers": [
+      223
+    ],
+    "number": "50",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Hard Shell",
+        "text": "Whenever an attack (including your own) does 40 or less damage to Shuckle (after applying Weakness and Resistance), reduce that damage to 10. (Any other effects of attacks still happen.) This power stops working while Shuckle is Asleep, Confused, or Paralyzed.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Yuka Morii",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Toxic Saliva",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned. It now takes 20 Poison damage instead of 10 after each player's turn (even if it was already Poisoned)."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It stores berries inside its shell. To avoid attacks, it hides beneath rocks and remains completely still.",
+    "hp": 40,
+    "id": "neo3-51",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/74b17a2a1b9df1d80503e900bf41464a67027d53f7eb08ec41236334f6d974a8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d94f7f0bfd3d6de14d43d537de641b4375597a959a1b8b1f3a086f74b6baf7cb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "28",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shuckle",
+    "nationalPokedexNumbers": [
+      213
+    ],
+    "number": "51",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Hop",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "10",
+        "name": "Mysterious Powder",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Hoppip",
+    "evolvesTo": [
+      "Jumpluff"
+    ],
+    "flavorText": "It spreads its petals to absorb sunlight. It also floats in the air to get closer to the sun.",
+    "hp": 60,
+    "id": "neo3-52",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3a57ebe5da28920a22668bbe7bdcce31bea088e06b88eaa1fa85e9e026696147.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/aa54d4291cf308554aa076e4bd611d2865246da839a778fea3b66d6c7cfd1b02.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "29",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Skiploom",
+    "nationalPokedexNumbers": [
+      188
+    ],
+    "number": "52",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "10",
+        "name": "Flare",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Magma Ring",
+        "text": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Magcargo"
+    ],
+    "flavorText": "It never sleeps. It has to keep moving because if it stopped, its magma body would cool and harden.",
+    "hp": 50,
+    "id": "neo3-53",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/622ea5e85eb24e65ebed5c4678c48959f8933a54eec7d1d038d902c01d6b09d9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c3603a7e51872217edddbfede36b011df7a17038701da4625604307b2c466070.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "27",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Slugma",
+    "nationalPokedexNumbers": [
+      218
+    ],
+    "number": "53",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Psykiss",
+        "text": "Flip a coin. If heads, choose a Special Energy card attached to 1 of your opponent's Pokémon. Your opponent shuffles that card into his or her deck."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Jynx"
+    ],
+    "flavorText": "It always rocks its head slowly backwards and forwards as if it is trying to kiss someone.",
+    "hp": 30,
+    "id": "neo3-54",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2000570ec2b3e134d7019bdbd8c990f98f37bb3d24773a0737ba31a8b385f769.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/79d3d7c10fbaaa34b6f5b22851dcb2c025fd5ce759c5395e443143eb8c885751.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "6",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Smoochum",
+    "nationalPokedexNumbers": [
+      238
+    ],
+    "number": "54",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "If this Baby Pokémon is your Active Pokémon and your opponent announces an attack, your opponent flips a coin (before doing anything else). If tails, your opponent's turn ends."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Baby"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Tomokazu Komiya",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Bite",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Raging Headbutt",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 10 damage times the number of damage counters on Snubbull. If tails, this attack does 10 damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Granbull"
+    ],
+    "flavorText": "It has an active, playful nature. Many people like to frolic with it because of its affectionate ways.",
+    "hp": 50,
+    "id": "neo3-55",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d69c5d866474391ce2ce1b81a3fba44059c7d5bdaf9ee34812fd57f176f3a30c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/394a02daec26a742508c7c69937fbae8217d8f27a612ca3c6caae2fae5ac11c4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "21",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Snubbull",
+    "nationalPokedexNumbers": [
+      209
+    ],
+    "number": "55",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "10",
+        "name": "Bubblebeam",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Starmie"
+    ],
+    "flavorText": "At night, the center of its body slowly flickers with the same rhythm as a human heartbeat.",
+    "hp": 40,
+    "id": "neo3-56",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ec36f590bdc6b37ef85868efcf04ff96b2de83663b57820e33b6d17b9a230fd3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/efa9a8db04ea72068556db1d7274bbbba4efc3ba8f5ffe8d689fb849e30eff0f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "13",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Staryu",
+    "nationalPokedexNumbers": [
+      120
+    ],
+    "number": "56",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Miki Tanaka",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Tackle",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fighting",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Take Down",
+        "text": "Swinub does 10 damage to itself."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Piloswine"
+    ],
+    "flavorText": "If it smells something enticing, it dashes headlong off to find the source of the aroma.",
+    "hp": 40,
+    "id": "neo3-57",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/26a20b5a8928f5b9fca8c46097848c198a0ee19ece043f9d6941d4ab2f8180ae.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8272a1b661bdec9f0f98ddff9d33a61e531af850691d608fe80b332999670d3f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "10",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Swinub",
+    "nationalPokedexNumbers": [
+      220
+    ],
+    "number": "57",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Lightning",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "[Keep]",
+        "text": "Your opponent's attacks, Pokémon Powers, and Trainer cards can't discard Energy cards from your Pokémon with Unown in their names. (Any other effects still happen.)",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "CR CG gangs",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10",
+        "name": "Hidden Power",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Their shapes look like hieroglyphs on ancient tablets. It is said that the two are somehow related.",
+    "hp": 40,
+    "id": "neo3-58",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/04e7709bd95b82afc5a3a433c369e094037278c11662a057308728dd26f909cd.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8265eb7b2d3497bdce470678ab63457cb4ca44111db68e28e38db213a17f189b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "14",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Unown [K]",
+    "nationalPokedexNumbers": [
+      201
+    ],
+    "number": "58",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You may have up to 4 Basic Pokémon cards in your deck with Unown in their names."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Yukiko Baba",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Bite",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Poison Spray",
+        "text": "The Defending Pokémon is now Poisoned."
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Golbat"
+    ],
+    "flavorText": "While flying, it constantly emits ultrasonic waves from its mouth to check its surroundings.",
+    "hp": 40,
+    "id": "neo3-59",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/dc28ff5e4178d5d1a1c8dda5d523f0047bd7c1b17e7cab630fc7114288f498a5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6d2f46262b714faaa9a87b8d6c0899fd3bfb3b47448361b044b1e7b709dae74b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "13",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zubat",
+    "nationalPokedexNumbers": [
+      41
+    ],
+    "number": "59",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [
+      {
+        "name": "Howl",
+        "text": "When you play Entei from your hand, you may discard the top 5 cards of your deck. (If you have fewer cards in your deck than that, discard all of them.) If any of those are Fire Energy cards, attach them to any of your Fire Pokémon of your choice. Using this power ends your turn.",
+        "type": "Pokémon Power"
+      }
+    ],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "60",
+        "name": "Searing Flames",
+        "text": "Discard 2 Fire Energy cards attached to Entei or this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Volcanoes erupt when it barks. Unable to restrain its extreme power, it races headlong around the land.",
+    "hp": 80,
+    "id": "neo3-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9bf084d1d046e8609a358929adf2a77b3a710100fe032a94481878708e4bc2fb.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/2865db09803cc738a245b7e5582e850027e9cf04b1dfd4077c3b50b0fdaaeaaa.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "38",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Entei",
+    "nationalPokedexNumbers": [
+      244
+    ],
+    "number": "6",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "neo3-60",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c2a109ac6fa49bd8a80cd4f66bbd3c607d4f95b0b4f671efcd47d28a4bbed169.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8484d2bae953a783bcac406bffcfc55dfbc604301c798b317362b29ffe0cf5a5.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Balloon Berry",
+    "nationalPokedexNumbers": [],
+    "number": "60",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Attach Balloon Berry to 1 of your Pokémon that doesn't have a Pokémon Tool attached to it.",
+      "When the Pokémon Balloon Berry is attached to retreats, discard Balloon Berry instead of discarding Energy cards."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Pokémon Tool"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "neo3-61",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5443dd87b3b5b2b4ec0fd64ea742a2c023e28db8aa67e36ee41aee84077bb903.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/15da471c3cc91b7a1aef788d4396afb828efe4664737f3db892e229120c15759.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Healing Field",
+    "nationalPokedexNumbers": [],
+    "number": "61",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play.",
+      "Once during each player's turn, he or she may flip a coin. If heads, that player removes 2 damage counters from his or her Active Pokémon (1 if it only has 1)."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "neo3-62",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/69900ac3fc862331bdd7b6eedb0ff32616c4761459f595b66e7351ad609c7706.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/7cca75ce6000741b4a38b183fb8b0d914a4fce898236a515fd9016078be4aff8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pokémon Breeder Fields",
+    "nationalPokedexNumbers": [],
+    "number": "62",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip a coin for 1 or 2 of your non-Baby Pokémon that can evolve. For each heads, search your deck for a later-Stage card that matches that Pokémon. Then put that card into your hand. Shuffle your deck afterward."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "neo3-63",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/be5332283da8add8c78995362466ea8217acf39482a4e10ea743045f29d52f31.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c3758f6649996259f2a136bda241661ef87dca7520c01780b240917686dd2b69.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Rocket's Hideout",
+    "nationalPokedexNumbers": [],
+    "number": "63",
+    "rarity": "Uncommon",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "This card stays in play when you play it. Discard this card if another Stadium card comes into play.",
+      "Each Pokémon in play with Dark in its name (even your opponent's) gets +20 HP."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stadium"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "neo3-64",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e584ca1d90ee724a1ea3433248c22a5a71157469c358bf2ce3b8a24d65b8d779.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6020fb779971aac50986752e5ba65c31a5520bcc00368b80dd5cfee6c50d943f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Old Rod",
+    "nationalPokedexNumbers": [],
+    "number": "64",
+    "rarity": "Common",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Flip 2 coins. If both are heads, put a Baby Pokémon, Basic Pokémon, or Evolution card from your discard pile into your hand. If both are tails, put a Trainer card from your discard pile into your hand."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Water",
+          "Fighting",
+          "Fighting"
+        ],
+        "damage": "30+",
+        "name": "Outrage",
+        "text": "Flip a coin. If heads, this attack does 30 damage plus 10 more damage for each damage counter on Shining Gyarados. If tails, this attack does nothing."
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "50",
+        "name": "Devastate",
+        "text": "Discard 2 Fire Energy cards attached to Shining Gyarados or this attack does nothing. This attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Then, flip a coin. If heads, choose 1 Energy card attached to each of your opponent's Pokémon that has any Energy cards attached to it and discard those Energy cards."
+      }
+    ],
+    "convertedRetreatCost": 3,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Once it appears, it goes on a rampage. It remains enraged until it demolishes everything around it.",
+    "hp": 100,
+    "id": "neo3-65",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/6621b39a78a2034b1b7ae3871f76f07c59cb44557e1d008607c8ff0fd7ab2846.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/5b182891ac8e44bbaad9fbf7baf0a13743287663b84574de9f450fe6e40d943d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "62",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shining Gyarados",
+    "nationalPokedexNumbers": [
+      130
+    ],
+    "number": "65",
+    "rarity": "Rare Shining",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Shining Gyarados in your deck."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Grass",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Water"
+        ],
+        "damage": "",
+        "name": "Gold Scale",
+        "text": "Your opponent may draw 2 cards. Either way, you may draw 2 cards."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Dragon Bond",
+        "text": "Search your deck for a card named Gyarados, Dark Gyarados, or Shining Gyarados. Show it to your opponent and put it into your hand. Shuffle your deck afterward."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Gyarados"
+    ],
+    "flavorText": "An underpowered, pathetic Pokémon. It may jump high on rare occasions, but never more than seven feet.",
+    "hp": 30,
+    "id": "neo3-66",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/36c27419e5c38eaff655d473c079812515de575a6782babe9c3761484c762962.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/78164d303426ceded09cf84272742226d954cfae77245c0e35eb6acf409f6a0d.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "11",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Shining Magikarp",
+    "nationalPokedexNumbers": [
+      129
+    ],
+    "number": "66",
+    "rarity": "Rare Shining",
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [
+      "You can't have more than 1 Shining Magikarp in your deck."
+    ],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kimiya Masago",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "",
+        "name": "Stoke",
+        "text": "You may search your deck for a Fire Energy card and attach it to Ho-Oh. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "",
+        "name": "Sacred Fire",
+        "text": "Flip a coin. If heads, choose 1 of your opponent's Pokémon. This attack does 40 damage to that Pokémon. Don't apply Weakness and Resistance."
+      },
+      {
+        "convertedEnergyCost": 5,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire",
+          "Fire"
+        ],
+        "damage": "90",
+        "name": "Dive Bomb",
+        "text": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Legends claim this Pokémon flies the world's skies continuously on its magnificent seven colored wings.",
+    "hp": 90,
+    "id": "neo3-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8cb735f97491d9c2bf2df99bea5207708dffa0adf3db22f906e2c0fbf90819f9.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/569791d9ac494bb0cebd9381c5a47b892a3994dcb72e64a3b2ea86e84bd3cb85.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "45",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Ho-oh",
+    "nationalPokedexNumbers": [
+      250
+    ],
+    "number": "7",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Mitsuhiro Arita",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Fire"
+        ],
+        "damage": "20",
+        "name": "Dark Flame",
+        "text": "Discard 1 Fire Energy card attached to Houndoom or this attack does nothing. If there are any Darkness Energy cards in your discard pile, attach 1 of them to Houndoom."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Darkness",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30+",
+        "name": "Black Fang",
+        "text": "Flip a number of coins equal to the number of Darkness Energy attached to Houndoom. This attack does 30 damage plus 10 more damage for each heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Houndour",
+    "evolvesTo": [],
+    "flavorText": "Upon hearing its eerie howls, other Pokémon get the shivers and head straight back to their nests.",
+    "hp": 70,
+    "id": "neo3-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/34d1b3fb92580829fe40dcea9e3ab3d0f132a55798d4902745e50fb363a91a09.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/584efa4e16f069a5e37376531db41e2a6c7e0619a0e21fba00bc849fa651e670.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "35",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Houndoom",
+    "nationalPokedexNumbers": [
+      229
+    ],
+    "number": "8",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "",
+        "name": "Evolutionary Spore",
+        "text": "Choose any number of your Hoppips and Skiplooms. Then, for each Pokémon you chose in this way, you may search your deck for a card that evolves from that Pokémon and attach it to that Pokémon. (This counts as evolving those Pokémon.) Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "30",
+        "name": "Solarbeam",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": null,
+    "evolvesFrom": "Skiploom",
+    "evolvesTo": [],
+    "flavorText": "Drifts on seasonal winds and spreads its cotton-like spores all over the world to make more offspring.",
+    "hp": 70,
+    "id": "neo3-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4416322fce2ed93332f810becbd80cb310ecb58fd8535bcd9e532d1bdd6bd55c.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d7c87cbe80a32208eaf8cc4fea1bc65dd2d7036be5fe9b7061ac0202a065f419.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/neo3.json",
+          "kind": "baseline",
+          "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": "37",
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Jumpluff",
+    "nationalPokedexNumbers": [
+      189
+    ],
+    "number": "9",
+    "rarity": "Rare Holo",
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "neo3",
+    "sources": [
+      {
+        "id": "cards/en/neo3.json",
+        "kind": "baseline",
+        "sha256": "b06588f41d8c41d40da1b394a2cd282557f1f059782e34344e5ae3023b8df002",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 2"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  }
+]

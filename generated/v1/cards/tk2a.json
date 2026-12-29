@@ -1,0 +1,1149 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kouki Saitou",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Call for Family",
+        "text": "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Metal Ball",
+        "text": "Put 1 damage counter on the Defending Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Metang"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2a-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3254c33c047303e711e6de45ae5bfe40dfb8d2c655c0c5db8ad296f650e726fa.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/35eecb4fc011ed4700e119d0700a24e405c7d14435cd23e87a25ee87fbf0d6ef.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Beldum",
+    "nationalPokedexNumbers": [
+      374
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2a-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fab9c3a39a12742bd24f0e32ac028456100274132004d7528dec5699e8175a79.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/fc3714c57b377a0d94d4bf0d72b1a307ab04f23a33e486589374bb527b234b3b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Professor Cozmo's Discovery",
+    "nationalPokedexNumbers": [],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card.",
+      "Flip a coin. If heads, draw the bottom 3 cards of your deck. If tails, draw the top 2 cards of your deck."
+    ],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Supporter"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2a-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0d50d0e897d349e6c1e674cee935a38cac74ec44a696f1e4bda9cabddf403bab.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/639ceab2b98f02629bb0a3c9af0cac72ae6c0e911e9f175b84273b95344a6936.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Lightning Energy",
+    "nationalPokedexNumbers": [],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": null,
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2a-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/f1ac320c4cea3df289afa1dda38ff4c7377c73238af69589a59c389f7c9bf3b3.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ed91c868064c00940b51855a5244ddc3cbe48c8fa3054235bd3841d72cf412a8.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Psychic Energy",
+    "nationalPokedexNumbers": [],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Energy",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hiroki Fuchino",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Lightning"
+        ],
+        "damage": "",
+        "name": "Recharge",
+        "text": "Search your deck for a Lightning Energy card and attach it to Electrike. Shuffle your deck afterward."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Quick Attack",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Manectric"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2a-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e8fce644bcec5540950822d411baff9419b4d0c84111ec8ce8cf5ec3555888b4.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0030c389a9e704afad0745e565e85f115f101b93a82681811a570138f4103936.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Electrike",
+    "nationalPokedexNumbers": [
+      309
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Atsuko Nishida",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Snap Tail",
+        "text": "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "40",
+        "name": "Psypunch",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": "Spoink",
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 70,
+    "id": "tk2a-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/86f99406ebf4b4adf3f0e881a83b0121a3c8774ebed0515cf640c0705f426e14.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/c07f2e0d8ec276bc3eeaf3cdcf17b119a2cfd2c9a2dd575af70fa5e0695a2406.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Grumpig",
+    "nationalPokedexNumbers": [
+      326
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Masakazu Fukuda",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Collect",
+        "text": "Draw a card."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Cat Kick",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Persian"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2a-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/50bec6e3dbd20790143edeaeb632b133527807b7721b3734a7b8f721f7137e63.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/44853d8f4f2b3c87620d5bf6d0d047fcd961c4b6eefb69aa299efb2f48285088.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Meowth",
+    "nationalPokedexNumbers": [
+      52
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Hisao Nakamura",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Psychic",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Psychic Boom",
+        "text": "Does 10 damage plus 10 more damage for each Energy attached to the Defending Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "40+",
+        "name": "Quick Blow",
+        "text": "Flip a coin. If heads, this attack does 40 damage plus 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": "Beldum",
+    "evolvesTo": [
+      "Metagross"
+    ],
+    "flavorText": null,
+    "hp": 80,
+    "id": "tk2a-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/71abcbba9295ccc887e36ec8290a1033b37e2e7d6cc1543b86ce77ee84da7652.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/8371c3c80d8a3e419fdf2ae303e0b59e568571e9a8581806d1214150291ace44.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Metang",
+    "nationalPokedexNumbers": [
+      375
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Stage 1"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Katsura Tabata",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Pickup Power",
+        "text": "Search your discard pile for an Energy card, show it to your opponent, and put it in your hand"
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Rear Spark",
+        "text": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": 60,
+    "id": "tk2a-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b00ddd8283158bb1ac11979c6103e0c837751790a1660f083565ac4bfdbcbce7.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9c3c9c64ab530bc3683fef54e998a92a3ad17fb1d4e268d86af557ee24b9d8bd.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Plusle",
+    "nationalPokedexNumbers": [
+      311
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Metal",
+        "value": "-30"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "10+",
+        "name": "Knock Away",
+        "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Grumpig"
+    ],
+    "flavorText": null,
+    "hp": 50,
+    "id": "tk2a-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/73f9266066684db41cebb64f5e0af58f704006bf77a3bbe0b5abef4fe37b43a0.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ae98e7632496ac06f52627245e5cbf960dd0865556c7be17cd337920e26a381f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Spoink",
+    "nationalPokedexNumbers": [
+      325
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kai Ishikawa",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2a-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/1a360b93d4e00e4e82e33055da567a61f30faac1486ba5081825a40cb5646162.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/646958bd23907ff9319873d27d094ef76621a5dc4f48eaadc23b697524c0c57a.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Energy Search",
+    "nationalPokedexNumbers": [],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward"
+    ],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Keiji Kinebuchi",
+    "attacks": [],
+    "convertedRetreatCost": null,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": null,
+    "hp": null,
+    "id": "tk2a-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b6acc26d356758c1549120623ff4c5cd2b79c7ed5d99146013cce6bf9de89942.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9903983c25bc039e5f2a9e9839e14096a5a5376ffc4991597644e47093a849dc.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/tk2a.json",
+          "kind": "baseline",
+          "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Potion",
+    "nationalPokedexNumbers": [],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [],
+    "rules": [
+      "Remove 2 damage counters from 1 of your Pokémon (remove 1 damage counter if that Pokémon has only 1)."
+    ],
+    "setId": "tk2a",
+    "sources": [
+      {
+        "id": "cards/en/tk2a.json",
+        "kind": "baseline",
+        "sha256": "571a88c17b5418abe0fd820da1a0e18c0964156e4deaf5a3b6377d8fc987d21a",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Item"
+    ],
+    "supertype": "Trainer",
+    "types": [],
+    "variants": [],
+    "weaknesses": []
+  }
+]

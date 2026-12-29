@@ -1,0 +1,1298 @@
+[
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Slam",
+        "text": "Flip 2 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Servine"
+    ],
+    "flavorText": "It is very intelligent and calm. Being exposed to lots of sunlight makes its movements swifter.",
+    "hp": 60,
+    "id": "mcd11-1",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4b2bbfe2843b0a98454776663823757332304d3149a5ad6b73bb93203f75cbd8.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/3bfa92b9b4dd35eb07becf6fb707c16fb17b20e5c022d144e67bdb4fd94841b4.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Snivy",
+    "nationalPokedexNumbers": [
+      495
+    ],
+    "number": "1",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Metal"
+        ],
+        "damage": "10",
+        "name": "Charge Beam",
+        "text": "Flip a coin. If heads, attach an Energy card from your discard pile to this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Metal",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Irongrip",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Klang"
+    ],
+    "flavorText": "The two minigears that mesh together are predetermined. Each will rebound from other minigears without meshing.",
+    "hp": 50,
+    "id": "mcd11-10",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/58b9e3b034ba666d9e6aba41a46cbe4bc029ecb1bd9e2dbdec4628cab1e41659.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/0841cce141e498e6dd9bef8fa064b7f363b5f92808b1e89558540fafc3446d54.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Klink",
+    "nationalPokedexNumbers": [
+      599
+    ],
+    "number": "10",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Metal"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "",
+        "name": "Growl",
+        "text": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+      },
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Gust",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Tranquill"
+    ],
+    "flavorText": "These Pokémon live in cities. They are accustomed to people. Flocks often gather in parks and plazas.",
+    "hp": 40,
+    "id": "mcd11-11",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/68fbafca5d4687647608fe99eaab0bdfbf702e998443bc4bbbdea7fa5be802a6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/17cdd9a73c093366d183be30b7c9dda643373023a7168d941e885cd726854d8e.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Pidove",
+    "nationalPokedexNumbers": [
+      519
+    ],
+    "number": "11",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Fighting",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "MAHOU",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30×",
+        "name": "Double Slap",
+        "text": "Flip 2 coins. This attack does 30 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It touches others with the feelers on its ears, using the sound of their heartbeats to tell how they are feeling.",
+    "hp": 80,
+    "id": "mcd11-12",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e9e6ae7d965c73f300f27cdea96db6acdade104cae15ec02dead4fb2bdcc93de.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/994f0c95c78b7ecf42c9ec6e2eec67549539d364ff92c6640807d386e13efe8c.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Audino",
+    "nationalPokedexNumbers": [
+      531
+    ],
+    "number": "12",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Colorless"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Kagemaru Himeno",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Grass"
+        ],
+        "damage": "20",
+        "name": "Mega Drain",
+        "text": "Heal 20 damage from this Pokémon."
+      },
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Grass",
+          "Grass",
+          "Colorless"
+        ],
+        "damage": "20×",
+        "name": "Pin Missile",
+        "text": "Flip 4 coins. This attack does 20 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "It uses an up-tempo song and dance to drive away the bird Pokémon that prey on its flower seeds.",
+    "hp": 80,
+    "id": "mcd11-2",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/de52f7b6460296a0858f585e8f6959f58195d2d125fffb5fc5fad5037fa6b3a5.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d02b26cc1adc8f8362746b16e46a858e7853642e27dea279ea6ad1d6b70a5934.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Maractus",
+    "nationalPokedexNumbers": [
+      556
+    ],
+    "number": "2",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Water",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Grass"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Fire",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Ember",
+        "text": "Discard an Energy attached to this Pokémon."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Pignite"
+    ],
+    "flavorText": "It blows fire through its nose. When it catches a cold, the fire becomes pitch-black smoke instead.",
+    "hp": 70,
+    "id": "mcd11-3",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4fbf836f3f5600777b650a5a6e262d4659eb3a1a29f583ea22433e37d920f20f.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e33395209b829ee8ad857052691f77d14f3bff6c49f943c0b6937279334ef87b.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Tepig",
+    "nationalPokedexNumbers": [
+      498
+    ],
+    "number": "3",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fire"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Water",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Water Pulse",
+        "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Dewott"
+    ],
+    "flavorText": "It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.",
+    "hp": 60,
+    "id": "mcd11-4",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/4053734b7d4c9ecf885aca164bf0a308c412b32da77eccd1a070d4e02a3b3f5a.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/63db86c78983e5592b06ca99346d60718ee20d3314984cbf556949eb04559014.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Oshawott",
+    "nationalPokedexNumbers": [
+      501
+    ],
+    "number": "4",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "sui",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "20",
+        "name": "Pound",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 4,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "60",
+        "name": "Wave Splash",
+        "text": ""
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [],
+    "flavorText": "Floating in the open sea is how they live. When they find a wounded Pokémon, they embrace it and bring it to shore.",
+    "hp": 100,
+    "id": "mcd11-5",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/9d41e323d060aa4517f9da84d41f3bb607921a07a68f09fba4ee659b4d001c84.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ecbaab9cb846905b582bb8330555b8c7783437818f4df467c0588e2cbfc4cc57.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Alomomola",
+    "nationalPokedexNumbers": [
+      594
+    ],
+    "number": "5",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Water"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Lightning",
+          "Colorless"
+        ],
+        "damage": "10+",
+        "name": "Quick Attack",
+        "text": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Zebstrika"
+    ],
+    "flavorText": "Its mane shines when it discharges electricity. They use their flashing manes to communicate with one another.",
+    "hp": 60,
+    "id": "mcd11-6",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d45ccab2a6b955849aed2c00ec955c330f86bfd7892c566e485e24cdeff6a7a6.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/a77bc5e3df7c07088e1b8d08171ebf795cf3bf8dcfc1633470a2e623ce11f3eb.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Blitzle",
+    "nationalPokedexNumbers": [
+      522
+    ],
+    "number": "6",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Lightning"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Psychic"
+        ],
+        "damage": "",
+        "name": "Yawn",
+        "text": "The Defending Pokémon is now Asleep."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Musharna"
+    ],
+    "flavorText": "It eats the dreams of people and Pokémon. When it eats a pleasant dream, it expels pink-colored mist.",
+    "hp": 60,
+    "id": "mcd11-7",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/ba3474cb41eadcf7e116a8d7417c7ad3dedfa9cb4a6d1f10aaff0eebf3afffe1.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/191ed48212e9e6c94ceb05e4820a764141dcf4167f7a8055bdaada02d8f498b7.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Munna",
+    "nationalPokedexNumbers": [
+      517
+    ],
+    "number": "7",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Psychic"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Psychic",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 3,
+        "cost": [
+          "Fighting",
+          "Colorless",
+          "Colorless"
+        ],
+        "damage": "30",
+        "name": "Sand Tomb",
+        "text": "The Defending Pokémon can't retreat during your opponent's next turn."
+      }
+    ],
+    "convertedRetreatCost": 2,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Krokorok"
+    ],
+    "flavorText": "It moves along below the sand's surface, except for its nose and eyes. A dark membrane shields its eyes from the sun.",
+    "hp": 70,
+    "id": "mcd11-8",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/33d5c14258596a133e206b85e0ddec65747eb94a63e78075bf629b819b475199.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/e04b281c4080a47f1a6d4303742fa89b27bb5ebfdbb563f282b044a8914be485.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Sandile",
+    "nationalPokedexNumbers": [
+      551
+    ],
+    "number": "8",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [],
+    "retreatCost": [
+      "Colorless",
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Fighting"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "×2"
+      }
+    ]
+  },
+  {
+    "abilities": [],
+    "ancientTrait": null,
+    "artist": "Ken Sugimori",
+    "attacks": [
+      {
+        "convertedEnergyCost": 1,
+        "cost": [
+          "Colorless"
+        ],
+        "damage": "10",
+        "name": "Scratch",
+        "text": ""
+      },
+      {
+        "convertedEnergyCost": 2,
+        "cost": [
+          "Darkness",
+          "Colorless"
+        ],
+        "damage": "10×",
+        "name": "Fury Swipes",
+        "text": "Flip 3 coins. This attack does 10 damage times the number of heads."
+      }
+    ],
+    "convertedRetreatCost": 1,
+    "evolvesFrom": null,
+    "evolvesTo": [
+      "Zoroark"
+    ],
+    "flavorText": "It changes into the forms of others to surprise them. Apparently, it often transforms into a silent child.",
+    "hp": 50,
+    "id": "mcd11-9",
+    "images": {
+      "large": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/b2f3873f6204d8d3901a5f0847c9a156ab8d781c0f5095d23bf4994e6d3d7fba.png",
+      "small": "https://d2kesyvtrjuwhe.cloudfront.net/assets/sha256/d56de926e867d186ca5d46b176f12d596ee49d600e8ee1bf142eaf6254ea360f.png"
+    },
+    "language": "en",
+    "legalities": {
+      "expanded": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "standard": {
+        "reportedStatus": null,
+        "source": null,
+        "status": "unknown",
+        "verifiedAt": null
+      },
+      "unlimited": {
+        "reportedStatus": "Legal",
+        "source": {
+          "id": "cards/en/mcd11.json",
+          "kind": "baseline",
+          "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+          "verifiedAt": null
+        },
+        "status": "unknown",
+        "verifiedAt": null
+      }
+    },
+    "level": null,
+    "marketplace": {
+      "cardmarketId": null,
+      "cardmarketUrl": null,
+      "tcgplayerId": null,
+      "tcgplayerUrl": null
+    },
+    "name": "Zorua",
+    "nationalPokedexNumbers": [
+      570
+    ],
+    "number": "9",
+    "rarity": null,
+    "regulationMark": null,
+    "resistances": [
+      {
+        "type": "Psychic",
+        "value": "-20"
+      }
+    ],
+    "retreatCost": [
+      "Colorless"
+    ],
+    "rules": [],
+    "setId": "mcd11",
+    "sources": [
+      {
+        "id": "cards/en/mcd11.json",
+        "kind": "baseline",
+        "sha256": "f8d1dbac761483fc6ce7a6ecfc7fc5e19c3ebb4f02588c97f5884a79e2d3fff0",
+        "verifiedAt": null
+      }
+    ],
+    "subtypes": [
+      "Basic"
+    ],
+    "supertype": "Pokémon",
+    "types": [
+      "Darkness"
+    ],
+    "variants": [],
+    "weaknesses": [
+      {
+        "type": "Fighting",
+        "value": "×2"
+      }
+    ]
+  }
+]
